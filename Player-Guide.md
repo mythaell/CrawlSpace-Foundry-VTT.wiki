@@ -1,0 +1,116 @@
+# Player Guide
+
+## Making a crawler
+
+**Build a crawler** opens the character builder:
+
+- If you can create actors, it is in Foundry's **Create Actor** dialog.
+- If you can't, it is at the top of the Actors sidebar. The finished crawler goes to the GM's client, which creates it for you.
+
+The builder has six steps:
+
+1. **Background.** Human or animal (an animal crawler needs the GM's agreement). Choose one background per stage, then two different skills from each. Skills can't repeat across backgrounds.
+2. **Combat.** Your starting attack at Rank 3, plus one more combat option at Rank 3: weapon skills, hand-to-hand skills, or an attack spell. An attack spell needs INT 4 or higher and comes with five Standard Mana Potions.
+3. **Stats.**
+   - Use the standard array: assign 2, 3, 4, 5 and 6, once each.
+   - Or roll 1d6 per stat, rerolling 1s. Every roll is posted to chat.
+4. **Story.** Past trauma, loose end and regret. Write your own or roll them, or fill them in later on the sheet.
+5. **Starting gear.** Clothing, a useful item, something weird, and your starting weapon. You can also leave this for later.
+6. **Recap & confirmation.**
+
+Skills, spells and weapons that match a compendium entry copy its properties. Anything without a match is created with only its name and starting rank, for the GM to fill in.
+
+## Your sheet
+
+The crawler sheet is described on [[Character Sheet]]. Things you'll use every session:
+
+- **Click a stat, skill or spell** to roll it. A dialog opens:
+  - roll mode: normal, advantage or disadvantage;
+  - an extra situational modifier;
+  - for plain checks, a **floor check** option (skill DC 10 + twice the floor; stat DC 10 + the floor).
+
+  **Shift-click** skips the dialog.
+- **Click an attack** on the Attacks table to roll it against your targets. Target tokens first (T, or double right-click) and the card shows hit or miss for each target.
+- **Health slots** in the sidebar can be clicked to set health. **Shield slots** can be clicked to spend one.
+
+## Chat cards
+
+Attack, check and damage cards have buttons:
+
+| Button | Does |
+| --- | --- |
+| **Roll damage** | Rolls damage for the hit. Amazing hits add floor damage; critical hits double the dice. |
+| **Apply ×½ / ×1 / ×2** | Applies the damage to the targeted or selected tokens, after DR, resistances and shields. |
+| **Heal** | Heals the tokens by that many slots. |
+| **Undo** | Reverses what the card applied. |
+
+You can apply damage to tokens you don't own. The request goes through the GM's client, so a GM must be connected.
+
+Item cards that give a condition (a poison, a buff scroll) list it with a crosshair button. Click it to apply the condition to your targets, or drag the condition onto a token.
+
+## Reacting in combat
+
+When a mob declares an attack on you, the declaration card gives you these buttons:
+
+- **Evade**: roll Evade against the attack.
+- **Tank**: take it.
+- **Block**: roll Shield Block. On a success the attack still hits, but its damage is halved.
+- **Blade Clap**: for crawlers who have it.
+
+When you have answered, click **Done for this phase** in the combat tracker. See [[Combat]].
+
+## Hotlist and Actions
+
+The **hotlist** holds items, potions, scrolls and spells you can reach mid-fight. Its size comes from your stats and effects.
+
+1. On the **Actions** tab, click **Configure** on the hotlist.
+2. Drag items, skills or spells from your sheet onto a slot. Drag a filled slot onto another to swap them.
+
+The **Actions** tab lists your Actions and Interrupt Actions. Click **Configure** above the table to edit them:
+
+- drag items, skills, spells or abilities from your sheet onto a table;
+- or open the magnifier and drag in entries from the **Actions** and **Interrupt Actions** compendiums;
+- drag a row onto the other table to move it.
+
+Each action's edit button (the pen on its row) sets what it does when used:
+
+- post to chat;
+- roll a check;
+- roll Evade;
+- use a hotlist item;
+- use a healing hotlist item;
+- show your movement.
+
+## Hotbar macros
+
+Drag any of these onto Foundry's macro hotbar to make a macro that uses it:
+
+- an item;
+- a row from the Attacks table;
+- a row from the Actions tables.
+
+## Equipment
+
+**Equipment**, on the Inventory tab, opens the paper doll. Drop gear on a slot to wear it:
+
+- **Weapons and shields** go in a hand. Equipping a two-handed weapon puts away what was in your hands.
+- **Accessories** have their own area.
+
+Weapons, equipment and tattoos only give their effects while equipped.
+
+A **broken** item does nothing until it is repaired: no effects, no DR, and it can't be used. A successful Repair check posts a **Repair Item** button. Your shields also have their own repair button on the sheet.
+
+## Upkeep
+
+The **Upkeep** button on your sheet offers:
+
+- rests;
+- safe-room and end-of-session advancement;
+- stat point assignment;
+- level up.
+
+Player upkeep is off unless the GM turns on **Allow player upkeep without time skips**. When it is on, your choice goes to the GM as a request. The GM approves or declines it. Player upkeep never moves the clock.
+
+## Token tooltips
+
+Hold **Shift** while hovering a token to see its flavor text. You set your crawler's flavor text on its sheet.

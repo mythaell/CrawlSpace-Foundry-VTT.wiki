@@ -1,0 +1,86 @@
+# Combat
+
+CrawlSpace combat uses Foundry's Combat tracker. CrawlSpace has no initiative: sides act by phase. **Next turn** moves to the next phase rather than the next combatant.
+
+## The five phases
+
+| # | Phase | Who acts |
+| --- | --- | --- |
+| 1 | Mob Action Declaration | Mobs |
+| 2 | Crawler Reaction Phase | Crawlers |
+| 3 | Mob Actions Resolution | Mobs |
+| 4 | Crawler Action Phase | Crawlers |
+| 5 | Clean Up | — |
+
+The tracker shows a strip of the five phases.
+
+- **Highlighting:** combatants on the acting side are highlighted, and finished ones are dimmed.
+- **Followers:** pets, mounts and minions are listed under their crawler.
+- **Phase cards:** each new phase posts a card to chat.
+- **Jumping phases:** the GM can click a phase in the strip to go straight to it.
+
+### Auto-advance
+
+**Auto-advance combat phases** (in the system settings) moves on as soon as everyone on the acting side has clicked **Done for this phase**.
+
+## Mob declarations
+
+In the Mob Action Declaration phase the GM clicks **Declare mob attack**:
+
+1. Pick the mob, its attack and its targets.
+2. The declaration card shows each target's buttons: **Evade**, **Tank**, **Block** and **Blade Clap** (for crawlers who have it). The card fills in each target's answer as it arrives.
+
+The answers resolve like this:
+
+- **Evade:** the target rolls Evade against the attack.
+- **Block:** needs the Shield Block skill and an equipped shield. It can't stop area damage, or magic below Rank 5. A success still hits, but the damage is halved (and from Rank 15, reduced by STR too).
+  - A Shield Block that Major Fails costs the shield 1 DR, and a Critical Fail costs 2.
+  - A shield with no DR left breaks.
+- **Tank:** the target takes the hit. Targets who never answer count as tanking.
+
+In Mob Actions Resolution, **Roll damage** on the declaration rolls damage for every target that was hit. Area attacks hit automatically.
+
+## Crawler attacks
+
+In the Crawler Action Phase crawlers attack from their sheet:
+
+1. Target tokens first.
+2. Click an attack row. The attack card shows hit or miss for each target.
+3. Roll damage from the card.
+4. Apply it with **Apply ×½ / ×1 / ×2**.
+
+### What happens when damage is applied
+
+Damage goes through these steps, in this order:
+
+1. Shield effects (shield slots from conditions and spells) absorb whole slots' worth. Non-magic shields let magic through.
+2. A successful **Shield Block** halves what is left.
+3. **DR** reduces it, unless the attack is **armor piercing**.
+4. The damage is split between its damage types. Each part meets the target's immunities, resistances and vulnerabilities.
+5. What remains removes whole health slots.
+
+**Undo** on the card reverses it.
+
+## Clean Up
+
+When Clean Up starts, the system:
+
+- deals Clean Up damage from debuffs such as burning;
+- applies regeneration (health and mana per round);
+- ticks durations;
+- removes expired effects.
+
+## Areas and auras
+
+Spells and skills with an **Area** place Foundry measured templates (circle, cone, rectangle or line) from their chat card:
+
+- Click to place the area.
+- The mouse wheel turns it; right-click skips it.
+
+An area can grow with rank: the highest tier the rank reaches is used. An area marked **At end** is placed at the far end of the first one, such as a fireball at the end of its line.
+
+A circle with an **aura** or **dread** rides on the caster's token. It gives its conditions to the tokens inside. You choose whether it works on allies, enemies or everyone, and whether it includes the caster.
+
+## Time in combat
+
+While a combat is active, the exploration clock stops. Each complete five-phase round advances the world clock 10 seconds.
