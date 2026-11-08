@@ -1,4 +1,3 @@
-# GM Guide
 
 ## Party and crawler frames
 

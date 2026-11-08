@@ -1,4 +1,3 @@
-# Character Sheet
 
 The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover an icon to see its name.
 

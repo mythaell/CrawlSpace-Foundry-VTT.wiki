@@ -1,4 +1,3 @@
-# Effects and Rules
 
 Buffs, debuffs and item effects are Foundry **Active Effects** with a CrawlSpace effect sheet. You don't write change keys by hand. Instead, you add **rule elements** on the effect's **Rules** tab, and the system turns them into Active Effect changes.
 

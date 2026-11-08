@@ -1,4 +1,3 @@
-# Player Guide
 
 ## Making a crawler
 

@@ -1,4 +1,3 @@
-# Importing from CrawlSpace
 
 The **Import** button at the top of the Actors sidebar reads three kinds of file from the CrawlSpace app:
 

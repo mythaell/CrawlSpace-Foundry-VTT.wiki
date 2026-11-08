@@ -1,4 +1,3 @@
-# Macros and API
 
 ## Hotbar macros
 

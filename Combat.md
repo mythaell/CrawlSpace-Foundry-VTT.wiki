@@ -1,4 +1,3 @@
-# Combat
 
 CrawlSpace combat uses Foundry's Combat tracker. CrawlSpace has no initiative: sides act by phase. **Next turn** moves to the next phase rather than the next combatant.
 
