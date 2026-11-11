@@ -110,6 +110,19 @@ The **Upkeep** button on your sheet offers:
 
 Player upkeep is off unless the GM turns on **Allow player upkeep without time skips**. When it is on, your choice goes to the GM as a request. The GM approves or declines it. Player upkeep never moves the clock.
 
+## Making a token
+
+**Make token** turns a portrait into a round token, like the token maker in the CrawlSpace app. Open it from the menu (⋮) at the top of any actor sheet you own, or right-click the actor in the Actors sidebar.
+
+- It starts from the actor's portrait. **Choose image** picks another image from the world's files.
+- Drag the portrait, or use the arrow keys, to position it (Shift moves further). Scroll to zoom. **Fit creature** centers it again.
+- Pick the **ring** color, the **border** (classic, thin, thick or double), the **fill** behind the art, and the **ring size** of the PNG (256, 512 or 1024 px).
+- **Pop-out effects** let the art reach past the ring. They appear when the image has a plain background:
+  - **Auto-select** lifts the creature off that background.
+  - Switch the tool to **Reveal** or **Erase** and brush to adjust what pops out. The faint silhouette shows where the creature is.
+- **Use token** saves the PNG into the world and makes it the actor's token. Linked tokens already on scenes change too. A pop-out token is drawn larger than its square so the art can spill over. Opened from a token's own sheet, it changes only that token.
+- **Download PNG** saves the file to your computer instead. Players who can't upload files in this world only get this button.
+
 ## Token tooltips
 
 Hold **Shift** while hovering a token to see its flavor text. You set your crawler's flavor text on its sheet.

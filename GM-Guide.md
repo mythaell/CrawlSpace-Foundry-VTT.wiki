@@ -117,6 +117,7 @@ The **Item Generator**, at the bottom of the Items sidebar and in Party Upkeep, 
 
   Mobs get 3 stat points per level; bosses get their tier's points.
 - **NPC sheet:** job, notes and description. Drop a Mob actor on it to use that mob as its stat block.
+- **Tokens:** **Make token**, in every actor sheet's menu and the Actors sidebar's right-click menu, turns a portrait into a ringed token (see [Player Guide](Player-Guide#making-a-token)).
 - **Flavor text** shows on Shift-hover. Mobs and NPCs without flavor text show their description instead.
 
 ## Minions, pets and mounts
