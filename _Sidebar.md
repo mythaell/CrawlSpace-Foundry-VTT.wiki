@@ -12,6 +12,7 @@
 **Running the game**
 - [[GM Guide]]
 - [[Effects and Rules]]
+- [[Damage Formulas]]
 
 **Advanced**
 - [[Macros and API]]

@@ -112,7 +112,7 @@ The **Item Generator**, at the bottom of the Items sidebar and in Party Upkeep, 
   - stat points by level, with a budget counter;
   - health slots and health per slot;
   - to hit;
-  - attacks with an area and a debuff on hit;
+  - attacks with an area and a debuff on hit. In combat, a mob's or boss's **Attack** button declares the attack (see [Combat](Combat#mob-declarations)). Damage formulas are covered in [[Damage Formulas]];
   - abilities, items and tags.
 
   Mobs get 3 stat points per level; bosses get their tier's points.

@@ -48,6 +48,8 @@ Formulas use Foundry dice notation plus a few CrawlSpace terms:
 
 A healing formula is in health slots.
 
+See [[Damage Formulas]] for every word you can use, how weapon and skill damage combine, and how critical hits double dice.
+
 When an attack does several damage types, the damage is split evenly between them, rounded down. Each part meets the target's resistances on its own.
 
 ## Attacks

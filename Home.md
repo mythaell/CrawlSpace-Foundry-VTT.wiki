@@ -19,6 +19,7 @@ It also brings in the tools from the CrawlSpace app: party frames, upkeep and ad
 | Running combat | [[Combat]] |
 | The GM | [[GM Guide]] |
 | Writing buffs, debuffs or item effects | [[Effects and Rules]] |
+| Writing damage or healing formulas | [[Damage Formulas]] |
 | Bringing characters or parties over from the app | [[Importing from CrawlSpace]] |
 | Writing macros | [[Macros and API]] |
 | Working on the system itself | [[Development]] |
