@@ -1,69 +1,651 @@
+Buffs, debuffs and item effects are Foundry **Active Effects** with a CrawlSpace effect sheet. You don't write change keys by hand. You add **rule elements** on the effect's **Rules** section, and the system stores each one as an Active Effect change.
 
-Buffs, debuffs and item effects are Foundry **Active Effects** with a CrawlSpace effect sheet. You don't write change keys by hand. Instead, you add **rule elements** on the effect's **Rules** tab, and the system turns them into Active Effect changes.
+This page covers the effect sheet, every rule element, triggers, durations, and conditions.
 
 ## The effect sheet
 
 | Field | Meaning |
 | --- | --- |
-| Kind | **Buff**, **Debuff**, or a plain **Effect**. Debuffs show as conditions on tokens and frames. |
-| Stacks / Max stacks | How many stacks it has, and how many it can reach. |
-| Duration | Foundry's duration. You can also enter duration text such as `2 days 3 hours` or a special duration (until a safe room, a long rest, leaving the floor, or being healed). |
-| Required Rank | On a skill or spell: the effect only works once the skill reaches this rank. |
-| Applies to the owner | Off means the effect is for targets. Drag it onto a target's sheet or token, or use the crosshair on the item's card. |
-| On self when cast | Applies to the caster when the spell is cast. |
-| Cast at Rank | The rank the spell was cast at, for formulas. |
+| On/off toggle (header) | Switches the effect on or off. |
+| Kind | **Buff**, **Debuff**, or a plain **Effect**. |
+| Stacks | How many stacks it has (at least 1). Stacks multiply Damage Bonus and Clean Up Damage. |
+| Max stacks | The most stacks it can reach. Blank means no limit. A condition with Max stacks above 1 can be stacked. |
+| Duration | Duration text, typed or picked with the clock. See [Durations](#durations). |
+| Required Rank | On a skill or spell: the effect only works once that skill or spell reaches this Rank. |
+| Cast at Rank | The Rank the spell was cast at. It is filled in when a spell is cast. |
+| Applies to the owner | Only on an item's effect. Off means the effect is for targets. See [Where effects come from](#where-effects-come-from). |
+| Description | Free text. |
+| Rules | The effect's rule elements. |
 
-When an item's effect applies to its owner, it is active while the item is held. Weapons, equipment and tattoos must also be equipped.
+When an effect has shield slots left, the sheet shows how many remain.
+
+## Where effects come from
+
+**On an actor.** The effect applies while it is on and not expired.
+
+**On an item, with "Applies to the owner" on.** The effect applies to the item's owner, with some exceptions:
+
+| Item | When the effect applies |
+| --- | --- |
+| Weapon, equipment, tattoo | Only while equipped. |
+| Any item marked **Broken** | Never, until it is repaired. |
+| Skill or spell with a **Required Rank** | Once the skill or spell reaches that Rank. |
+| Spell | Not all the time. When the spell is cast, a copy goes on the caster as a buff (or debuff, by its Kind). If the effect has no duration of its own, it uses the spell's Duration. Casting again replaces the copies from the last cast. The item's Effects tab labels these **On self when cast**. |
+
+An actor can switch one of its items' effects off for itself from its Effects tab. The item keeps its own setting. The Effects tab shows why an effect isn't applying: *Expired*, *Broken*, *Not equipped*, *Rank too low*, *Off*, or *When cast*.
+
+**On an item, with "Applies to the owner" off.** The effect is a condition the item gives to targets. The tab labels it **On target**. Using the skill or spell posts a card that lists the conditions its current Rank gives. To apply one:
+
+- click the crosshair on the card to apply it to your targeted tokens; or
+- drag it from the card or the item sheet onto a token, or onto a sheet.
+
+A player can apply it to a token they don't own: the active GM applies it for them. The condition's origin is the item, so effects that need to know the caster can find them.
+
+## How rules are stored
+
+Each rule element is one Active Effect change: `{ "key", "type", "value", "phase": "initial" }`. The examples below show that JSON, which is what **Edit as JSON** shows. You only need it for the [Custom](#custom) rule or to check a rule.
+
+There are three kinds of `type`:
+
+- **Core `add` changes** on a system path, such as `system.dr.bonus`. Other modules and Foundry's own effect tools understand these.
+- **`crawlspace.*` change types** for a named skill, spell, stat, health slot or roll. The name goes in `key`.
+- **`crawlspace.special`** for everything else. `key` names the rule, and `value` is a JSON string of its fields.
+
+A rule with a trigger is wrapped in a `crawlspace.triggered` change. See [Triggers](#triggers).
 
 ## Rule elements
 
-Click **New Rule Element** and pick a type. Each one has its own fields. **Edit as JSON** is there for anything the form doesn't cover.
+On the effect's **Rules** section, pick a type from the **New Rule Element** list and click add. Each rule has its own fields. **Edit as JSON** opens the raw change. The trash can deletes the rule.
+
+Some fields take a skill or spell. You can pick one from the list, type its name, or drop a skill or spell from a sheet or compendium. A linked name gets a button that opens the item. Damage type fields open a checklist.
+
+Every rule also has a **When** field. It defaults to **Always (no trigger)**; see [Triggers](#triggers).
 
 | Category | Rules |
 | --- | --- |
-| Stats | Enhanced Stat Bonus, Base Stat Bonus, Stat Modifier, Stat Percent, Modifier Loss |
-| Skills & spells | Enhanced / Base Skill Rank, Enhanced / Base Spell Rank, Rank Cap, Inherent Spell |
-| Attacks | Damage Bonus, Armor Piercing, Advantage / Disadvantage (attack rolls, checks, Evade rolls, or attacks against you) |
-| Damage response | Damage Type Resistance / Vulnerability / Immunity, Condition Immunity, Shield, Magic Damage Cap, Half Area Damage, Clean Up Damage |
-| Health | Health Bonus, Health Regeneration |
-| Mana | Mana, Mana Regeneration |
-| Defenses and movement | Damage Reduction, Evade, Move, Step, Extra Actions, Hotlist Slots |
-| Special | Light, Raise as Minion, Apply Condition, Note, Custom |
+| Stats | [Enhanced Stat Bonus](#enhanced-stat-bonus), [Base Stat Bonus](#base-stat-bonus), [Stat Modifier](#stat-modifier), [Stat Percent](#stat-percent), [Modifier Loss](#modifier-loss), [Evade](#evade), [Move](#move), [Step](#step) |
+| Skills & spells | [Enhanced Skill Rank](#enhanced-skill-rank--enhanced-spell-rank), [Enhanced Spell Rank](#enhanced-skill-rank--enhanced-spell-rank), [Base Skill Rank](#base-skill-rank--base-spell-rank), [Base Spell Rank](#base-skill-rank--base-spell-rank), [Rank Cap](#rank-cap), [Advantage / Disadvantage](#advantage--disadvantage), [Inherent Spell](#inherent-spell) |
+| Attacks | [Damage Bonus](#damage-bonus), [Armor Piercing](#armor-piercing) |
+| Damage response | [Damage Reduction](#damage-reduction), [Damage Type Resistance](#damage-type-resistance--vulnerability--immunity), [Damage Type Vulnerability](#damage-type-resistance--vulnerability--immunity), [Damage Type Immunity](#damage-type-resistance--vulnerability--immunity), [Condition Immunity](#condition-immunity), [Magic Damage Cap](#magic-damage-cap), [Half Area Damage](#half-area-damage) |
+| Health | [Health Bonus](#health-bonus), [Shield](#shield), [Health Regeneration](#health-regeneration--mana-regeneration) |
+| Mana | [Mana](#mana), [Mana Regeneration](#health-regeneration--mana-regeneration) |
+| Special | [Apply Condition](#apply-condition), [Note](#note), [Hotlist Slots](#hotlist-slots), [Extra Actions](#extra-actions), [Clean Up Damage](#clean-up-damage), [Light](#light), [Raise as Minion](#raise-as-minion), [Custom](#custom) |
 
-Some fields take a skill or spell. You can pick one, type its name, or drop one from a sheet or compendium.
+All results round down.
 
-### Triggers
+### Stats
 
-A rule can wait for a trigger instead of always applying.
+#### Enhanced Stat Bonus
 
-**Your roll:**
+| Field | Meaning |
+| --- | --- |
+| Stat | STR, INT, CON, DEX or CHA. |
+| Value | Added to the stat (negative to lower it). |
 
-- Critical Success, Amazing Success, Success, or any success;
-- Fail, Major Fail, Critical Fail, or any fail.
+Adds to the stat's enhanced bonus, on top of its base value.
 
-**An attack against you:**
+```json
+{ "key": "system.attributes.str.bonus", "type": "add", "value": 2 }
+```
 
-- you are targeted;
-- you are hit (any, normal, amazing or critical);
-- it misses you (any, normal, major or critical).
+*A belt that gives +2 STR.*
 
-**Other events:**
+#### Base Stat Bonus
 
-- you take health slot damage;
-- you are healed;
-- you start Dying;
-- each Clean Up.
+| Field | Meaning |
+| --- | --- |
+| Stat | STR, INT, CON, DEX or CHA. |
+| Value | Added to the stat's base value. |
 
-Triggered rules can fire before or after the roll resolves. They can apply to yourself or to the other side (your target or your attacker).
+Raises the base value itself. A Stat Percent rule works from the base value, so it counts this bonus.
 
-## Debuffs
+```json
+{ "key": "system.attributes.con.value", "type": "add", "value": 1 }
+```
 
-Debuffs replace Foundry's core status effects. A debuff:
+#### Stat Modifier
 
-- stacks up to its maximum;
-- can deal Clean Up damage each round;
-- applies its check penalty to rolls;
-- has no effect on creatures immune to it.
+| Field | Meaning |
+| --- | --- |
+| Stat | STR, INT, CON, DEX or CHA. |
+| Value | Added to the stat's modifier, not the stat. |
+
+```json
+{ "key": "system.attributes.dex.modBonus", "type": "add", "value": 1 }
+```
+
+#### Stat Percent
+
+| Field | Meaning |
+| --- | --- |
+| Stat | STR, INT, CON, DEX or CHA. |
+| Percent | A percentage of the stat's base value, added to the stat. |
+
+`10` on a base STR of 25 adds 2 (10% of 25 is 2.5, rounded down).
+
+```json
+{ "key": "str", "type": "crawlspace.statPercent", "value": 10 }
+```
+
+#### Modifier Loss
+
+| Field | Meaning |
+| --- | --- |
+| Stat | The stat whose modifier becomes 0. |
+
+The stat keeps its value. Its modifier counts as 0, whatever other rules add to it.
+
+```json
+{ "key": "dex", "type": "crawlspace.modLoss", "value": true }
+```
+
+#### Evade
+
+| Field | Meaning |
+| --- | --- |
+| Value | Added to Evade. |
+
+```json
+{ "key": "system.evade.bonus", "type": "add", "value": 1 }
+```
+
+#### Move
+
+| Field | Meaning |
+| --- | --- |
+| Value | Feet added to Move. |
+
+A crawler's Move is 20 plus this bonus, halved by debuffs that halve Move.
+
+```json
+{ "key": "system.move.bonus", "type": "add", "value": 10 }
+```
+
+#### Step
+
+| Field | Meaning |
+| --- | --- |
+| Value | Feet added to Step. |
+
+A crawler's Step is 10 plus this bonus.
+
+```json
+{ "key": "system.step.bonus", "type": "add", "value": 5 }
+```
+
+### Skills & spells
+
+#### Enhanced Skill Rank / Enhanced Spell Rank
+
+| Field | Meaning |
+| --- | --- |
+| Skill (or Spell) | The skill's or spell's name. Separate several with commas. |
+| Value | Ranks added. |
+
+Added on top of the base Rank. The total can't go past the Rank cap (15, or 20 with a [Rank Cap](#rank-cap)).
+
+```json
+{ "key": "Lockpicking", "type": "crawlspace.skillRank", "value": 2 }
+```
+
+```json
+{ "key": "Fireball, Frost Bolt", "type": "crawlspace.spellRank", "value": 1 }
+```
+
+#### Base Skill Rank / Base Spell Rank
+
+| Field | Meaning |
+| --- | --- |
+| Skill (or Spell) | The skill's or spell's name. Separate several with commas. |
+| Value | Ranks added to the base Rank. |
+
+Base ranks count as the skill's own Rank, before enhanced bonuses. A race, class or background build uses these.
+
+```json
+{ "key": "Swordsmanship", "type": "crawlspace.baseSkillRank", "value": 2 }
+```
+
+Skill and spell rank bonuses also count toward **Required Rank**, unless the rank bonus is itself on a rank-gated effect.
+
+#### Rank Cap
+
+| Field | Meaning |
+| --- | --- |
+| Skill or spell | A name, several separated by commas, or `*` for every skill and spell. |
+| Rank cap | Only `20` has an effect. |
+
+Lets the named skills and spells advance to Rank 20 instead of 15. It only works:
+
+- on a race or class item, or on an ability whose category is racial or class; and
+- once the character is on Floor 7 or deeper.
+
+Gear and temporary buffs can't raise a cap. The plain Heal spell always stays at Rank 1.
+
+```json
+{ "key": "rankCap", "type": "crawlspace.special", "value": "{\"target\":\"*\",\"value\":\"20\"}" }
+```
+
+#### Advantage / Disadvantage
+
+| Field | Meaning |
+| --- | --- |
+| Roll | **Attack rolls**, **Checks**, **Evade rolls**, or **Attacks against you**. |
+| Applies to | `All`, or skill, spell or weapon names separated by commas. Attack rolls also match `Ranged` (ranged attacks) and `Spells` (magic attacks). |
+| Mode | **Advantage** or **Disadvantage**. |
+
+Advantage and Disadvantage cancel out, however many of each apply. **Attacks against you** applies to anyone attacking the effect's owner. When the owner rolls Evade instead (a crawler against a mob), it is flipped: attacks against you with Disadvantage give your Evade roll Advantage.
+
+```json
+{ "key": "attackMode:Ranged", "type": "crawlspace.rollMode", "value": "advantage" }
+```
+
+```json
+{ "key": "incomingAttackMode:All", "type": "crawlspace.rollMode", "value": "disadvantage" }
+```
+
+The key is `<roll>:<applies to>`, where `<roll>` is `attackMode`, `checkMode`, `evadeMode` or `incomingAttackMode`.
+
+#### Inherent Spell
+
+| Field | Meaning |
+| --- | --- |
+| Spell | The spell's name. |
+| Rank | The Rank it is cast at. |
+| Cooldown | Duration text, such as `1 hour`. Blank uses the spell's own cooldown. |
+
+Grants a spell the owner can cast without knowing it. It appears with the owner's inherent spells. It is looked up by name in the world, then in the compendiums, and cast as a temporary copy at the given Rank. It never costs mana. The cooldown starts after a successful cast.
+
+```json
+{ "key": "inherentSpell", "type": "crawlspace.special", "value": "{\"target\":\"Magic Missile\",\"value\":\"3\",\"cooldown\":\"1 hour\"}" }
+```
+
+### Attacks
+
+#### Damage Bonus
+
+| Field | Meaning |
+| --- | --- |
+| Applies to | Names of skills, spells or weapons, separated by commas. `Weapon` matches every weapon attack. |
+| Formula | A damage formula. `RANK` and `RANK_DIE` use the Rank of the skill or spell the effect is on, or else the Rank of the attack. See [Damage Formulas](Damage-Formulas). |
+| Damage types | The bonus damage's types. |
+| Covers | **Named attacks only** (the names in Applies to), **Weapon attacks**, **Skill attacks**, or **Spell attacks**. With Skill or Spell attacks and names in Applies to, only those names count. |
+| Armor piercing | **Yes** makes covered attacks ignore DR. |
+
+The formula is added to every attack it covers. Stacks multiply it: 3 stacks of `1d4` add `3*(1d4)`.
+
+```json
+{
+  "key": "damageBonus",
+  "type": "crawlspace.special",
+  "value": "{\"target\":\"Weapon\",\"value\":\"1d6\",\"damageTypes\":[\"Fire\"],\"damageScope\":\"weapon\",\"armorPiercing\":false}"
+}
+```
+
+*A flaming oil: weapon attacks deal an extra 1d6 Fire damage.*
+
+#### Armor Piercing
+
+No fields. Attacks made with the item this effect is on ignore DR. Put it on the weapon, skill or spell itself. On an actor's own effect it does nothing; use a Damage Bonus marked Armor piercing instead.
+
+```json
+{ "key": "armorPiercing", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"\"}" }
+```
+
+### Damage response
+
+#### Damage Reduction
+
+| Field | Meaning |
+| --- | --- |
+| Value | Added to DR. |
+
+```json
+{ "key": "system.dr.bonus", "type": "add", "value": 2 }
+```
+
+#### Damage Type Resistance / Vulnerability / Immunity
+
+| Field | Meaning |
+| --- | --- |
+| Damage type | A damage type, or `All`. |
+
+Adds the type to the owner's resistances, vulnerabilities or immunities. Damage applies them automatically.
+
+```json
+{ "key": "system.traits.resistances", "type": "add", "value": "Fire" }
+```
+
+The other keys are `system.traits.vulnerabilities` and `system.traits.immunities`.
+
+#### Condition Immunity
+
+| Field | Meaning |
+| --- | --- |
+| Debuff | A standard debuff's name. |
+
+The owner can't get that debuff. If they already have it, or a condition with the same name, it is removed and the System AI posts about it in chat.
+
+```json
+{ "key": "system.traits.conditionImmunities", "type": "add", "value": "Poisoned" }
+```
+
+#### Magic Damage Cap
+
+| Field | Meaning |
+| --- | --- |
+| From | **Skills and spells**, **Skills**, or **Spells**. |
+
+Magic damage from that kind of source is capped at what the attack would deal at its first tier: one die per dice group, so `3d8+5` is capped at a `1d8+5` roll.
+
+```json
+{ "key": "magicDamageCap", "type": "crawlspace.special", "value": "{\"target\":\"Spells\",\"value\":\"\"}" }
+```
+
+#### Half Area Damage
+
+No fields. Damage from area attacks is halved before anything else applies.
+
+```json
+{ "key": "areaDamageHalf", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"\"}" }
+```
+
+### Health
+
+#### Health Bonus
+
+| Field | Meaning |
+| --- | --- |
+| Slots | The health slots it adds to, separated by commas, from `1` to `10`. |
+| Value | Added to each named slot's health. |
+
+Each health slot's health is the CON modifier plus its bonuses.
+
+```json
+{ "key": "1,2,3", "type": "crawlspace.healthBonus", "value": 2 }
+```
+
+#### Shield
+
+| Field | Meaning |
+| --- | --- |
+| Slots | How many shield slots it starts with. A number, or a stat code such as `CON` for that stat's modifier. |
+| Damage per slot | How much damage one slot absorbs. A number or a stat code. |
+| Blocks | **All damage**, or **Non-magic damage only**. |
+
+Temporary shield slots on a condition. Each slot absorbs up to its damage per slot. When the last slot is used, the condition ends. The effect sheet shows the slots left.
+
+```json
+{ "key": "shield", "type": "crawlspace.special", "value": "{\"target\":\"10\",\"value\":\"CON\",\"scope\":\"all\"}" }
+```
+
+In the JSON, `target` is the damage per slot and `value` is the slot count.
+
+#### Health Regeneration / Mana Regeneration
+
+| Field | Meaning |
+| --- | --- |
+| Amount | For health: health slots, or a percentage of all 10 slots (`20%`). For mana: a number, a stat code (that stat's modifier), or a percentage of max mana. |
+| Every | How often, as duration text: `1 round`, `10 minutes`. Blank means every round. |
+| Faster every | A shorter interval, used once the Rank reaches the stat below. |
+| Faster once Rank reaches | A stat. Once the Rank of the skill or spell this effect is on reaches that stat's modifier, it uses **Faster every**. |
+
+Regeneration counts game time, so it keeps running outside combat and during rests. A timed effect only regenerates while it lasts.
+
+```json
+{ "key": "manaPerRound", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"INT\",\"interval\":\"1 minute\",\"fastInterval\":\"1 round\",\"fastStat\":\"INT\"}" }
+```
+
+```json
+{ "key": "regenPerRound", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"1\",\"interval\":\"10 minutes\",\"fastInterval\":\"\",\"fastStat\":\"\"}" }
+```
+
+### Mana
+
+#### Mana
+
+| Field | Meaning |
+| --- | --- |
+| Value | Added to max mana. |
+
+```json
+{ "key": "system.mana.bonus", "type": "add", "value": 5 }
+```
+
+Mana Regeneration is under [Health Regeneration / Mana Regeneration](#health-regeneration--mana-regeneration).
+
+### Special
+
+#### Apply Condition
+
+| Field | Meaning |
+| --- | --- |
+| Condition | A standard debuff's name, or a condition dropped onto the field (stored by its UUID). |
+| Stacks | How many stacks to apply (at least 1). |
+| Applies to | **Yourself**, or **The other side** (your target, or the one attacking you). |
+
+Always triggered. It has no **Always** option, and a new one starts on **Amazing Success**. Immunities still apply.
+
+```json
+{
+  "key": "applyCondition",
+  "type": "crawlspace.triggered",
+  "value": "{\"when\":\"rollCritSuccess\",\"timing\":\"after\",\"change\":{\"key\":\"applyCondition\",\"type\":\"crawlspace.special\",\"value\":\"{\\\"condition\\\":\\\"Burned\\\",\\\"stacks\\\":1,\\\"target\\\":\\\"other\\\"}\"}}"
+}
+```
+
+*A fire sword: a Critical Success sets the target on fire once the damage lands.*
+
+#### Note
+
+| Field | Meaning |
+| --- | --- |
+| Text | Shown in chat when the trigger fires. |
+
+Always triggered; a new one starts on **You are critically hit**. The text is added to the roll's chat card under the effect's name, or posted as a new message when there is no card.
+
+```json
+{
+  "key": "note",
+  "type": "crawlspace.triggered",
+  "value": "{\"when\":\"hitCrit\",\"timing\":\"before\",\"change\":{\"key\":\"note\",\"type\":\"crawlspace.special\",\"value\":\"{\\\"text\\\":\\\"The amulet cracks. Roll on the curse table.\\\"}\"}}"
+}
+```
+
+#### Hotlist Slots
+
+| Field | Meaning |
+| --- | --- |
+| Value | Added to hotlist capacity (10 by default). |
+
+```json
+{ "key": "system.hotlist.bonus", "type": "add", "value": 2 }
+```
+
+#### Extra Actions
+
+| Field | Meaning |
+| --- | --- |
+| Value | Actions added each round, on top of the usual 2 (up to 20 extra). |
+
+```json
+{ "key": "system.actions.extra", "type": "add", "value": 1 }
+```
+
+#### Clean Up Damage
+
+| Field | Meaning |
+| --- | --- |
+| Formula | A damage formula. `F` is the actor's floor. |
+| Damage types | The damage's types. |
+
+Rolled against the condition's owner at each round's Clean Up, times its stacks. Standard debuffs that deal damage have this built in. A condition's own Clean Up Damage rule replaces the debuff's.
+
+```json
+{ "key": "cleanup", "type": "crawlspace.special", "value": "{\"value\":\"1d6+F\",\"damageTypes\":[\"Acid\"]}" }
+```
+
+#### Light
+
+| Field | Meaning |
+| --- | --- |
+| Bright (ft) | Bright light radius. |
+| Dim (ft) | Dim light radius. It is never less than Bright. |
+| Range (ft) | The orb's range. It is stored for reference; the token's light uses Bright and Dim. |
+
+While the actor has this effect, its tokens glow with that light. The token's own light comes back when the effect ends. With several lights, the brightest one wins.
+
+```json
+{ "key": "lightOrb", "type": "crawlspace.special", "value": "{\"target\":\"20\",\"value\":\"30\",\"dimFeet\":\"40\"}" }
+```
+
+#### Raise as Minion
+
+No fields. Put it on a condition with **Applies to the owner** off, and apply that condition to a mob, usually a dead one. The mob:
+
+- rises at half its health slots;
+- becomes its caster's minion and fights on the crawlers' side;
+- can be moved and rolled for by the caster's players, but not edited.
+
+When it dies again, or the condition ends, it goes back to being the dead mob it was.
+
+```json
+{ "key": "raiseMinion", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"\"}" }
+```
+
+#### Custom
+
+| Field | Meaning |
+| --- | --- |
+| Key | The change key: a system path such as `system.dr.bonus`, or a name for a `crawlspace.*` type. |
+| Change type | Any registered change type: one of Foundry's own, such as `add`, `multiply` or `override`, or a `crawlspace.*` type. |
+| Value | The change's value. |
+
+For anything the other rules don't cover.
+
+```json
+{ "key": "system.evade.bonus", "type": "override", "value": "0" }
+```
+
+#### Special (other)
+
+Older data may have a `crawlspace.special` change with a key that has no rule of its own. It shows as **Special (other)** with **Special**, **Applies to** and **Value** fields. It isn't offered for new rules.
+
+## Triggers
+
+A rule's **When** field makes it wait for an event instead of always applying.
+
+| Group | Trigger | `when` id | Fires when |
+| --- | --- | --- | --- |
+| Your roll | Critical Success | `rollCritSuccess` | Your check or attack is a Critical Success. |
+| | Amazing Success | `rollAmazing` | Your roll is an Amazing Success. |
+| | Success | `rollSuccess` | Your roll is a plain Success. |
+| | Any success | `rollAnySuccess` | Any of the three above. |
+| | Fail | `rollFail` | Your roll is a plain Fail. |
+| | Major Fail | `rollMajorFail` | Your roll is a Major Fail. |
+| | Critical Fail | `rollCritFail` | Your roll is a Critical Fail. |
+| | Any fail | `rollAnyFail` | Any of the three above. |
+| An attack against you | You are targeted | `targeted` | You are a target of an attack, whatever the result. |
+| | You are hit (any) | `hitAny` | Any hit on you. |
+| | You are hit | `hit` | A normal hit. |
+| | You are amazingly hit | `hitAmazing` | An Amazing hit. |
+| | You are critically hit | `hitCrit` | A Critical hit. |
+| | It misses you (any) | `missAny` | Any miss. |
+| | It misses you | `miss` | A normal miss. |
+| | It majorly misses you | `missMajor` | A Major miss. |
+| | It critically misses you | `missCrit` | A Critical miss. |
+| Other | You take health slot damage | `damaged` | You lose at least one health slot. |
+| | You are healed | `healed` | You get back health. |
+| | You start Dying | `dying` | You become Dying. |
+| | Each Clean Up | `cleanUp` | Each round's Clean Up, while you are in the combat. |
+
+An attack fires the triggers once per target: the attacker's roll triggers and each target's defense triggers.
+
+**Rules on items that roll.** On a weapon, skill, spell or consumable, the "Your roll" triggers only fire for rolls made with that item. A sword's "Amazing Success" is about the sword's attacks, not every check its wielder makes. Rules on other items and on the actor fire for any roll.
+
+### Timing
+
+A triggered rule also has a **Timing** field:
+
+| Timing | Fires |
+| --- | --- |
+| **Before it resolves (at the roll)** | When the attack or check card is posted. |
+| **After it resolves (damage applied)** | When the hit's damage is applied. |
+
+Timing only matters for an attack that hits, which has two moments: the roll and the damage. A miss, a check, and the "Other" triggers have one moment, so both timings fire then.
+
+### What a trigger does
+
+| Rule | When it fires |
+| --- | --- |
+| Apply Condition | Puts the condition on yourself, or on the other side: your target, or the one attacking you. |
+| Note | Adds its text to the chat card. |
+| Any other rule | Gives you a buff named after the source, holding that one rule. It uses the source effect's Duration text, so give the source effect a duration. Firing again refreshes it. |
+
+For example, an Evade +2 rule on **You are hit (any)** gives a short Evade buff after each hit.
+
+Triggers are carried out by the active GM, so a GM must be logged in. Players' clients send them to the GM.
+
+### Stored form
+
+A triggered rule is one change of type `crawlspace.triggered`. Its value holds the trigger, the timing and the rule's own change:
+
+```json
+{
+  "key": "system.evade.bonus",
+  "type": "crawlspace.triggered",
+  "value": "{\"when\":\"hitAny\",\"timing\":\"after\",\"change\":{\"key\":\"system.evade.bonus\",\"type\":\"add\",\"value\":2}}"
+}
+```
+
+## Durations
+
+Type a duration, or pick one with the clock. Foundry tracks it on the game clock.
+
+**Times.** Numbers with units: `30 seconds`, `5 minutes`, `2 days 3 hours`, `3 rounds`. A round is 10 seconds, and a dungeon day is 30 hours. `next round` is one round.
+
+**Events.** These end the condition when something happens. A text can name more than one: *Until the end of the next round, or you take at least 1 HP slot damage* ends on either.
+
+| Duration text | Ends when |
+| --- | --- |
+| Until the end of combat | The combat ends. |
+| Until you are healed at least 1 health slot | You are healed. |
+| Until you take at least 1 HP slot of damage | You lose a health slot. |
+| Ends once you make a check | You make a check. |
+| Until the end of the next action you take | You make your next roll. |
+| Until you die | You are marked defeated. |
+| Until the end of a short rest | A short, long or full rest ends. |
+| Until you complete a long rest | A long or full rest ends. |
+| Until you finish a full day of rest | A full rest ends. |
+| Until you enter a saferoom | You enter a safe room. |
+| Until you leave this floor | You leave the floor. |
+| Until cured with a bandage | Never on its own: remove it by hand. |
+| While the source is active | Never on its own: remove it by hand. |
+
+Other text, such as *until treated with an antidote*, is kept but needs the GM to end it.
+
+## Conditions and stacks
+
+Debuffs replace Foundry's core status effects. There are 27 standard debuffs, available on the token HUD, the sheet's **Add debuff** button, and the **Apply Condition** rule. A standard debuff can:
+
+- stack, if it is stackable;
+- deal Clean Up damage each round, times its stacks;
+- give a penalty to checks, times its stacks;
+- give Disadvantage on checks or attacks;
+- halve Move.
+
+A creature immune to a debuff never gets it (see [Condition Immunity](#condition-immunity)).
+
+Conditions use the same clicks everywhere they show as icons (token HUD, sheets, party frames):
+
+| Click | Does |
+| --- | --- |
+| Left click | Applies it, or adds a stack. |
+| Right click | Takes off a stack, and removes it at the last stack. |
+| Shift-click | Removes it outright. |
+
+## Cooldowns
+
+A skill or spell's **Cooldown**, and an [Inherent Spell](#inherent-spell)'s cooldown, start after a successful use. While one runs, the item can't be used again, and a warning says how long is left. Cooldowns are effects on the actor with no token icon. They expire on the game clock, or on an event such as a long rest.
 
 ## Race, class and background builds
 
