@@ -6,7 +6,7 @@
 | System code (TypeScript, bundled to `dist/crawlspace.mjs`) | `src/` | Source only. `dist/` is built. |
 | Sheets, chat cards and dialogs | `templates/`, `styles/`, `lang/` | Yes |
 | Homebrew and rules compendiums | `packs-src/`, compiled to `packs/` | JSON source only. The LevelDB packs are built. |
-| Game-database content module (`crawlspace-content`) | `build/crawlspace-content` | **No.** It holds book text, is built locally, and is never released. |
+| Game-database content module (`crawlspace-content`) | Built by `npm run packs:content` | **No.** It holds book text. It is built and published from a separate private repository, never with the system. |
 
 ## Setup
 
@@ -34,7 +34,9 @@ npm run link          # junction into %LOCALAPPDATA%/FoundryVTT/Data
 - **Debuffs** replace core status effects.
 - **Combat** keeps Foundry's Combat document. Its phase state lives in `flags.crawlspace.phase`, and "next turn" steps through the phases.
 - **Damage and healing** use chat-card buttons. Players apply damage to tokens they don't own through a socket relay to the active GM.
-- **Party membership** is `flags.crawlspace.inParty` on crawlers.
+- **Party membership** is `flags.crawlspace.inParty` on crawlers. Other parties are the `parties` world setting, and a crawler's other party is `flags.crawlspace.partyId`.
+- **Headshots** are `flags.crawlspace.headshot` on actors.
+- **Region journals** are the journal page types `neighborhood`, `borough`, `city`, `province`, `country` and `floor`. Items that open a document to whoever holds them list its UUID in `flags.crawlspace.grants`.
 - **Imports** record `flags.crawlspace.importKey`, so importing again updates documents in place.
 - **Rounding.** All rules round down (`Math.floor`).
 

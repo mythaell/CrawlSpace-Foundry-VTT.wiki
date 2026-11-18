@@ -21,7 +21,7 @@ The `.zip` exports include images: maps, tiles, portraits and tokens. They are u
 | Homebrew | A **Homebrew** folder |
 | Buffs | A world compendium named **CrawlSpace buffs: _name_** |
 
-Imported party crawlers are added to the party (see [GM Guide](GM-Guide#party-and-crawler-frames)).
+Imported party crawlers are added to the party (see [GM Guide](GM-Guide#parties)).
 
 ## Importing again
 

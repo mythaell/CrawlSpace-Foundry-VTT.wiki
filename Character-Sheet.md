@@ -22,6 +22,7 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
   - **Actions per round:** 2, plus Extra Actions effects.
 - **Immunities, vulnerabilities and resistances**, gathered from all your effects.
 - The **Upkeep** button (see [Player Guide](Player-Guide#upkeep)).
+- The **Kills** button: counts the crawler's kills by kind, from floor bosses down to crawlers, with − and + buttons. They show as skulls and stars on the crawler frame (see [GM Guide](GM-Guide#skulls-and-stars)).
 
 ## Skills and Spells
 
@@ -92,7 +93,7 @@ See [[Effects and Rules]].
 
 ## Pets, Mounts & Minions
 
-Drop a pet, mount or minion actor on the sheet, or make a new one. Followers appear under their crawler in the combat tracker and on its crawler frame.
+Drop a pet, mount or minion actor on the sheet, or make a new one. Followers appear under their crawler in the combat tracker and on its crawler frame. A vehicle is linked the same way; see [GM Guide](GM-Guide#vehicles).
 
 ## Biography
 

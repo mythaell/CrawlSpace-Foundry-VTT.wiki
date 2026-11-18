@@ -33,10 +33,22 @@ The system installs these compendiums:
 | CrawlSpace Rules | Actions | Common actions to drag onto a crawler's Actions table |
 | CrawlSpace Rules | Interrupt Actions | Common interrupt actions |
 
+To leave the three homebrew compendiums out of a world, turn off **Homebrew compendiums** in the system settings. The world reloads.
+
 The published game content (book skills, spells, items, races, classes and so on) is **not** included. It belongs to the books' publisher. Bring in your own content, or import it from the CrawlSpace app (see [[Importing from CrawlSpace]]).
+
+## Optional modules
+
+These modules aren't on Foundry's package list. Ask the system's author for a manifest URL, then use **Install Module → Manifest URL**.
+
+| Module | Adds |
+| --- | --- |
+| **CrawlSpace Atlas** | Generated neighborhood maps, the Atlas editor, zones and traps, a minimap for players, and borough-to-floor maps. See [[CrawlSpace Atlas]]. |
+| **CrawlSpace: Game Content** | Compendiums of the game's content: skills, spells, items, mobs, NPCs and lore. It holds the books' text, so it is private. |
+| **CrawlSpace: Bestiary** | A bestiary window of creature portraits, with buttons to create an actor, use a portrait, or make a token. |
 
 ## First steps in a new world
 
 - **Players:** open the **Build a crawler** character builder to make a character (see [Player Guide](Player-Guide#making-a-crawler)).
-- **GM:** decide who is in the party: right-click a crawler and choose **Add to Party**. Members get a crawler frame (see [GM Guide](GM-Guide#party-and-crawler-frames)).
+- **GM:** decide who is in the party: right-click a crawler and choose **Add to Party**. Members get a crawler frame (see [GM Guide](GM-Guide#parties)).
 - **GM:** when the world has no floor-collapse countdown, you are asked to set one (see [GM Guide](GM-Guide#time-and-timers)).

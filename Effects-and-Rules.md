@@ -132,12 +132,19 @@ Raises the base value itself. A Stat Percent rule works from the base value, so 
 | Field | Meaning |
 | --- | --- |
 | Stat | The stat whose modifier becomes 0. |
+| Lost for | **Everything**, **Attacks and Evade**, **Attacks**, **Evade**, or **Other checks**. |
 
-The stat keeps its value. Its modifier counts as 0, whatever other rules add to it.
+The stat keeps its value. For the rolls it covers, its modifier counts as 0, whatever other rules add to it. Mobs don't roll, so a lost modifier comes off their numbers instead: their Evade and their attacks' to hit.
 
 ```json
 { "key": "dex", "type": "crawlspace.modLoss", "value": true }
 ```
+
+```json
+{ "key": "dex", "type": "crawlspace.modLoss", "value": "attack,evade" }
+```
+
+`true` is **Everything**. Otherwise the value lists the rolls, from `attack`, `evade` and `check`.
 
 #### Evade
 
@@ -266,7 +273,7 @@ Grants a spell the owner can cast without knowing it. It appears with the owner'
 | Field | Meaning |
 | --- | --- |
 | Applies to | Names of skills, spells or weapons, separated by commas. `Weapon` matches every weapon attack. |
-| Formula | A damage formula. `RANK` and `RANK_DIE` use the Rank of the skill or spell the effect is on, or else the Rank of the attack. See [Damage Formulas](Damage-Formulas). |
+| Formula | A damage formula. `RANK` and `RANK_DIE` use the Rank of the skill or spell the effect is on. On a cast buff, they use the Rank it was cast at. Otherwise they use the Rank of the attack. See [Damage Formulas](Damage-Formulas). |
 | Damage types | The bonus damage's types. |
 | Covers | **Named attacks only** (the names in Applies to), **Weapon attacks**, **Skill attacks**, or **Spell attacks**. With Skill or Spell attacks and names in Applies to, only those names count. |
 | Armor piercing | **Yes** makes covered attacks ignore DR. |
@@ -610,8 +617,8 @@ Type a duration, or pick one with the clock. Foundry tracks it on the game clock
 | Until the end of combat | The combat ends. |
 | Until you are healed at least 1 health slot | You are healed. |
 | Until you take at least 1 HP slot of damage | You lose a health slot. |
-| Ends once you make a check | You make a check. |
-| Until the end of the next action you take | You make your next roll. |
+| Ends once you make a check | You make a check (a mob: it declares an attack). |
+| Until the end of the next action you take | You make your next roll (a mob: it declares an attack). |
 | Until you die | You are marked defeated. |
 | Until the end of a short rest | A short, long or full rest ends. |
 | Until you complete a long rest | A long or full rest ends. |
@@ -634,6 +641,39 @@ Debuffs replace Foundry's core status effects. There are 27 standard debuffs, av
 - halve Move.
 
 A creature immune to a debuff never gets it (see [Condition Immunity](#condition-immunity)).
+
+### Rules built into the standard debuffs
+
+Some standard debuffs carry rule elements of their own. They are added when the debuff lands, however it got there: the token HUD, a compendium, an import, or an older condition already in the world (the GM's client fills those in on load).
+
+| Debuff | Rules it carries |
+| --- | --- |
+| Held, Take Down | Attacks against the creature have Advantage. |
+| Queasy, Stunned | Disadvantage on attack rolls and checks. |
+| Shit-Faced | Disadvantage on attack rolls, checks and Evade. |
+| Staggered, Terrified | Disadvantage on attack rolls. |
+| Woozy | Modifier Loss: DEX, for attacks and Evade. |
+
+Mobs don't roll, so a mob's conditions that end on its next check or next action end when it declares an attack.
+
+### Rules built into compendium buffs
+
+Some named buffs from the compendiums get rules that do what they describe. They are matched by name, including Rank versions such as *Astral Paw (Rank 5)*.
+
+| Buff | What it does |
+| --- | --- |
+| Nitrous Oxide, Twinkle Toes | Double Move. |
+| Anti-Piercing | The DR of the armor or shield it is on still counts against Armor Piercing damage, while that piece is worn and not broken. On the actor itself, all its DR counts. |
+| Astral Paw (Rank 5, Rank 15) | A Damage Bonus of `RANK_DIE` on Pugilism and Slice attacks, at the Rank it was cast at. |
+| Good Sleep | Adds the actor's floor to every stat. |
+| Iron Skin Potion | Doubles DR. |
+| Invisible | Advantage on its attacks, Disadvantage on attacks against it. |
+| Replenish Buff | Mana Regeneration: the INT modifier every 10 minutes. |
+| You are full! | Health Regeneration: 2 slots every hour. |
+| Water Breathing (Rank 10, Rank 15) | Advantage on Swimming checks. |
+| Recovery, Restore | Act once when they land: Recovery fills Health, Restore fills Mana. Then they are removed. |
+
+Anti-Piercing shows on the Rules list as a **Special (other)** rule with the key `antiPiercing`.
 
 Conditions use the same clicks everywhere they show as icons (token HUD, sheets, party frames):
 

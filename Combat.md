@@ -39,6 +39,28 @@ The answers resolve like this:
 
 In Mob Actions Resolution, **Roll damage** on the declaration rolls damage for every target that was hit. Area attacks hit automatically.
 
+### Mob Advantage and Disadvantage
+
+The GM doesn't roll a d20 for mobs, so Advantage and Disadvantage move the mob's numbers instead:
+
+- **Advantage** adds 5 to the attack's to hit (or the mob's Evade, or whatever is being rolled against).
+- **Disadvantage** takes 5 off.
+
+The declaration dialog's **Mob Advantage** picks the mode:
+
+- **From effects** (the default) works it out from the mob's own effects and debuffs, and each target's conditions, such as Held, or standing in Confusing Fog.
+- **Normal**, **Advantage** or **Disadvantage** sets it by hand.
+
+Reasons for Advantage and Disadvantage cancel one for one, and whatever is left counts once. The declaration card shows each target's to hit and mode.
+
+Against a Disadvantaged attack, each target's **Evade is free**. A crawler whose free Evade fails can spend an Action on **Evade again**.
+
+A mob that loses a stat modifier (such as DEX from Woozy) loses it from its Evade and its attacks' to hit.
+
+## Boss fights
+
+Starting a combat with a visible boss shows the boss battle splash to everyone, and a health bar for each boss runs across the top of the screen. See [[Boss Battles]].
+
 ## Crawler attacks
 
 In the Crawler Action Phase crawlers attack from their sheet:
@@ -71,14 +93,18 @@ When Clean Up starts, the system:
 
 ## Areas and auras
 
-Spells and skills with an **Area** place Foundry measured templates (circle, cone, rectangle or line) from their chat card:
+Spells and skills with an **Area** place Foundry Regions (circle, cone, rectangle or line) from their chat card:
 
 - Click to place the area.
 - The mouse wheel turns it; right-click skips it.
 
 An area can grow with rank: the highest tier the rank reaches is used. An area marked **At end** is placed at the far end of the first one, such as a fireball at the end of its line.
 
-A circle with an **aura** or **dread** rides on the caster's token. It gives its conditions to the tokens inside. You choose whether it works on allies, enemies or everyone, and whether it includes the caster.
+A circle with an **aura** or **dread** rides on the caster's token. It gives its conditions to the tokens inside, and takes them away as they leave. You choose whether it works on allies, enemies or everyone, and whether it includes the caster. The caster carries a marker condition for the aura, timed by the spell's duration; removing either removes both.
+
+Some placed areas work as auras too. Confusing Fog gives each ally inside it, the caster included, the spell's condition while they stay in the fog, so mobs attack them with Disadvantage.
+
+A placed area goes when its spell's duration runs out, or with the combat for "end of combat" durations.
 
 ## Time in combat
 

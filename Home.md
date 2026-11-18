@@ -8,7 +8,16 @@ CrawlSpace is a game system for **Foundry Virtual Tabletop V14**. It covers:
 - the standard debuffs;
 - five-phase Mob/Crawler combat.
 
-It also brings in the tools from the CrawlSpace app: party frames, upkeep and advancement, time and countdowns, grinding, crawler awards, loot boxes, and a character builder.
+It also brings in the tools from the CrawlSpace app:
+
+- party frames with kill counts;
+- upkeep and advancement, time and countdowns, grinding;
+- crawler awards and loot boxes;
+- a character builder and a token maker;
+- boss battles, vehicles, races and chases;
+- journals for neighborhoods, boroughs and everything up to floors.
+
+The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps and adds a minimap for players.
 
 ## Start here
 
@@ -18,6 +27,9 @@ It also brings in the tools from the CrawlSpace app: party frames, upkeep and ad
 | A player | [[Player Guide]] and [[Character Sheet]] |
 | Running combat | [[Combat]] |
 | The GM | [[GM Guide]] |
+| Running a boss fight | [[Boss Battles]] |
+| Writing up neighborhoods and boroughs | [[Atlas Journals]] |
+| Generating maps | [[CrawlSpace Atlas]] |
 | Writing buffs, debuffs or item effects | [[Effects and Rules]] |
 | Writing damage or healing formulas | [[Damage Formulas]] |
 | Bringing characters or parties over from the app | [[Importing from CrawlSpace]] |
@@ -37,6 +49,6 @@ The system uses Foundry's own tools wherever they work the same way:
 - **Content:** compendiums for content and RollTables for tables.
 - **Macros:** the macro hotbar.
 - **Time:** the world clock.
-- **Areas:** measured templates.
+- **Areas:** Regions.
 
 CrawlSpace adds to them where its rules differ. For example, "next turn" moves through the five phases instead of initiative order.

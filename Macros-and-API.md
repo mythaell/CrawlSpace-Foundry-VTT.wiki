@@ -31,6 +31,13 @@ Script macros can call the system through `game.crawlspace`:
 | `importCharacter(json)` | Imports one CrawlSpace character from its parsed JSON. |
 | `fillActorDamage(actor)` | Fills missing skill and spell damage from the compendiums. |
 | `calibrateGrid(scene?)` | Starts grid calibration on a scene (the viewed one by default). |
+| `startBossBattle()` | GM. Shows the boss battle splash to everyone (see [[Boss Battles]]). |
+| `openHeadshotMaker(actor)` | Opens the headshot maker for an actor. |
+| `openTokenMaker(actor, {source, foreground})` | Opens the token maker. `source` is the image to start from. `foreground` is the same picture on transparency, used as the creature's own layer for pop-out art. |
+| `openParties()` | GM. Opens the Parties window. |
+| `openNeighborhoodBuilder()` | Opens the neighborhood builder (see [[Atlas Journals]]). |
+| `createBlankJournal(tier, folderId?)` | Makes a blank neighborhood, borough, city, province, country or floor page. |
+| `compileFieldGuide(boroughPage)` | Compiles a borough's Field Guide journal and item. |
 | `config` | The system's configuration: damage types, debuffs, phases and so on. |
 
 Example: a long rest for every selected crawler token.

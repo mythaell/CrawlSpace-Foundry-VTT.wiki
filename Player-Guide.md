@@ -17,7 +17,15 @@ The builder has six steps:
 5. **Starting gear.** Clothing, a useful item, something weird, and your starting weapon. You can also leave this for later.
 6. **Recap & confirmation.**
 
-Skills, spells and weapons that match a compendium entry copy its properties. Anything without a match is created with only its name and starting rank, for the GM to fill in.
+Skills, spells and weapons that match a compendium entry copy its properties. Anything without a match is created with only its name and starting rank, for the GM to fill in. The starting weapon shows on the Attacks table, ready to attack.
+
+A name typed in **Create Actor** before opening the builder is kept. The backgrounds you chose fill in the sheet's background fields.
+
+### Adding a race, class or background later
+
+On the sheet, the search button beside the race, class, background and deity fields opens the compendiums that hold them, at the right folder. Drop one onto the sheet to fill the field. A race or class also brings its benefits and detriments as abilities.
+
+Dropping a background on a crawler asks for two of its three skills, which are added at that stage's rank. A background's sheet asks human or animal first; animal backgrounds use the animal stage names.
 
 ## Your sheet
 
@@ -90,7 +98,7 @@ Drag any of these onto Foundry's macro hotbar to make a macro that uses it:
 
 ## Equipment
 
-**Equipment**, on the Inventory tab, opens the paper doll. Drop gear on a slot to wear it:
+**Equipment**, on the Inventory tab, opens the equipment slots, laid out like a body: head; arms, torso and legs; hands and feet; then both hands. An empty slot shows an icon for what goes there. Drop gear on a slot to wear it:
 
 - **Weapons and shields** go in a hand. Equipping a two-handed weapon puts away what was in your hands.
 - **Accessories** have their own area.
@@ -110,6 +118,8 @@ The **Upkeep** button on your sheet offers:
 
 Player upkeep is off unless the GM turns on **Allow player upkeep without time skips**. When it is on, your choice goes to the GM as a request. The GM approves or declines it. Player upkeep never moves the clock.
 
+A rest posts one card for the whole party, showing what each crawler got back.
+
 ## Making a token
 
 **Make token** turns a portrait into a round token, like the token maker in the CrawlSpace app. Open it from the menu (⋮) at the top of any actor sheet you own, or right-click the actor in the Actors sidebar.
@@ -122,6 +132,18 @@ Player upkeep is off unless the GM turns on **Allow player upkeep without time s
   - Switch the tool to **Reveal** or **Erase** and brush to adjust what pops out. The faint silhouette shows where the creature is.
 - **Use token** saves the PNG into the world and makes it the actor's token. Linked tokens already on scenes change too. A pop-out token is drawn larger than its square so the art can spill over. Opened from a token's own sheet, it changes only that token.
 - **Download PNG** saves the file to your computer instead. Players who can't upload files in this world only get this button.
+
+## Making a headshot
+
+**Make headshot**, next to **Make token** in the same menus, crops a headshot from your portrait for the boss battle splash. See [[Boss Battles]].
+
+## Crawler frames
+
+Every player sees the whole party's crawler frames beside the scene list: health, mana, defenses, effects and followers. Skulls and stars beside a name count that crawler's kills. Click a name to open the sheet, if you can see it. Each player can turn the skulls and stars, and the player names, off in the system settings.
+
+## The minimap
+
+The round radar in the corner shows the scene and the tokens you can see. Drag it to move it, and use **Minimap** in the token controls to hide it. With the [[CrawlSpace Atlas]] module, it is replaced by Atlas's minimap.
 
 ## Token tooltips
 
