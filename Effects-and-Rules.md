@@ -77,7 +77,7 @@ Every rule also has a **When** field. It defaults to **Always (no trigger)**; se
 | Stats | [Enhanced Stat Bonus](#enhanced-stat-bonus), [Base Stat Bonus](#base-stat-bonus), [Stat Modifier](#stat-modifier), [Stat Percent](#stat-percent), [Modifier Loss](#modifier-loss), [Evade](#evade), [Move](#move), [Step](#step) |
 | Skills & spells | [Enhanced Skill Rank](#enhanced-skill-rank--enhanced-spell-rank), [Enhanced Spell Rank](#enhanced-skill-rank--enhanced-spell-rank), [Base Skill Rank](#base-skill-rank--base-spell-rank), [Base Spell Rank](#base-skill-rank--base-spell-rank), [Rank Cap](#rank-cap), [Advantage / Disadvantage](#advantage--disadvantage), [Inherent Spell](#inherent-spell) |
 | Attacks | [Damage Bonus](#damage-bonus), [Armor Piercing](#armor-piercing) |
-| Damage response | [Damage Reduction](#damage-reduction), [Damage Type Resistance](#damage-type-resistance--vulnerability--immunity), [Damage Type Vulnerability](#damage-type-resistance--vulnerability--immunity), [Damage Type Immunity](#damage-type-resistance--vulnerability--immunity), [Condition Immunity](#condition-immunity), [Magic Damage Cap](#magic-damage-cap), [Half Area Damage](#half-area-damage) |
+| Damage response | [Damage Reduction](#damage-reduction), [Anti-Piercing](#anti-piercing) (not in the list; see its section), [Damage Type Resistance](#damage-type-resistance--vulnerability--immunity), [Damage Type Vulnerability](#damage-type-resistance--vulnerability--immunity), [Damage Type Immunity](#damage-type-resistance--vulnerability--immunity), [Condition Immunity](#condition-immunity), [Magic Damage Cap](#magic-damage-cap), [Half Area Damage](#half-area-damage) |
 | Health | [Health Bonus](#health-bonus), [Shield](#shield), [Health Regeneration](#health-regeneration--mana-regeneration) |
 | Mana | [Mana](#mana), [Mana Regeneration](#health-regeneration--mana-regeneration) |
 | Special | [Apply Condition](#apply-condition), [Note](#note), [Hotlist Slots](#hotlist-slots), [Extra Actions](#extra-actions), [Clean Up Damage](#clean-up-damage), [Light](#light), [Raise as Minion](#raise-as-minion), [Custom](#custom) |
@@ -426,7 +426,7 @@ No fields. Attacks made with the item this effect is on ignore DR. Put it on the
 | A [Damage Bonus](#damage-bonus) with **Armor piercing: Yes** | An effect on the actor that makes *other* attacks pierce, such as a buff on all weapon attacks or on named skills. |
 | An Armor Piercing rule (this one) | Piercing that can be switched off, that needs the weapon equipped, or that comes with a Rank. |
 
-The target's DR is skipped. Anti-Piercing armor still counts its DR against piercing damage (see [Rules built into compendium buffs](#rules-built-into-compendium-buffs)).
+The target's DR is skipped, unless it has [Anti-Piercing](#anti-piercing).
 
 ### Damage response
 
@@ -441,6 +441,41 @@ The target's DR is skipped. Anti-Piercing armor still counts its DR against pier
   "key": "system.dr.bonus",
   "type": "add",
   "value": 2
+}
+```
+
+#### Anti-Piercing
+
+Armor Piercing attacks normally skip DR. **Anti-Piercing** lets some DR stop them anyway. Like Armor Piercing, it cares which item it is on:
+
+| Effect is on | DR that still counts against piercing |
+| --- | --- |
+| A piece of armor or a shield (an equipment item) | That piece's DR, while it is equipped and not broken. A shield counts its DR left after failed Shield Blocks. |
+| The actor itself (no item) | All the actor's DR. |
+| Any other item (a tattoo, a skill…) | None. |
+
+With several Anti-Piercing pieces, their DR adds up, but never past the actor's total DR. Damage that isn't Armor Piercing uses DR as usual.
+
+**Adding it.** Anti-Piercing isn't in the **New Rule Element** list. Either:
+
+- **Name the effect "Anti-Piercing".** A new effect with that name gets the rule automatically, on an item or an actor. The compendium's Anti-Piercing buff works this way. Renaming an existing effect doesn't add it.
+- **Or add it with a [Custom](#custom) rule:** key `antiPiercing`, change type `crawlspace.special`, value `{"target":""}`.
+
+Either way it shows on the Rules list as **Special (other)**.
+
+**Example: anti-piercing plate.**
+
+1. Open the armor's sheet and go to its **Effects** tab.
+2. Create an effect named *Anti-Piercing*, and leave **Applies to the owner** on.
+3. Equip the armor. Its DR now counts against Armor Piercing attacks. Other armor the wearer has doesn't.
+
+```json
+{
+  "key": "antiPiercing",
+  "type": "crawlspace.special",
+  "value": {
+    "target": ""
+  }
 }
 ```
 
@@ -937,7 +972,7 @@ Some named buffs from the compendiums get rules that do what they describe. They
 | Buff | What it does |
 | --- | --- |
 | Nitrous Oxide, Twinkle Toes | Double Move. |
-| Anti-Piercing | The DR of the armor or shield it is on still counts against Armor Piercing damage, while that piece is worn and not broken. On the actor itself, all its DR counts. |
+| Anti-Piercing | The DR of the armor or shield it is on still counts against Armor Piercing damage. See [Anti-Piercing](#anti-piercing). |
 | Astral Paw (Rank 5, Rank 15) | A Damage Bonus of `RANK_DIE` on Pugilism and Slice attacks, at the Rank it was cast at. |
 | Good Sleep | Adds the actor's floor to every stat. |
 | Iron Skin Potion | Doubles DR. |
@@ -946,8 +981,6 @@ Some named buffs from the compendiums get rules that do what they describe. They
 | You are full! | Health Regeneration: 2 slots every hour. |
 | Water Breathing (Rank 10, Rank 15) | Advantage on Swimming checks. |
 | Recovery, Restore | Act once when they land: Recovery fills Health, Restore fills Mana. Then they are removed. |
-
-Anti-Piercing shows on the Rules list as a **Special (other)** rule with the key `antiPiercing`.
 
 Conditions use the same clicks everywhere they show as icons (token HUD, sheets, party frames):
 
