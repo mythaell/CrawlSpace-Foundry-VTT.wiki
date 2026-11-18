@@ -384,6 +384,26 @@ The formula is added to every attack it covers. Stacks multiply it: 3 stacks of 
 
 No fields. Attacks made with the item this effect is on ignore DR. Put it on the weapon, skill or spell itself. On an actor's own effect it does nothing; use a Damage Bonus marked Armor piercing instead.
 
+> **Armor Piercing works differently from the other rules.** Most rules change the actor. This one marks the *item*: it only affects attacks made with the weapon, skill or spell whose effect holds it. It doesn't matter what the effect does to the owner otherwise.
+>
+> A weapon attack counts both the weapon and the skill it uses. So the rule can go:
+>
+> - **on the weapon**: only that weapon's attacks pierce;
+> - **on the skill** (such as a weapon skill): every attack made with that skill pierces, whatever the weapon.
+>
+> The effect holding it must still be active on the owner:
+>
+> - **Applies to the owner** is **on** (the item's Effects tab says **On self**);
+> - a weapon must be **equipped**, and not broken;
+> - on a skill or spell, a **Required Rank** makes it a Rank upgrade.
+
+**Example: a piercing spear.**
+
+1. Open the spear's sheet and go to its **Effects** tab. Create an effect, such as *Piercing Tip*.
+2. Leave **Applies to the owner** on.
+3. On the effect's **Rules**, add **Armor Piercing**. It has no fields.
+4. Equip the spear. Its attacks on the Attacks table now ignore DR.
+
 ```json
 {
   "key": "armorPiercing",
@@ -394,6 +414,19 @@ No fields. Attacks made with the item this effect is on ignore DR. Put it on the
   }
 }
 ```
+
+**Example: a skill that pierces from Rank 10.** On the skill's Effects tab, create an effect with **Required Rank** 10 and an **Armor Piercing** rule. Every attack made with the skill ignores DR once it reaches Rank 10.
+
+**Other ways to pierce armor:**
+
+| Where | Use it for |
+| --- | --- |
+| The **Armor piercing** box under an item's **Damage** | A weapon, skill or spell that always pierces. No effect needed. |
+| The **Armor piercing** box on an Attacks table row (the pen) | One attack row only. |
+| A [Damage Bonus](#damage-bonus) with **Armor piercing: Yes** | An effect on the actor that makes *other* attacks pierce, such as a buff on all weapon attacks or on named skills. |
+| An Armor Piercing rule (this one) | Piercing that can be switched off, that needs the weapon equipped, or that comes with a Rank. |
+
+The target's DR is skipped. Anti-Piercing armor still counts its DR against piercing damage (see [Rules built into compendium buffs](#rules-built-into-compendium-buffs)).
 
 ### Damage response
 
