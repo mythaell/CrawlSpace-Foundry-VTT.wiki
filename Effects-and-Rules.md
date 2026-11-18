@@ -13,7 +13,7 @@ This page covers the effect sheet, every rule element, triggers, durations, and 
 | Duration | Duration text, typed or picked with the clock. See [Durations](#durations). |
 | Required Rank | On a skill or spell: the effect only works once that skill or spell reaches this Rank. |
 | Cast at Rank | The Rank the spell was cast at. It is filled in when a spell is cast. |
-| Applies to the owner | Only on an item's effect. Off means the effect is for targets. See [Where effects come from](#where-effects-come-from). |
+| Applies to the owner | Only on an item's effect. Off means the effect is for targets. See [Where effects come from](#where-effects-come-from). An effect with triggered rules, such as one that applies a condition when you hit, needs this on. |
 | Description | Free text. |
 | Rules | The effect's rule elements. |
 
@@ -43,7 +43,18 @@ A player can apply it to a token they don't own: the active GM applies it for th
 
 ## How rules are stored
 
-Each rule element is one Active Effect change: `{ "key", "type", "value", "phase": "initial" }`. The examples below show that JSON, which is what **Edit as JSON** shows. You only need it for the [Custom](#custom) rule or to check a rule.
+Each rule element is one Active Effect change: `{ "key", "type", "value", "phase": "initial" }`. **Edit as JSON** shows that JSON. You only need it for the [Custom](#custom) rule or to check a rule.
+
+The examples on this page leave out `"phase": "initial"`. For `crawlspace.special` and `crawlspace.triggered` changes, they also show `value` unpacked as nested JSON so it is easier to read. In the stored change and in **Edit as JSON**, that `value` is one JSON string, with its quotes escaped:
+
+```json
+{
+  "key": "lightOrb",
+  "type": "crawlspace.special",
+  "value": "{\"target\":\"20\",\"value\":\"30\",\"dimFeet\":\"40\"}",
+  "phase": "initial"
+}
+```
 
 There are three kinds of `type`:
 
@@ -85,7 +96,11 @@ All results round down.
 Adds to the stat's enhanced bonus, on top of its base value.
 
 ```json
-{ "key": "system.attributes.str.bonus", "type": "add", "value": 2 }
+{
+  "key": "system.attributes.str.bonus",
+  "type": "add",
+  "value": 2
+}
 ```
 
 *A belt that gives +2 STR.*
@@ -100,7 +115,11 @@ Adds to the stat's enhanced bonus, on top of its base value.
 Raises the base value itself. A Stat Percent rule works from the base value, so it counts this bonus.
 
 ```json
-{ "key": "system.attributes.con.value", "type": "add", "value": 1 }
+{
+  "key": "system.attributes.con.value",
+  "type": "add",
+  "value": 1
+}
 ```
 
 #### Stat Modifier
@@ -111,7 +130,11 @@ Raises the base value itself. A Stat Percent rule works from the base value, so 
 | Value | Added to the stat's modifier, not the stat. |
 
 ```json
-{ "key": "system.attributes.dex.modBonus", "type": "add", "value": 1 }
+{
+  "key": "system.attributes.dex.modBonus",
+  "type": "add",
+  "value": 1
+}
 ```
 
 #### Stat Percent
@@ -124,7 +147,11 @@ Raises the base value itself. A Stat Percent rule works from the base value, so 
 `10` on a base STR of 25 adds 2 (10% of 25 is 2.5, rounded down).
 
 ```json
-{ "key": "str", "type": "crawlspace.statPercent", "value": 10 }
+{
+  "key": "str",
+  "type": "crawlspace.statPercent",
+  "value": 10
+}
 ```
 
 #### Modifier Loss
@@ -137,11 +164,19 @@ Raises the base value itself. A Stat Percent rule works from the base value, so 
 The stat keeps its value. For the rolls it covers, its modifier counts as 0, whatever other rules add to it. Mobs don't roll, so a lost modifier comes off their numbers instead: their Evade and their attacks' to hit.
 
 ```json
-{ "key": "dex", "type": "crawlspace.modLoss", "value": true }
+{
+  "key": "dex",
+  "type": "crawlspace.modLoss",
+  "value": true
+}
 ```
 
 ```json
-{ "key": "dex", "type": "crawlspace.modLoss", "value": "attack,evade" }
+{
+  "key": "dex",
+  "type": "crawlspace.modLoss",
+  "value": "attack,evade"
+}
 ```
 
 `true` is **Everything**. Otherwise the value lists the rolls, from `attack`, `evade` and `check`.
@@ -153,7 +188,11 @@ The stat keeps its value. For the rolls it covers, its modifier counts as 0, wha
 | Value | Added to Evade. |
 
 ```json
-{ "key": "system.evade.bonus", "type": "add", "value": 1 }
+{
+  "key": "system.evade.bonus",
+  "type": "add",
+  "value": 1
+}
 ```
 
 #### Move
@@ -165,7 +204,11 @@ The stat keeps its value. For the rolls it covers, its modifier counts as 0, wha
 A crawler's Move is 20 plus this bonus, halved by debuffs that halve Move.
 
 ```json
-{ "key": "system.move.bonus", "type": "add", "value": 10 }
+{
+  "key": "system.move.bonus",
+  "type": "add",
+  "value": 10
+}
 ```
 
 #### Step
@@ -177,7 +220,11 @@ A crawler's Move is 20 plus this bonus, halved by debuffs that halve Move.
 A crawler's Step is 10 plus this bonus.
 
 ```json
-{ "key": "system.step.bonus", "type": "add", "value": 5 }
+{
+  "key": "system.step.bonus",
+  "type": "add",
+  "value": 5
+}
 ```
 
 ### Skills & spells
@@ -192,11 +239,19 @@ A crawler's Step is 10 plus this bonus.
 Added on top of the base Rank. The total can't go past the Rank cap (15, or 20 with a [Rank Cap](#rank-cap)).
 
 ```json
-{ "key": "Lockpicking", "type": "crawlspace.skillRank", "value": 2 }
+{
+  "key": "Lockpicking",
+  "type": "crawlspace.skillRank",
+  "value": 2
+}
 ```
 
 ```json
-{ "key": "Fireball, Frost Bolt", "type": "crawlspace.spellRank", "value": 1 }
+{
+  "key": "Fireball, Frost Bolt",
+  "type": "crawlspace.spellRank",
+  "value": 1
+}
 ```
 
 #### Base Skill Rank / Base Spell Rank
@@ -209,7 +264,11 @@ Added on top of the base Rank. The total can't go past the Rank cap (15, or 20 w
 Base ranks count as the skill's own Rank, before enhanced bonuses. A race, class or background build uses these.
 
 ```json
-{ "key": "Swordsmanship", "type": "crawlspace.baseSkillRank", "value": 2 }
+{
+  "key": "Swordsmanship",
+  "type": "crawlspace.baseSkillRank",
+  "value": 2
+}
 ```
 
 Skill and spell rank bonuses also count toward **Required Rank**, unless the rank bonus is itself on a rank-gated effect.
@@ -229,7 +288,14 @@ Lets the named skills and spells advance to Rank 20 instead of 15. It only works
 Gear and temporary buffs can't raise a cap. The plain Heal spell always stays at Rank 1.
 
 ```json
-{ "key": "rankCap", "type": "crawlspace.special", "value": "{\"target\":\"*\",\"value\":\"20\"}" }
+{
+  "key": "rankCap",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "*",
+    "value": "20"
+  }
+}
 ```
 
 #### Advantage / Disadvantage
@@ -243,11 +309,19 @@ Gear and temporary buffs can't raise a cap. The plain Heal spell always stays at
 Advantage and Disadvantage cancel out, however many of each apply. **Attacks against you** applies to anyone attacking the effect's owner. When the owner rolls Evade instead (a crawler against a mob), it is flipped: attacks against you with Disadvantage give your Evade roll Advantage.
 
 ```json
-{ "key": "attackMode:Ranged", "type": "crawlspace.rollMode", "value": "advantage" }
+{
+  "key": "attackMode:Ranged",
+  "type": "crawlspace.rollMode",
+  "value": "advantage"
+}
 ```
 
 ```json
-{ "key": "incomingAttackMode:All", "type": "crawlspace.rollMode", "value": "disadvantage" }
+{
+  "key": "incomingAttackMode:All",
+  "type": "crawlspace.rollMode",
+  "value": "disadvantage"
+}
 ```
 
 The key is `<roll>:<applies to>`, where `<roll>` is `attackMode`, `checkMode`, `evadeMode` or `incomingAttackMode`.
@@ -263,7 +337,15 @@ The key is `<roll>:<applies to>`, where `<roll>` is `attackMode`, `checkMode`, `
 Grants a spell the owner can cast without knowing it. It appears with the owner's inherent spells. It is looked up by name in the world, then in the compendiums, and cast as a temporary copy at the given Rank. It never costs mana. The cooldown starts after a successful cast.
 
 ```json
-{ "key": "inherentSpell", "type": "crawlspace.special", "value": "{\"target\":\"Magic Missile\",\"value\":\"3\",\"cooldown\":\"1 hour\"}" }
+{
+  "key": "inherentSpell",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "Magic Missile",
+    "value": "3",
+    "cooldown": "1 hour"
+  }
+}
 ```
 
 ### Attacks
@@ -284,7 +366,15 @@ The formula is added to every attack it covers. Stacks multiply it: 3 stacks of 
 {
   "key": "damageBonus",
   "type": "crawlspace.special",
-  "value": "{\"target\":\"Weapon\",\"value\":\"1d6\",\"damageTypes\":[\"Fire\"],\"damageScope\":\"weapon\",\"armorPiercing\":false}"
+  "value": {
+    "target": "Weapon",
+    "value": "1d6",
+    "damageTypes": [
+      "Fire"
+    ],
+    "damageScope": "weapon",
+    "armorPiercing": false
+  }
 }
 ```
 
@@ -295,7 +385,14 @@ The formula is added to every attack it covers. Stacks multiply it: 3 stacks of 
 No fields. Attacks made with the item this effect is on ignore DR. Put it on the weapon, skill or spell itself. On an actor's own effect it does nothing; use a Damage Bonus marked Armor piercing instead.
 
 ```json
-{ "key": "armorPiercing", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"\"}" }
+{
+  "key": "armorPiercing",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "",
+    "value": ""
+  }
+}
 ```
 
 ### Damage response
@@ -307,7 +404,11 @@ No fields. Attacks made with the item this effect is on ignore DR. Put it on the
 | Value | Added to DR. |
 
 ```json
-{ "key": "system.dr.bonus", "type": "add", "value": 2 }
+{
+  "key": "system.dr.bonus",
+  "type": "add",
+  "value": 2
+}
 ```
 
 #### Damage Type Resistance / Vulnerability / Immunity
@@ -319,7 +420,11 @@ No fields. Attacks made with the item this effect is on ignore DR. Put it on the
 Adds the type to the owner's resistances, vulnerabilities or immunities. Damage applies them automatically.
 
 ```json
-{ "key": "system.traits.resistances", "type": "add", "value": "Fire" }
+{
+  "key": "system.traits.resistances",
+  "type": "add",
+  "value": "Fire"
+}
 ```
 
 The other keys are `system.traits.vulnerabilities` and `system.traits.immunities`.
@@ -333,7 +438,11 @@ The other keys are `system.traits.vulnerabilities` and `system.traits.immunities
 The owner can't get that debuff. If they already have it, or a condition with the same name, it is removed and the System AI posts about it in chat.
 
 ```json
-{ "key": "system.traits.conditionImmunities", "type": "add", "value": "Poisoned" }
+{
+  "key": "system.traits.conditionImmunities",
+  "type": "add",
+  "value": "Poisoned"
+}
 ```
 
 #### Magic Damage Cap
@@ -345,7 +454,14 @@ The owner can't get that debuff. If they already have it, or a condition with th
 Magic damage from that kind of source is capped at what the attack would deal at its first tier: one die per dice group, so `3d8+5` is capped at a `1d8+5` roll.
 
 ```json
-{ "key": "magicDamageCap", "type": "crawlspace.special", "value": "{\"target\":\"Spells\",\"value\":\"\"}" }
+{
+  "key": "magicDamageCap",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "Spells",
+    "value": ""
+  }
+}
 ```
 
 #### Half Area Damage
@@ -353,7 +469,14 @@ Magic damage from that kind of source is capped at what the attack would deal at
 No fields. Damage from area attacks is halved before anything else applies.
 
 ```json
-{ "key": "areaDamageHalf", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"\"}" }
+{
+  "key": "areaDamageHalf",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "",
+    "value": ""
+  }
+}
 ```
 
 ### Health
@@ -368,7 +491,11 @@ No fields. Damage from area attacks is halved before anything else applies.
 Each health slot's health is the CON modifier plus its bonuses.
 
 ```json
-{ "key": "1,2,3", "type": "crawlspace.healthBonus", "value": 2 }
+{
+  "key": "1,2,3",
+  "type": "crawlspace.healthBonus",
+  "value": 2
+}
 ```
 
 #### Shield
@@ -382,7 +509,15 @@ Each health slot's health is the CON modifier plus its bonuses.
 Temporary shield slots on a condition. Each slot absorbs up to its damage per slot. When the last slot is used, the condition ends. The effect sheet shows the slots left.
 
 ```json
-{ "key": "shield", "type": "crawlspace.special", "value": "{\"target\":\"10\",\"value\":\"CON\",\"scope\":\"all\"}" }
+{
+  "key": "shield",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "10",
+    "value": "CON",
+    "scope": "all"
+  }
+}
 ```
 
 In the JSON, `target` is the damage per slot and `value` is the slot count.
@@ -399,11 +534,31 @@ In the JSON, `target` is the damage per slot and `value` is the slot count.
 Regeneration counts game time, so it keeps running outside combat and during rests. A timed effect only regenerates while it lasts.
 
 ```json
-{ "key": "manaPerRound", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"INT\",\"interval\":\"1 minute\",\"fastInterval\":\"1 round\",\"fastStat\":\"INT\"}" }
+{
+  "key": "manaPerRound",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "",
+    "value": "INT",
+    "interval": "1 minute",
+    "fastInterval": "1 round",
+    "fastStat": "INT"
+  }
+}
 ```
 
 ```json
-{ "key": "regenPerRound", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"1\",\"interval\":\"10 minutes\",\"fastInterval\":\"\",\"fastStat\":\"\"}" }
+{
+  "key": "regenPerRound",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "",
+    "value": "1",
+    "interval": "10 minutes",
+    "fastInterval": "",
+    "fastStat": ""
+  }
+}
 ```
 
 ### Mana
@@ -415,7 +570,11 @@ Regeneration counts game time, so it keeps running outside combat and during res
 | Value | Added to max mana. |
 
 ```json
-{ "key": "system.mana.bonus", "type": "add", "value": 5 }
+{
+  "key": "system.mana.bonus",
+  "type": "add",
+  "value": 5
+}
 ```
 
 Mana Regeneration is under [Health Regeneration / Mana Regeneration](#health-regeneration--mana-regeneration).
@@ -432,11 +591,37 @@ Mana Regeneration is under [Health Regeneration / Mana Regeneration](#health-reg
 
 Always triggered. It has no **Always** option, and a new one starts on **Amazing Success**. Immunities still apply.
 
+> **Put this rule on an effect that applies to you, even when the condition is for your target.**
+>
+> A trigger only fires from effects that are active on the one rolling, or the one being attacked. The effect holding this rule works for its *owner*: it watches the owner's rolls. **Applies to** on the rule decides who gets the condition.
+>
+> So for "when I hit something, it becomes Burned":
+>
+> 1. On the item, the effect's **Applies to the owner** is **on**. The item's Effects tab labels it **On self**.
+> 2. The rule's **When** is the hit you want, such as **Any success** or **Critical Success**.
+> 3. The rule's **Applies to** is **The other side**.
+>
+> On a weapon, the effect must also be equipped to work. If **Applies to the owner** is off, the effect is a condition for targets: it never sits on the attacker, so its trigger never fires.
+>
+> On a spell, the item's Effects tab labels it **On self when cast**: casting the spell puts the effect on the caster. That copy belongs to the caster, not the spell, so its trigger fires for any of the caster's rolls while it lasts.
+
 ```json
 {
   "key": "applyCondition",
   "type": "crawlspace.triggered",
-  "value": "{\"when\":\"rollCritSuccess\",\"timing\":\"after\",\"change\":{\"key\":\"applyCondition\",\"type\":\"crawlspace.special\",\"value\":\"{\\\"condition\\\":\\\"Burned\\\",\\\"stacks\\\":1,\\\"target\\\":\\\"other\\\"}\"}}"
+  "value": {
+    "when": "rollCritSuccess",
+    "timing": "after",
+    "change": {
+      "key": "applyCondition",
+      "type": "crawlspace.special",
+      "value": {
+        "condition": "Burned",
+        "stacks": 1,
+        "target": "other"
+      }
+    }
+  }
 }
 ```
 
@@ -454,7 +639,17 @@ Always triggered; a new one starts on **You are critically hit**. The text is ad
 {
   "key": "note",
   "type": "crawlspace.triggered",
-  "value": "{\"when\":\"hitCrit\",\"timing\":\"before\",\"change\":{\"key\":\"note\",\"type\":\"crawlspace.special\",\"value\":\"{\\\"text\\\":\\\"The amulet cracks. Roll on the curse table.\\\"}\"}}"
+  "value": {
+    "when": "hitCrit",
+    "timing": "before",
+    "change": {
+      "key": "note",
+      "type": "crawlspace.special",
+      "value": {
+        "text": "The amulet cracks. Roll on the curse table."
+      }
+    }
+  }
 }
 ```
 
@@ -465,7 +660,11 @@ Always triggered; a new one starts on **You are critically hit**. The text is ad
 | Value | Added to hotlist capacity (10 by default). |
 
 ```json
-{ "key": "system.hotlist.bonus", "type": "add", "value": 2 }
+{
+  "key": "system.hotlist.bonus",
+  "type": "add",
+  "value": 2
+}
 ```
 
 #### Extra Actions
@@ -475,7 +674,11 @@ Always triggered; a new one starts on **You are critically hit**. The text is ad
 | Value | Actions added each round, on top of the usual 2 (up to 20 extra). |
 
 ```json
-{ "key": "system.actions.extra", "type": "add", "value": 1 }
+{
+  "key": "system.actions.extra",
+  "type": "add",
+  "value": 1
+}
 ```
 
 #### Clean Up Damage
@@ -488,7 +691,16 @@ Always triggered; a new one starts on **You are critically hit**. The text is ad
 Rolled against the condition's owner at each round's Clean Up, times its stacks. Standard debuffs that deal damage have this built in. A condition's own Clean Up Damage rule replaces the debuff's.
 
 ```json
-{ "key": "cleanup", "type": "crawlspace.special", "value": "{\"value\":\"1d6+F\",\"damageTypes\":[\"Acid\"]}" }
+{
+  "key": "cleanup",
+  "type": "crawlspace.special",
+  "value": {
+    "value": "1d6+F",
+    "damageTypes": [
+      "Acid"
+    ]
+  }
+}
 ```
 
 #### Light
@@ -502,7 +714,15 @@ Rolled against the condition's owner at each round's Clean Up, times its stacks.
 While the actor has this effect, its tokens glow with that light. The token's own light comes back when the effect ends. With several lights, the brightest one wins.
 
 ```json
-{ "key": "lightOrb", "type": "crawlspace.special", "value": "{\"target\":\"20\",\"value\":\"30\",\"dimFeet\":\"40\"}" }
+{
+  "key": "lightOrb",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "20",
+    "value": "30",
+    "dimFeet": "40"
+  }
+}
 ```
 
 #### Raise as Minion
@@ -516,7 +736,14 @@ No fields. Put it on a condition with **Applies to the owner** off, and apply th
 When it dies again, or the condition ends, it goes back to being the dead mob it was.
 
 ```json
-{ "key": "raiseMinion", "type": "crawlspace.special", "value": "{\"target\":\"\",\"value\":\"\"}" }
+{
+  "key": "raiseMinion",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "",
+    "value": ""
+  }
+}
 ```
 
 #### Custom
@@ -530,7 +757,11 @@ When it dies again, or the condition ends, it goes back to being the dead mob it
 For anything the other rules don't cover.
 
 ```json
-{ "key": "system.evade.bonus", "type": "override", "value": "0" }
+{
+  "key": "system.evade.bonus",
+  "type": "override",
+  "value": "0"
+}
 ```
 
 #### Special (other)
@@ -584,11 +815,13 @@ Timing only matters for an attack that hits, which has two moments: the roll and
 
 | Rule | When it fires |
 | --- | --- |
-| Apply Condition | Puts the condition on yourself, or on the other side: your target, or the one attacking you. |
+| Apply Condition | Puts the condition on yourself, or on the other side: your target, or the one attacking you. The effect holding the rule must still apply to you (see [Apply Condition](#apply-condition)). |
 | Note | Adds its text to the chat card. |
 | Any other rule | Gives you a buff named after the source, holding that one rule. It uses the source effect's Duration text, so give the source effect a duration. Firing again refreshes it. |
 
 For example, an Evade +2 rule on **You are hit (any)** gives a short Evade buff after each hit.
+
+**Triggered rules belong on effects that apply to their owner.** A trigger is the owner's: their roll, or an attack on them. Only effects active on that actor are checked, so an item's effect needs **Applies to the owner** on (and a weapon, equipment or tattoo must be equipped). An effect with it off is a condition for targets, and its triggers never fire for the item's owner. To affect someone else, use [Apply Condition](#apply-condition) with **Applies to: The other side**.
 
 Triggers are carried out by the active GM, so a GM must be logged in. Players' clients send them to the GM.
 
@@ -600,7 +833,15 @@ A triggered rule is one change of type `crawlspace.triggered`. Its value holds t
 {
   "key": "system.evade.bonus",
   "type": "crawlspace.triggered",
-  "value": "{\"when\":\"hitAny\",\"timing\":\"after\",\"change\":{\"key\":\"system.evade.bonus\",\"type\":\"add\",\"value\":2}}"
+  "value": {
+    "when": "hitAny",
+    "timing": "after",
+    "change": {
+      "key": "system.evade.bonus",
+      "type": "add",
+      "value": 2
+    }
+  }
 }
 ```
 
