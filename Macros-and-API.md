@@ -9,6 +9,8 @@ Drag any of these onto Foundry's macro hotbar to make a macro:
 
 Shift-click a macro to skip the roll dialog.
 
+Each user gets a macro of their own, so a player's hotbar never holds the GM's macro. They are script macros: a player whose role lacks Foundry's **Use Script Macros** permission gets a warning instead. The GM can allow it under **Configure Permissions**.
+
 ## `game.crawlspace`
 
 Script macros can call the system through `game.crawlspace`:
@@ -38,6 +40,15 @@ Script macros can call the system through `game.crawlspace`:
 | `openNeighborhoodBuilder()` | Opens the neighborhood builder (see [[Atlas Journals]]). |
 | `createBlankJournal(tier, folderId?)` | Makes a blank neighborhood, borough, city, province, country or floor page. |
 | `compileFieldGuide(boroughPage)` | Compiles a borough's Field Guide journal and item. |
+| `openCrafting(actor?)` | Opens the crafting window, for this crawler or the user's own. |
+| `openBestiary(actor?)` | Opens the bestiary. Given an actor, its cards can set that actor's portrait or token. |
+| `bestiary.registerSource(source)` | For modules: adds a source of creatures to the bestiary, with its own toggle. `bestiary.sources()` lists them. |
+| `encounter.open()` | Opens the Encounter Tuner. |
+| `encounter.mobCount(partySize, threat)` | Mobs for a fight: `threat` is `weak`, `moderate`, `strong` or `overwhelming`. `encounter.partySize()` is the players' party size, `encounter.enabled()` whether the tool is on. |
+| `skillCreator.open({actor})` | Opens the Skill Creator. With an actor, the skill goes onto that crawler, and its owner may use it; without one, GM only. `skillCreator.randomHobby()` picks a hobby. |
+| `leaderboard.open()` | Opens Leaderboard & Population. |
+| `leaderboard.announcePopulation(floor)` | Posts the crawlers-remaining card for a floor. |
+| `minimapMarker.of(token)` | What a token shows as on the minimap: `{category, shape, color}`. |
 | `config` | The system's configuration: damage types, debuffs, phases and so on. |
 
 Example: a long rest for every selected crawler token.

@@ -10,7 +10,7 @@ Until you add anyone, the party is guessed:
 
 Anyone you removed is left out.
 
-The party is also who **Party Upkeep**, **Auto-loot** and **Time & Timers** act on by default.
+The party is also who **Party Upkeep**, **Auto-loot** and **Time & Timers** act on by default, and who the [party screen](Party-Screen) shows.
 
 **Other parties** are rival or NPC crawler groups. They are only a name and their crawlers, and have no frames. They group crawlers on the [boss battle splash](Boss-Battles).
 
@@ -28,9 +28,10 @@ Party members get a **crawler frame** beside the scene list. Every player sees t
 - active effects;
 - followers;
 - the crawler's players, beside its name (the **Player names in crawler frames** setting);
+- its party title, given by the party leader (the **Party titles in crawler frames** setting; see [[Party Screen]]);
 - **skulls and stars** for kills (the **Skulls and stars in crawler frames** setting).
 
-From a frame you can:
+The button in the frames' header opens the [party screen](Party-Screen). From a frame you can:
 
 - **Set health:** drag the bar or use the arrow keys, in 10% steps (GM only).
 - **Change debuff stacks:** click an effect icon to add a stack, right-click to remove one, Shift-click to remove all.
@@ -55,9 +56,32 @@ Each kind of kill shows once, with **×N** for its count, most important first. 
 
 Count kills with **Kills** in the crawler sheet's sidebar. It opens a window with − and + beside each kind.
 
+## The CarlRPG toolbar group
+
+CrawlSpace's windows share one group in Foundry's left controls column, the d20 below **Journal** and a divider. Its buttons open a window without changing the canvas layer you're on.
+
+| Button | Who sees it | Opens |
+| --- | --- | --- |
+| Party Screen | Everyone | The [[Party Screen]] |
+| Party Upkeep | Everyone | [Party Upkeep](#party-upkeep), with the party crawlers the user can see |
+| Crafting | Everyone | The [crafting window](Crafting) |
+| Leaderboard & Population | GM; players while the GM shows the leaderboard | [Leaderboard and population](#leaderboard-and-population) |
+| Time & Timers | GM | [Time and timers](#time-and-timers) |
+| Race & Chase | GM | [Race & Chase](#race--chase) |
+| Boss Battle | GM | The [boss battle splash](Boss-Battles) |
+| Encounter Tuner | GM | The [Encounter Tuner](#encounter-tuner) |
+
+A button whose feature is turned off in the settings is left out.
+
 ## Party Upkeep
 
-The campground button in the left controls column (under Journal) opens **Party Upkeep**. Select the crawlers taking part, then choose an activity:
+**Party Upkeep** is in the [CarlRPG group](#the-carlrpg-toolbar-group). It lists crawlers by party: the players' party first, then the other parties, then Solo crawlers. The players' party starts checked.
+
+- Check the crawlers taking part. A party's heading has buttons to check or uncheck the whole party, and to take it off the list. Each crawler can be taken off the list too.
+- Drag crawlers, or a folder of them, from the Actors list to add them.
+- Hover a rest button to see how long it takes. [Personal Space](Personal-Spaces) upgrades can shorten a Long Rest; the clock then moves only as long as the slowest crawler resting needs.
+
+Then choose an activity:
 
 | Action | Does |
 | --- | --- |
@@ -84,9 +108,9 @@ A rest or hourly recovery posts **one card for the party**. For each crawler it 
 
 ## Time and timers
 
-**Time & Timers** is the hourglass in the left controls column, or the button at the top of the combat tracker.
+**Time & Timers** is in the [CarlRPG group](#the-carlrpg-toolbar-group), or the button at the top of the combat tracker.
 
-- **The clock.** Days are 30 hours long.
+- **The clock.** Days are 30 hours long. The **Day length** setting can show time in 24-hour Earth days instead, so 30 hours reads as 1 day 6 hours. It changes only how time is shown and typed in: nothing lasts longer or shorter, and a day in rules text is still 30 hours.
   - **Start** runs the clock in real time while a GM is connected.
   - Foundry's pause stops it, and so does an active combat.
   - Disconnected time is not counted.
@@ -138,10 +162,24 @@ A loot box item has a tier and a type. On its sheet:
 
 The **Item Generator**, at the bottom of the Items sidebar and in Party Upkeep, rolls an item for a tier, floor and type. The item goes into the Items directory.
 
+### Reward tables
+
+**Reward tables for loot boxes** is homebrew, on by default. It uses the community d100 reward-box tables, one per box type and tier from Bronze to Legendary:
+
+- A box whose type and tier have a table rolls a d100 on it first. The row decides what's inside: gold, junk, named items, scrolls and tomes, skill potions, or a magic item that the Item Generator makes with that many property rolls.
+- The roll shows on the box's chat card and in the Crawler Awards preview. Such a box's sheet doesn't offer the generator's contents or **Adjust contents**.
+- The tables' spell lists decide which spells each box tier can give, for the generator too. Their list of random items widens what the generator makes.
+- Box types and tiers with no table (Celestial, Boss, Quest and so on) keep the generator.
+- When a row names a scroll or tome that isn't in the world or compendiums, the card asks the GM to pick a spell from the list.
+
+Turn it off to have every box use the generator. Changing it reloads the world.
+
 ## Mobs, bosses and NPCs
 
 - **Mob sheet:**
-  - kind (mob or boss) and boss tier. Bosses get the [boss battle splash and health bar](Boss-Battles);
+  - kind and boss tier. The kinds are mob, boss, **Feral God** (level 150) and **God** (level 250). Bosses get the [boss battle splash and health bar](Boss-Battles);
+  - **Elite**, for a mob that acts like a boss (see below);
+  - **Non-resident**, for a creature that is neither a crawler nor one of the dungeon's residents, such as hunters and tourists. It shows purple on the minimap;
   - **Crawler**, for a GM-run crawler (see [Parties](#parties));
   - stat points by level, with a budget counter;
   - health slots and health per slot;
@@ -149,11 +187,66 @@ The **Item Generator**, at the bottom of the Items sidebar and in Party Upkeep, 
   - attacks with an area and a debuff on hit. In combat, a mob's or boss's **Attack** button declares the attack (see [Combat](Combat#mob-declarations)). Damage formulas are covered in [[Damage Formulas]];
   - abilities, items and tags.
 
-  Mobs get 3 stat points per level; bosses get their tier's points.
-- **NPC sheet:** job, notes and description. Drop a Mob actor on it to use that mob as its stat block.
+  Every stat starts at 1 for mobs, and at 5 for bosses and gods. Mobs get 3 stat points per level; bosses and gods get their tier's points. Changing the kind moves untouched stats to the new starting value.
+- **Actions a round.** Bosses, gods and Elites take as many actions a round as there are crawlers in the party (in combat, the crawlers in the encounter). Their sheet shows the count, and the mob declaration dialog shows how many they have declared this round.
+- **Elites** look like any other mob on the minimap until you reveal them: right-click the token and use **Reveal as Elite** on its HUD. A revealed Elite is a cross on the minimap. Each placed token is revealed on its own.
+- **NPC sheet:** job, notes and description. Drop a Mob actor on it to use that mob as its stat block. Tick **Important** to show the NPC as a star on the minimap.
 - **Tokens:** **Make token**, in every actor sheet's menu and the Actors sidebar's right-click menu, turns a portrait into a ringed token (see [Player Guide](Player-Guide#making-a-token)). **Make headshot**, next to it, crops a headshot for the boss battle splash (see [[Boss Battles]]).
 - **Token size** follows the creature's size, as a number from 1 to 8 or its name (tiny to gargantuan): sizes 1 to 3 are smaller than a square, size 4 takes one square, and sizes 5, 6, 7 and 8 or more take 2×2, 3×3, 4×4 and 5×5. This applies to new and imported actors and when the size changes. A token you resized by hand keeps its size.
-- **Flavor text** shows on Shift-hover. Mobs and NPCs without flavor text show their description instead.
+- **Flavor text** shows on Shift-hover. Mobs and NPCs without flavor text show their description instead. A crawler's Shift-hover shows its crawler number, name, level, race and class.
+
+## Bestiary
+
+The **Bestiary** button at the top of the Actors sidebar (GM only), or **Bestiary** in an actor sheet's menu, opens every mob, boss and NPC as a portrait card:
+
+- the world's own mobs (the Actors directory) and the mobs in the world's Actor compendiums;
+- any module that adds its creatures as a source, such as the CrawlSpace Bestiary module.
+
+The toolbar switches between **All**, **Homebrew** and each module's creatures, with a second filter for the book or compendium, and a search.
+
+Each card shows its stat block on demand. From a card you can:
+
+- open and edit the actor's sheet;
+- pick its portrait or its token image;
+- change its prototype token settings;
+- open the token maker;
+- drag it onto the scene to place a token.
+
+A module's creature becomes a world actor, linked to its entry, the first time you edit it. A mob from a game compendium shows once while it is unchanged. Once you change it, your copy is listed as homebrew beside the original.
+
+Opened from an actor's sheet, the bestiary can set that actor's portrait or token picture from a card.
+
+## Encounter Tuner
+
+**Encounter Tuner** (GM, in the [CarlRPG group](#the-carlrpg-toolbar-group)) says how many mobs to use for a fight. Pick a threat (weak, moderate, strong or overwhelming) and the party size (the players' party by default). It shows the count, and a table for other party sizes. The count is the party size times the threat's share, rounded down, and never below one.
+
+The [[CrawlSpace Atlas]] module uses it to size the mob groups that **Place mobs** puts in each room. Turn it off with the **Encounter Tuner** setting.
+
+## Leaderboard and population
+
+**Leaderboard & Population** (in the [CarlRPG group](#the-carlrpg-toolbar-group)) keeps two lists:
+
+- **The Top Ten leaderboard**, with bounties. Type any names, add crawlers from the world, or start from one of the books' leaderboards and change it however you like. Players see it only after you **show** it, and you can post it to chat.
+- **Crawlers remaining** on each floor. It can start from the counts in the books, estimated between them, and you can edit every number. When the party first reaches a floor with a count, a System Message in chat says how many crawlers remain (you can turn the automatic announcement off).
+
+Turn both off with the **Leaderboard & crawler population** setting.
+
+## Skill Creator
+
+The **Skill Creator** is homebrew. It walks through making a new skill step by step, following the community "Homebrew Skill Flow Chart":
+
+1. What the skill is for. A compare box finds skills already made for the same purpose, so you can reflavor one instead.
+2. Attack or utility, and its details: range, weapon or unarmed, stat, damage type and die, or targets.
+3. Optional limitations and a cooldown.
+4. Upgrades at Ranks 5, 10 and 15.
+
+A balance check at the bottom flags anything unusual as you go. **Roll a hobby** names the skill after a random Earth hobby.
+
+- **GM:** open it from the **Skill Creator** button at the bottom of the Items sidebar. The skill is made in the world.
+- A hobby drawn from the **Hobby Tables** compendium has a **Make skill** button on its chat card. When a player's crawler drew it, the skill goes onto that crawler.
+- **Players** can make a skill only for a crawler they own, from a hobby card or a macro (see [[Macros and API]]).
+
+Turn it off with the **Skill Creator (homebrew)** setting.
 
 ## Minions, pets and mounts
 
@@ -171,7 +264,7 @@ A vehicle is a pet, mount or vehicle actor with its kind set to **Vehicle**. Dro
 
 ## Race & Chase
 
-**Race & Chase** (the chequered flag in the token controls, GM only) runs races and chases over several **legs**:
+**Race & Chase** (in the [CarlRPG group](#the-carlrpg-toolbar-group), GM only) runs races and chases over several **legs**:
 
 1. Select the racers' tokens and click **Add selected tokens**.
 2. Add legs, and pick the skill for each leg.
@@ -185,7 +278,23 @@ A vehicle is a pet, mount or vehicle actor with its kind set to **Vehicle**. Dro
 
 ## The minimap
 
-The minimap is a round blue radar in the corner, showing the whole viewed scene in blueprint blues, with a dot for each token. Players see the tokens they can see; the GM sees all of them. Drag it to move it. **Minimap** in the token controls hides or shows it for you.
+The minimap is a round blue radar in the corner, showing the whole viewed scene in blueprint blues, with a marker for each token. Players see the tokens they can see; the GM sees all of them. Drag it to move it. **Minimap** in the token controls hides or shows it for you.
+
+Markers follow what the actor is:
+
+| Marker | For |
+| --- | --- |
+| Green dot | Your own crawler |
+| Blue dot | Other crawlers, and crawler mobs |
+| Red dot | Hostile mobs and NPCs. Mobs are hostile unless their token is set neutral or friendly |
+| White dot | Neutral and friendly creatures |
+| Purple dot | Non-residents, such as hunters and tourists |
+| Orange dot | Pets and mounts |
+| White dot with a green X | Minions |
+| Cross | A revealed Elite |
+| Star | An important NPC |
+| Spinning, pulsing star | A feral god or god |
+| Black X | The dead |
 
 The [[CrawlSpace Atlas]] module replaces it with its own minimap when it is active.
 
@@ -228,14 +337,34 @@ The system settings are grouped into boxes:
 | Crawler Frames | Player names in crawler frames | Each user | On |
 | Crawler Frames | Skulls and stars in crawler frames | Each user | On |
 | Combat | Auto-advance combat phases | World | On |
+| Combat | Encounter Tuner | World | On |
 | Boss Battles | Boss battle when a boss encounter starts | World | On |
 | Boss Battles | Boss health bar | Each user | On |
 | Boss Battles | Boss battle sound | World | The bundled sound |
 | Boss Battles | Play sound bites | Each user | On |
-| Upkeep | Automate upkeep | World | On |
-| Upkeep | Allow player upkeep without time skips | World | Off |
-| Compendiums | Homebrew compendiums | World | On |
+| Upkeep & Time | Automate upkeep | World | On |
+| Upkeep & Time | Allow player upkeep without time skips | World | Off |
+| Upkeep & Time | Day length | World | 30-hour dungeon day |
+| Crafting | Crafting approval | World | The GM approves every craft |
+| Crafting | Auto-approved crafts | World | Nothing listed |
+| Crafting | Extra crafting categories | World | None |
+| Homebrew | Homebrew compendiums | World | On |
+| Homebrew | Personal Spaces (homebrew) | World | On |
+| Homebrew | Skill Creator (homebrew) | World | On |
+| Homebrew | Reward tables for loot boxes (homebrew) | World | On |
+| Leaderboard & Population | Leaderboard & crawler population | World | On |
+| Other Settings | Party leader names the party | World | On |
+| Other Settings | Party titles in crawler frames | Each user | On |
 
-**Homebrew compendiums** off removes the system's Homebrew Skills, Spells and Items compendiums from the world. Their entries already on actors stay. Changing it reloads the world.
+Each homebrew feature has its own switch:
+
+| Setting | Off |
+| --- | --- |
+| Homebrew compendiums | Removes all six homebrew compendiums: Homebrew Skills, Spells and Items, Personal Space Upgrades, Personal Space Tables and Hobby Tables. Entries already on actors stay. Reloads the world. |
+| Personal Spaces (homebrew) | Hides the Personal Space compendiums and types, and stops spaces changing rests, grinding and crafting. Existing spaces are kept. Reloads the world. See [[Personal Spaces]]. |
+| Skill Creator (homebrew) | Removes the Skill Creator and the **Make skill** button on hobby cards. See [Skill Creator](#skill-creator). |
+| Reward tables for loot boxes (homebrew) | Every loot box uses the Item Generator. Reloads the world. See [Reward tables](#reward-tables). |
+
+The Encounter Tuner and the Leaderboard & Population tools aren't homebrew, but each can be turned off too.
 
 The crawler frames can be shown or hidden from the frame's own header, and the minimap from the token controls.

@@ -33,6 +33,8 @@ Importing the same export again **updates** what the last import made instead of
 
 A document you deleted is imported fresh.
 
+**Check these crawlers.** When an account export has characters that might already be in the world but the export can't confirm it, the import asks about each one: **import as a new crawler**, or **replace** a crawler it names (with its folder). Replacing resets that crawler to the export, items included.
+
 ## Getting the files
 
 In the CrawlSpace app:

@@ -101,8 +101,9 @@ This tab holds:
 
 - your story: past trauma, loose ends, regrets;
 - details: gender, pronouns, deity, sponsors, and clubs and societies;
-- notes;
-- the **Flavor text** shown on Shift-hover.
+- notes.
+
+Personal spaces are their own actors now (see [[Personal Spaces]]). Text from the old Personal Space fields was moved onto the crawler's space.
 
 ## Identifiers
 

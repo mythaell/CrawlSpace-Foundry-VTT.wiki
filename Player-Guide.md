@@ -17,6 +17,12 @@ The builder has six steps:
 5. **Starting gear.** Clothing, a useful item, something weird, and your starting weapon. You can also leave this for later.
 6. **Recap & confirmation.**
 
+The builder offers only what this world has:
+
+- **Backgrounds** come from the world's items and compendiums. The Homebrew Items compendium has 72 homebrew backgrounds, so the builder works without the game's content.
+- **Book combat options** show only when their skill or spell is in the world or a compendium.
+- The Homebrew Skills compendium has the starting skills, such as **Unarmed Combat**, **Slice Attack** and **Heal**, with their attacks and unarmed damage.
+
 Skills, spells and weapons that match a compendium entry copy its properties. Anything without a match is created with only its name and starting rank, for the GM to fill in. The starting weapon shows on the Attacks table, ready to attack.
 
 A name typed in **Create Actor** before opening the builder is kept. The backgrounds you chose fill in the sheet's background fields.
@@ -96,6 +102,24 @@ Drag any of these onto Foundry's macro hotbar to make a macro that uses it:
 - a row from the Attacks table;
 - a row from the Actions tables.
 
+Each player gets a macro of their own. These are script macros, so your role needs Foundry's **Use Script Macros** permission (the GM sets it under **Configure Permissions**). Without it, a warning says so and no macro is made.
+
+## The party screen
+
+The **Party Screen** (the **P** key, the button in the crawler frames' header, or the CarlRPG group in the left controls) shows the whole party in big frames, the party's skills and spells at their best rank, and the quests the party has accepted. The party leader, the crawler with the most unenhanced stat points, can rename the party and give titles. See [[Party Screen]].
+
+## Crafting
+
+**Crafting**, in the CarlRPG group, opens the crafting window for your crawler: recipes you know or can unlock, what each needs against what you have, recipe books to study, and a bench for experiments the GM judges. See [[Crafting]].
+
+## Personal Space
+
+If your crawler has a [Personal Space](Personal-Spaces), turn on **here now** beside your name on its sheet while you're in it (the GM can share the sheet with you, or set the toggle on the rest and grinding panels). Its upgrades only help (faster or better rests, grinding hours, crafting tables) while the toggle is on.
+
+## Making a skill
+
+When the GM allows the [Skill Creator](GM-Guide#skill-creator), a hobby you draw from the Hobby Tables has a **Make skill** button that builds a homebrew skill for your crawler.
+
 ## Equipment
 
 **Equipment**, on the Inventory tab, opens the equipment slots, laid out like a body: head; arms, torso and legs; hands and feet; then both hands. An empty slot shows an icon for what goes there. Drop gear on a slot to wear it:
@@ -147,4 +171,4 @@ The round radar in the corner shows the scene and the tokens you can see. Drag i
 
 ## Token tooltips
 
-Hold **Shift** while hovering a token to see its flavor text. You set your crawler's flavor text on its sheet.
+Hold **Shift** while hovering a token. A mob or NPC shows its flavor text. A crawler shows its crawler number, name, level, race and class.

@@ -14,7 +14,7 @@ Each side shows up to 12 headshots in up to 8 groups. A sound bite plays at the 
 ### Starting it
 
 - **By itself.** When the GM starts a combat with a visible boss in it, the splash starts for everyone. The world setting **Boss battle when a boss encounter starts** turns this off.
-- **By hand.** The GM's **Start a boss battle** button (the skull and crossbones in the token controls) starts it at any time.
+- **By hand.** The GM's **Start a boss battle** button (the skull and crossbones in the [CarlRPG group](GM-Guide#the-carlrpg-toolbar-group)) starts it at any time.
 
 ### Who is on each side
 

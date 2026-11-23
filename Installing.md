@@ -29,11 +29,14 @@ The system installs these compendiums:
 | --- | --- | --- |
 | CrawlSpace Homebrew | Homebrew Skills | Homebrew skills |
 | CrawlSpace Homebrew | Homebrew Spells | Homebrew spells |
-| CrawlSpace Homebrew | Homebrew Items | Homebrew items |
+| CrawlSpace Homebrew | Homebrew Items | Homebrew items, including 72 backgrounds, Misc. Junk and tier-1 crafting tables |
+| CrawlSpace Homebrew | Personal Space Upgrades | Upgrades, attachments, levels, guild services and coupons for [[Personal Spaces]] |
+| CrawlSpace Homebrew | Personal Space Tables | Roll tables for space upgrades, crafting tables, weird amenities and housing rewards |
+| CrawlSpace Homebrew | Hobby Tables | Earth Hobbies (80) and 1000 Hobbies roll tables |
 | CrawlSpace Rules | Actions | Common actions to drag onto a crawler's Actions table |
 | CrawlSpace Rules | Interrupt Actions | Common interrupt actions |
 
-To leave the three homebrew compendiums out of a world, turn off **Homebrew compendiums** in the system settings. The world reloads.
+To leave the six homebrew compendiums out of a world, turn off **Homebrew compendiums** in the system settings. The world reloads. Each homebrew feature also has its own switch (see [GM Guide](GM-Guide#settings)).
 
 The published game content (book skills, spells, items, races, classes and so on) is **not** included. It belongs to the books' publisher. Bring in your own content, or import it from the CrawlSpace app (see [[Importing from CrawlSpace]]).
 
@@ -45,7 +48,7 @@ These modules aren't on Foundry's package list. Ask the system's author for a ma
 | --- | --- |
 | **CrawlSpace Atlas** | Generated neighborhood maps, the Atlas editor, zones and traps, a minimap for players, and borough-to-floor maps. See [[CrawlSpace Atlas]]. |
 | **CrawlSpace: Game Content** | Compendiums of the game's content: skills, spells, items, mobs, NPCs and lore. It holds the books' text, so it is private. |
-| **CrawlSpace: Bestiary** | A bestiary window of creature portraits, with buttons to create an actor, use a portrait, or make a token. |
+| **CrawlSpace: Bestiary** | The game's creature portraits and stat blocks, as a source in the system's [bestiary](GM-Guide#bestiary). |
 
 ## First steps in a new world
 

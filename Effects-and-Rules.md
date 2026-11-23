@@ -273,6 +273,8 @@ Base ranks count as the skill's own Rank, before enhanced bonuses. A race, class
 
 Skill and spell rank bonuses also count toward **Required Rank**, unless the rank bonus is itself on a rank-gated effect.
 
+**Granted skills.** When an active, positive Enhanced or Base Skill Rank bonus names a skill a crawler doesn't have, the skill is added to the crawler: copied from the compendiums when one matches by name, or made with just its name. The added skill has a learned Rank of 0, so its ranks come only from the bonus. An item that grants a skill this way, such as a weapon with a skill rank effect, gives the skill when it is equipped. The skill stays if the bonus goes away; delete it by hand if you don't want it.
+
 #### Rank Cap
 
 | Field | Meaning |

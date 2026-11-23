@@ -34,6 +34,9 @@ npm run link          # junction into %LOCALAPPDATA%/FoundryVTT/Data
 - **Debuffs** replace core status effects.
 - **Combat** keeps Foundry's Combat document. Its phase state lives in `flags.crawlspace.phase`, and "next turn" steps through the phases.
 - **Damage and healing** use chat-card buttons. Players apply damage to tokens they don't own through a socket relay to the active GM.
+- **Personal Spaces** are `personalSpace` actors holding `spaceUpgrade` and `craftingTable` items. A crawler is in one while `flags.crawlspace.inPersonalSpace` holds the space's actor id.
+- **Crafting** uses the `material` and `craftingTable` item types. Recipes are kept on the item they make; a crafted copy records where it came from in `flags.crawlspace.craftedFrom`.
+- **Quests** and the leaderboard are world settings (`quests`, `leaderboard`, `population`). A party title is `flags.crawlspace.partyTitle` on the crawler.
 - **Party membership** is `flags.crawlspace.inParty` on crawlers. Other parties are the `parties` world setting, and a crawler's other party is `flags.crawlspace.partyId`.
 - **Headshots** are `flags.crawlspace.headshot` on actors.
 - **Region journals** are the journal page types `neighborhood`, `borough`, `city`, `province`, `country` and `floor`. Items that open a document to whoever holds them list its UUID in `flags.crawlspace.grants`.

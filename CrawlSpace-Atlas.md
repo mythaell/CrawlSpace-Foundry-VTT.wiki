@@ -81,7 +81,13 @@ Pick a zone, then where the lights go: on one wall, both walls or centered, set 
 Zones and traps are Foundry **Regions**:
 
 - **Zones** (*Atlas Zone* behavior): when a player's token walks in, the players can be told the zone's name. The GM gets its notes and its battlemap, with buttons to view the battlemap or move everyone there.
-- **Traps** (*Atlas Trap* behavior): when any token steps in, the GM is told who and which trap item it is. Traps show on the GM's minimap, and on a player's within their **Find Trap** range.
+- **Traps** (*Atlas Trap* behavior): when a token steps in, the GM is told who and which trap item it is. The card waits until the token actually gets there, not when its move is made.
+
+**Find Trap** shows traps on a player's minimap within 5 ft (10 ft from Rank 10, 15 ft from Rank 15). The GM's minimap shows every trap.
+
+- The first time a trap shows on a player's minimap, a chime plays.
+- Once found, a trap stays on every player's minimap, wherever the crawler who found it goes.
+- From Rank 5, a crawler's move stops where a trap comes into view, with a warning: the square before the trap at Rank 5, two squares before at Rank 10, three at Rank 15. The warning comes when the token stops there. The next move goes on. Each trap stops a crawler once.
 
 ## Linking a neighborhood journal
 
@@ -93,7 +99,7 @@ Linking opens **Quarter zones**: for each quarter, choose its zone from a list, 
 
 **Place mobs** (the skull button in the editor, or in Quarter zones) fills rooms in each quarter's zone with mobs from that quarter's mob list, picked by weight:
 
-- each room gets one kind of mob, two to five of them;
+- each room gets one kind of mob. **Mobs per room** is either random (two to five), or a threat from the system's [Encounter Tuner](GM-Guide#encounter-tuner): as many as a fight of that threat needs for the party's size (fewer if the room is too small);
 - choose the quarters and the share of rooms to fill;
 - bosses are left out, and so are safe rooms (a safe room landmark, or a zone named "Safe Room");
 - compendium mobs are imported once, into an *Atlas Mobs* actor folder.
@@ -116,15 +122,20 @@ The minimap is a round blue radar, centered on your token.
 - their own tokens, and creatures they can see;
 - crawlers within **Find Crawler** range;
 - safe rooms, through the fog;
-- stairs and guilds once explored (or through the fog with **Pathfinder** or the Neighborhood Map);
-- the dead, as red Xs.
+- stairs and guilds once explored, or through the fog with the Neighborhood Map;
+- the dead, as black Xs.
+
+Tokens show with the system's [minimap markers](GM-Guide#the-minimap): hostile, neutral, crawlers, pets, minions, non-residents such as hunters and tourists, revealed Elites, important NPCs and gods each look different.
 
 **What skills and items add:**
 
-- **Pathfinder** shows a larger area for each Rank.
-- **Acute Ears** shows nearby creatures whether seen or not. From Rank 3, hovering one says its size, and what it is if you've seen its kind before.
+- **Pathfinder** shows a larger area for each Rank, and guilds through the fog. From Rank 5 it shows stairwells through the fog too; the first time it finds one, a chat card to that player says how far it is and which way, by the clock. From Rank 10, the eye button beside the center button makes the minimap **see-through**: only paths, creatures and icons over the scene. The GM always has it.
+- **Acute Ears** shows creatures within 10 ft per Rank, whether seen or not. From Rank 5, hovering one says its size (Tiny, Small, Petite, Medium…), and what it is if you've seen its kind before.
 - **Hide in Shadows** keeps a still crawler off other crawlers' minimaps. It shows while it moves, and for a minute after.
-- **Ping**, when cast, shows the creatures it answers as yellow rings for a minute, even past the minimap's edge.
+- **Ping**, when cast, reaches 1,000 m plus 500 m per 10 INT. Each wall or door in a direction halves its reach that way. It doesn't reach crawlers or hostile mobs.
+  - A chat card to the caster, with a ping sound, lists what answered by distance and clock direction (12 o'clock is up the map). Answers within 20 ft of each other are grouped. From Rank 3 the card names them.
+  - For a minute, they show as yellow rings on the minimap, even past its edge, and a pulsing ring on the scene marks where each one stood, even in the fog.
+  - On the GM's screen, each token it affected (hidden ones too) glows for 30 seconds, or until the GM selects it.
 - **Neighborhood Map** holders also see the neighborhood's hostile mobs.
 - **Borough Field Guide** holders can hover a quarter of any neighborhood in that borough to read its mobs and their levels. It lifts no fog.
 
@@ -138,6 +149,8 @@ The minimap is a round blue radar, centered on your token.
 The GM sees everything.
 
 **On a battlemap** a zone links to, the minimap still shows the neighborhood, with the battlemap placed inside its zone. If the battlemap has blank margins, view it and use the Atlas group's **Zone area** tool to draw the part the zone stands for.
+
+**Fog edges** are smooth: explored fog on atlas scenes is kept at 8,192 px across where the graphics card allows, and the minimap softens its fog edge. Walls hug the drawn wall line, so sight never slips onto the hatching. Older maps get the tighter walls when you rebuild their walls (**Atlas Settings → Rebuild walls**) or regenerate them.
 
 **Players' zoom** is limited on atlas scenes, by the **Player view limit (ft)** setting (500 ft across by default; 0 turns it off). The minimap is how they see farther. The GM isn't limited, and battlemaps aren't either.
 
@@ -159,13 +172,27 @@ A borough's parts are its neighborhoods that have atlas maps. A city's parts are
 
 It is a picture for reference: no walls and no tokens.
 
+**The editor** has its options down the left, and a **Journals pane** down the right: a copy of Foundry's journal directory, so you can make, search and open journals without leaving the map. It folds away to a thin strip. The neighborhood editor has the pane too.
+
+### Zones on region maps
+
+In **Edit**, **Draw zone** marks any part of the map: click each corner, then click the first corner, double-click or press Enter to close it. Backspace takes back a corner and Escape stops. Drag a corner to move it; Delete removes the zone (its journal stays).
+
+- **Make a journal** for a zone: a part journal one tier down (on a borough's map, a neighborhood journal; on a city's, a borough journal; and so on). It is listed on the map's page like any other part.
+- **Or link** an existing part journal that has no map yet: pick it from the list, or drag it from the Journals pane onto the zone.
+
+Click a zone to pick it, and double-click one with a journal to open it.
+
 ### Town plans
 
-On a borough's or city's map, **Edit** has a **Town plan** section with **Generate a town**. It draws districts round a market square, a wall with towers and gates, streets and roads, blocks of buildings, farms, forests and trees, in the map's own style.
+On a borough's, city's, province's or country's map, **Edit** has a **Town plan** section with **Generate a town**. It draws districts round a market square, a wall with towers and gates, streets and roads, buildings standing on a shadow to the south, furrowed fields with their farmhouses round the town, and forests as one inked canopy with cloud-shaped trees, in the map's own style.
 
-- Choose the size (village to metropolis) and the district size (a quarter mile, half a mile or a mile).
-- Tick off walls, the market square, roads, farms, forests, or houses outside the walls.
+- **Size:** small (1 to 3 districts, for a borough), medium (4 to 6) or large (7 to 10, for a city or country). **District size** is a quarter mile, half a mile or a mile.
+- **Show** each building, or the lots they stand on.
+- **River:** none, through the town (streets cross on bridges), along its edge, or out in the country.
+- Tick off walls, the market square, roads, farms, forests, or everything outside the walls. **Ruins** brings most buildings down, breaks the rest and the walls, and lets the farms grow wild.
 - **Another town** draws a new one with the same settings. The crosshair moves it to the middle of what's placed, and the bin removes it.
+- Click a district to pick it, then **Make neighborhood journal** (on a city's map, a borough journal, and so on). Its name shows on the district; double-click the district to open it.
 
 Neighborhoods and boroughs are drawn over the town.
 
@@ -186,6 +213,16 @@ A region's map has a **Lines** button for its rail line map. As GM, click **Edit
 | --- | --- | --- |
 | Show the minimap | Each user | On |
 | Player view limit (ft) | World | 500 |
+| Skills: Acute Ears | World | On |
+| Skills: Find Crawler | World | On |
+| Skills: Find Trap | World | On |
+| Skills: Find Trap stops movement | World | On |
+| Skills: Hide in Shadows | World | On |
+| Skills: Pathfinder | World | On |
+| Skills: Ping | World | On |
+| Skills: show the GM who a Ping affected | World | On |
+
+Each **Skills** switch turns off the Atlas's handling of that skill: off, the Atlas treats it as Rank 0.
 
 ## From a macro
 
