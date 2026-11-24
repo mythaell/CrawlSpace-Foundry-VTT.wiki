@@ -71,6 +71,10 @@ Ranged weapons use **Ammunition** from your inventory. Explosives use their link
 
 Items are grouped and filterable (weapons, equipment, consumables, tattoos and patches, and so on). The **Loot boxes** count shows sealed boxes waiting to be opened (see [GM Guide](GM-Guide#loot-boxes)).
 
+With **Determine Value** at rank 1 or more, a **By value** button sorts the inventory by gold value, most valuable first, without showing the values. Higher ranks show an item's History, the loot box it came from, and new items' values. See [[Item Value]].
+
+Gear that belongs to a **gear set** says so on its sheet, with the set's bonuses and how many pieces you have on. See [[Gear Sets]].
+
 ## Abilities
 
 This tab lists:

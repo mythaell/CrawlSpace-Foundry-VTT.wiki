@@ -292,7 +292,7 @@ Markers follow what the actor is:
 | Orange dot | Pets and mounts |
 | White dot with a green X | Minions |
 | Cross | A revealed Elite |
-| Star | An important NPC |
+| Star (with a light outline, never smaller than 14 px across, so it shows when zoomed out) | An important NPC |
 | Spinning, pulsing star | A feral god or god |
 | Black X | The dead |
 
@@ -349,9 +349,12 @@ The system settings are grouped into boxes:
 | Crafting | Auto-approved crafts | World | Nothing listed |
 | Crafting | Extra crafting categories | World | None |
 | Homebrew | Homebrew compendiums | World | On |
-| Homebrew | Personal Spaces (homebrew) | World | On |
+| Homebrew | Personal Spaces (homebrew by TallJustin) | World | On |
 | Homebrew | Skill Creator (homebrew) | World | On |
 | Homebrew | Reward tables for loot boxes (homebrew) | World | On |
+| Homebrew | Gear sets (homebrew) | World | On |
+| Homebrew | Determine Value perks at ranks 1 and 5 (homebrew) | World | On |
+| Homebrew | Players see item gold values | World | Off |
 | Leaderboard & Population | Leaderboard & crawler population | World | On |
 | Other Settings | Party leader names the party | World | On |
 | Other Settings | Party titles in crawler frames | Each user | On |
@@ -361,9 +364,11 @@ Each homebrew feature has its own switch:
 | Setting | Off |
 | --- | --- |
 | Homebrew compendiums | Removes all six homebrew compendiums: Homebrew Skills, Spells and Items, Personal Space Upgrades, Personal Space Tables and Hobby Tables. Entries already on actors stay. Reloads the world. |
-| Personal Spaces (homebrew) | Hides the Personal Space compendiums and types, and stops spaces changing rests, grinding and crafting. Existing spaces are kept. Reloads the world. See [[Personal Spaces]]. |
+| Personal Spaces (homebrew by TallJustin) | Hides the Personal Space compendiums and types, and stops spaces changing rests, grinding and crafting. Existing spaces are kept. Reloads the world. See [[Personal Spaces]]. |
 | Skill Creator (homebrew) | Removes the Skill Creator and the **Make skill** button on hobby cards. See [Skill Creator](#skill-creator). |
 | Reward tables for loot boxes (homebrew) | Every loot box uses the Item Generator. Reloads the world. See [Reward tables](#reward-tables). |
+| Gear sets (homebrew) | Hides the Gear Set type, and no set bonuses apply. Existing sets are kept. Reloads the world. See [[Gear Sets]]. |
+| Determine Value perks at ranks 1 and 5 (homebrew) | Players lose the inventory's **By value** sort and the item History tab. Items keep recording History. See [[Item Value]]. |
 
 The Encounter Tuner and the Leaderboard & Population tools aren't homebrew, but each can be turned off too.
 

@@ -19,7 +19,7 @@ It also brings in the tools from the CrawlSpace app:
 - boss battles, vehicles, races and chases;
 - journals for neighborhoods, boroughs and everything up to floors.
 
-Homebrew extras, each with its own switch in the settings: Personal Spaces, the Skill Creator, and reward tables for loot boxes.
+Homebrew extras, each with its own switch in the settings: Personal Spaces, the Skill Creator, reward tables for loot boxes, gear sets, and the Determine Value perks at ranks 1 and 5.
 
 The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps and adds a minimap for players.
 
@@ -35,6 +35,8 @@ The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps a
 | Looking at the party, or writing quests | [[Party Screen]] |
 | Crafting items | [[Crafting]] |
 | Running personal spaces | [[Personal Spaces]] |
+| Pricing items, or using Determine Value | [[Item Value]] |
+| Making gear sets with set bonuses | [[Gear Sets]] |
 | Writing up neighborhoods and boroughs | [[Atlas Journals]] |
 | Generating maps | [[CrawlSpace Atlas]] |
 | Writing buffs, debuffs or item effects | [[Effects and Rules]] |
@@ -59,3 +61,12 @@ The system uses Foundry's own tools wherever they work the same way:
 - **Areas:** Regions.
 
 CrawlSpace adds to them where its rules differ. For example, "next turn" moves through the five phases instead of initiative order.
+
+## Credits
+
+Homebrew content in the system comes from the community. Thank you to:
+
+- **TallJustin** (Crawler #7641; Discord: justinthegiant2): the Personal Space system and its tables. See [[Personal Spaces]].
+- **diffendice & Dungeon Anarchists**: the Homebrew Skill Flow Chart the Skill Creator follows.
+- **Chorus of Sanctuary**: the 1000 Hobbies roll tables ([pointmongo.com](https://pointmongo.com)) in the Hobby Tables compendium.
+- The community **"Earth Hobbies"** sheet: the Earth Hobbies (80) table.

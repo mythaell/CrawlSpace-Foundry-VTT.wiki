@@ -1,5 +1,5 @@
 
-**Personal Spaces** are homebrew: a crawler's base, reached from a saferoom. Turn them off with **Personal Spaces (homebrew)** in the system settings (see [Settings](#settings)).
+**Personal Spaces** are homebrew, by TallJustin (Crawler #7641; Discord: justinthegiant2): a crawler's base, reached from a saferoom. Turn them off with **Personal Spaces (homebrew by TallJustin)** in the system settings (see [Settings](#settings)).
 
 A space is its own actor, of the **Personal Space** type. It holds its upgrades and crafting tables, and lists the crawlers who use it.
 
@@ -61,7 +61,7 @@ The **Hobby Tables** compendium has two tables of Earth hobbies: **Earth Hobbies
 
 ## Settings
 
-**Personal Spaces (homebrew)** (world, on by default). Off:
+**Personal Spaces (homebrew by TallJustin)** (world, on by default). Off:
 
 - the Personal Space compendiums are hidden;
 - the Personal Space and upgrade types leave the Create dialogs;

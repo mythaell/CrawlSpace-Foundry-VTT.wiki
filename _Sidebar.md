@@ -10,11 +10,13 @@
 - [[Combat]]
 - [[Party Screen]]
 - [[Crafting]]
+- [[Item Value]]
 
 **Running the game**
 - [[GM Guide]]
 - [[Boss Battles]]
 - [[Personal Spaces]]
+- [[Gear Sets]]
 - [[Atlas Journals]]
 - [[Effects and Rules]]
 - [[Damage Formulas]]
