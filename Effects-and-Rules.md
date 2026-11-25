@@ -996,6 +996,16 @@ Conditions use the same clicks everywhere they show as icons (token HUD, sheets,
 
 A skill or spell's **Cooldown**, and an [Inherent Spell](#inherent-spell)'s cooldown, start after a successful use. While one runs, the item can't be used again, and a warning says how long is left. Cooldowns are effects on the actor with no token icon. They expire on the game clock, or on an event such as a long rest.
 
+A [damage effect skill](Damage-Formulas#damage-effect-skills)'s cooldown starts when an attack is made with it ticked. While it runs, its box in the roll dialog is greyed out with the time left.
+
+### Cooldowns that change with Rank
+
+Each **Rank upgrades** row (Rank 5, 10, 15) on a skill or spell has a **Cooldown** box after its damage box. Filled in, it replaces the cooldown from that Rank on; blank keeps the one before. For example, **Cooldown** `24 hours` with `12 hours` at Rank 5 and `3 hours` at Rank 15 gives 24 hours at Ranks 1-4, 12 hours at Ranks 5-14 and 3 hours from Rank 15.
+
+You can also write the steps in the **Cooldown** box itself: `1: 24 hours, 5: 12 hours, 15: 3 hours`.
+
+The sheet's summary, the item's row and the cooldown that starts all use the cooldown at the current Rank.
+
 ## Race, class and background builds
 
 A race, class or background item has a **Build** tab:

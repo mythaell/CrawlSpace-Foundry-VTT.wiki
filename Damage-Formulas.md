@@ -94,7 +94,51 @@ A **Damage Bonus** rule element adds its formula to every attack it covers: weap
 
 ### Damage effect skills
 
-Skills marked as **damage effects** (Aiming, for example) show up as a tick box in the roll dialog of the attacks they modify. Ticked, they add their own damage, and their rank to hit if they are set to.
+A **damage effect** skill changes attacks made with other skills. On those attacks it is a tick box in the roll dialog. Aiming is one; so are many unarmed combat skills.
+
+**Setting one up.** On the skill's **Details** tab, tick **Damage effect skill**. Then fill in:
+
+| Field | What it does |
+| --- | --- |
+| **Modifies attacks with** | The attack skills it works with. Tick or untick the listed ones, or type a name in **Add a skill**. |
+| **Add this skill's Rank to the attack roll** | Its Rank is added to hit when it is ticked. |
+| **Attack roll** | Normal, Advantage or Disadvantage when it is ticked (Aiming: Disadvantage). |
+| **Damage** | How it changes the damage (see below). |
+| **Multiplier** | For the two multiply choices: how many times. |
+| **Condition** | **None**: ticked by hand. **Target's health at or below**: see below. |
+| **Health %** | The condition's threshold. |
+
+Under the fields the sheet shows what the multiplier and threshold come to at the skill's current Rank, for example *At Rank 6: base dice ×6*.
+
+**Damage** has three choices:
+
+| Choice | Ticked, it… | Example (Rank 3, attack `1d6+STR`, a +2 buff) |
+| --- | --- | --- |
+| **Adds its damage** (the default) | Adds the skill's own **Damage** at its Rank. Its base doubles on a Critical; its Rank dice don't. | `1d6+STR+2` plus the skill's damage |
+| **Multiplies the base dice** | Puts the attack's dice in brackets and multiplies them, then adds modifiers and buffs. Rank dice count as base dice. | Multiplier `@rank`: `(1d6)*3+STR+2` |
+| **Multiplies the total damage** | Multiplies the whole damage, buffs and an Amazing Hit's floor included. | Multiplier `2`: `(1d6+STR+2)*2` |
+
+On a Critical, the dice are doubled first and then multiplied: `(2d6)*3+STR+2`. The attack card shows a tag such as **base dice ×3** or **total damage ×2**, and the damage buttons roll the multiplied formula.
+
+**Values that grow with Rank.** **Multiplier** and **Health %** take either:
+
+- a formula with `@rank` (or `RANK`): `@rank`, `@rank*2`, `@rank/2`; or
+- steps, `Rank: value`, separated by commas: `1: 15, 5: 25, 10: 50, 15: 75`. The value is the one from the highest Rank the skill has reached (Rank 7 here gives 25). A step can hold a formula too: `1: 2, 10: @rank`.
+
+A plain number works as well. Results round down.
+
+**Conditions.** With **Target's health at or below**, the option reads your current targets (target them before you attack):
+
+- Every target is at or below the threshold: the box starts **ticked**. You can still untick it.
+- No target, or a target above it: the box is greyed out and **can't be ticked**, and says why, for example *City Elf is at 36% health (needs 15% or less)*.
+
+Health is a crawler's health bar, or a mob's slots left out of its slots.
+
+**Cooldowns.** A damage effect skill with a **Cooldown** starts it when the attack is made with the box ticked. While it runs, the box is greyed out with the time left. The cooldown can shrink with Rank: see [Cooldowns that change with Rank](Effects-and-Rules#cooldowns-that-change-with-rank).
+
+**Advancement.** When a damage effect is ticked, only one of the skills used is marked for advancement. If more than one could be, you are asked which.
+
+The Game Content module comes with its damage effect skills set up, including the multiplying ones. Copies already in your world keep their old settings until you drag them in again from the compendium, or set them by hand. The [Skill Creator](GM-Guide#skill-creator) can make homebrew damage effects.
 
 ## Hit tiers
 
@@ -107,6 +151,8 @@ The attack card's damage buttons roll the same formula three ways:
 | **Critical** | Every die in the formula doubled (`2d6` becomes `4d6`). Flat numbers are not doubled. |
 
 On a Critical, **rank dice and effect damage bonuses are not doubled**. They are added once. So `2d6+RANK_DIE` at Rank 8 rolls `4d6+1d8`, not `4d6+2d8`.
+
+A ticked [damage effect](#damage-effect-skills) can then multiply the dice or the total.
 
 ## Damage types
 

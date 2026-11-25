@@ -30,13 +30,13 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
 - **Rank cap.** Ranks stop at 15. A race or class exception lifts linked skills to 20 from Floor 7.
 - **Marked for advancement.** A successful use marks a skill or spell. Marked rows roll to advance during upkeep.
 - **Rank upgrades.** Rank 5, 10 and 15 upgrades are listed on the item. An effect with a rank requirement switches on when that rank is reached.
-- **Cooldowns.** These start only after the skill or spell is actually used. Active cooldowns show on the Actions tab, where they can be reset.
+- **Cooldowns.** These start only after the skill or spell is actually used, or, for a damage effect skill, when an attack is made with it ticked. A cooldown can get shorter at Rank 5, 10 and 15. Active cooldowns show on the Actions tab, where they can be reset.
 - **Spells** cost mana:
   - Muted crawlers can't cast.
   - A spell you can't afford warns instead of casting.
   - Scrolls and tomes cast without being learned.
 - **Inherent spells** are granted by an effect or by setting a spell's usage to **Inherent**. They cast without mana and show which item grants them.
-- **Damage effect skills** change attacks made with other skills. They appear as a tick-box option in that attack's roll dialog, and add their damage (and optionally their rank to hit).
+- **Damage effect skills** change attacks made with other skills. They appear as a tick-box option in that attack's roll dialog. They add their damage (and optionally their rank to hit), or multiply the attack's base dice or its total. One with a condition, such as the target's health being low enough, ticks itself when the condition is met and can't be ticked when it isn't. See [Damage effect skills](Damage-Formulas#damage-effect-skills).
 - **Fill skill damage from compendium** copies damage formulas onto skills and spells that are missing them.
 
 ### Damage and healing formulas

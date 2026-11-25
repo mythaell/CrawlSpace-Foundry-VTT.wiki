@@ -237,8 +237,9 @@ The **Skill Creator** is homebrew. It walks through making a new skill step by s
 
 1. What the skill is for. A compare box finds skills already made for the same purpose, so you can reflavor one instead.
 2. Attack or utility, and its details: range, weapon or unarmed, stat, damage type and die, or targets.
-3. Optional limitations and a cooldown.
-4. Upgrades at Ranks 5, 10 and 15.
+3. Optionally, a **damage effect**: tick **This skill changes attacks made with other skills**, name the attack skills, and choose whether it adds its damage, multiplies the base dice or multiplies the total. Give a multiplier, and optionally a condition (the target's health at or below a %). Both can grow with Rank (`@rank`, or steps such as `1: 2, 10: 3`). See [Damage effect skills](Damage-Formulas#damage-effect-skills).
+4. Optional limitations and a cooldown.
+5. Upgrades at Ranks 5, 10 and 15.
 
 A balance check at the bottom flags anything unusual as you go. **Roll a hobby** names the skill after a random Earth hobby.
 
