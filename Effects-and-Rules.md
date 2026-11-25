@@ -1000,9 +1000,7 @@ A [damage effect skill](Damage-Formulas#damage-effect-skills)'s cooldown starts 
 
 ### Cooldowns that change with Rank
 
-Each **Rank upgrades** row (Rank 5, 10, 15) on a skill or spell has a **Cooldown** box after its damage box. Filled in, it replaces the cooldown from that Rank on; blank keeps the one before. For example, **Cooldown** `24 hours` with `12 hours` at Rank 5 and `3 hours` at Rank 15 gives 24 hours at Ranks 1-4, 12 hours at Ranks 5-14 and 3 hours from Rank 15.
-
-You can also write the steps in the **Cooldown** box itself: `1: 24 hours, 5: 12 hours, 15: 3 hours`.
+Each **Rank upgrades** row (Rank 5, 10, 15) on a skill or spell has a **Cooldown** box. Filled in, it replaces the cooldown from that Rank on; blank keeps the one before. For example, **Cooldown** `24 hours` with `12 hours` at Rank 5 and `3 hours` at Rank 15 gives 24 hours at Ranks 1-4, 12 hours at Ranks 5-14 and 3 hours from Rank 15.
 
 The sheet's summary, the item's row and the cooldown that starts all use the cooldown at the current Rank.
 

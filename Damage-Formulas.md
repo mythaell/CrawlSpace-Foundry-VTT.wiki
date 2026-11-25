@@ -103,38 +103,33 @@ A **damage effect** skill changes attacks made with other skills. On those attac
 | **Modifies attacks with** | The attack skills it works with. Tick or untick the listed ones, or type a name in **Add a skill**. |
 | **Add this skill's Rank to the attack roll** | Its Rank is added to hit when it is ticked. |
 | **Attack roll** | Normal, Advantage or Disadvantage when it is ticked (Aiming: Disadvantage). |
-| **Damage** | How it changes the damage (see below). |
-| **Multiplier** | For the two multiply choices: how many times. |
-| **Condition** | **None**: ticked by hand. **Target's health at or below**: see below. |
-| **Health %** | The condition's threshold. |
+| **Damage** | Adds its damage, multiplies the base dice, or multiplies the total damage (see below). |
+| **Condition** | **None**: you tick it by hand. **Target's health at or below**: see [Conditions](#conditions). |
 
-Under the fields the sheet shows what the multiplier and threshold come to at the skill's current Rank, for example *At Rank 6: base dice ×6*.
+The numbers go where an item's numbers always go: the **Damage** section for Rank 1, and the **Rank upgrades** rows for Rank 5, 10 and 15. A blank Rank upgrade box keeps the value from before.
 
 **Damage** has three choices:
 
 | Choice | Ticked, it… | Example (Rank 3, attack `1d6+STR`, a +2 buff) |
 | --- | --- | --- |
-| **Adds its damage** (the default) | Adds the skill's own **Damage** at its Rank. Its base doubles on a Critical; its Rank dice don't. | `1d6+STR+2` plus the skill's damage |
-| **Multiplies the base dice** | Puts the attack's dice in brackets and multiplies them, then adds modifiers and buffs. Rank dice count as base dice. | Multiplier `@rank`: `(1d6)*3+STR+2` |
+| **Adds its damage** (the default) | Adds the skill's own damage at its Rank. Its base doubles on a Critical; its Rank dice don't. | `1d6+STR+2` plus the skill's damage |
+| **Multiplies the base dice** | Puts the attack's dice in brackets and multiplies them, then adds modifiers and buffs. Rank dice count as base dice. | Multiplier `RANK`: `(1d6)*3+STR+2` |
 | **Multiplies the total damage** | Multiplies the whole damage, buffs and an Amazing Hit's floor included. | Multiplier `2`: `(1d6+STR+2)*2` |
 
-On a Critical, the dice are doubled first and then multiplied: `(2d6)*3+STR+2`. The attack card shows a tag such as **base dice ×3** or **total damage ×2**, and the damage buttons roll the multiplied formula.
+With either multiply choice, the **Damage** section turns into **Multiplier**, and the Rank upgrades' damage boxes become multiplier boxes. A multiplier is a number, or uses `RANK` like a damage formula: `RANK`, `RANK*2`. Results round down. For example, a multiplier of `2` with `4` in the Rank 10 row and `8` in the Rank 15 row is ×2 at Ranks 1-9, ×4 at Ranks 10-14 and ×8 from Rank 15.
 
-**Values that grow with Rank.** **Multiplier** and **Health %** take either:
+On a Critical, the dice are doubled first and then multiplied: `(2d6)*3+STR+2`. The attack card shows a tag such as **base dice ×3** or **total damage ×2**, and the damage buttons roll the multiplied formula. The Damage section's title shows what the values come to at the skill's current Rank, for example *At Rank 10: total damage ×4, target at 40% health or less*.
 
-- a formula with `@rank` (or `RANK`): `@rank`, `@rank*2`, `@rank/2`; or
-- steps, `Rank: value`, separated by commas: `1: 15, 5: 25, 10: 50, 15: 75`. The value is the one from the highest Rank the skill has reached (Rank 7 here gives 25). A step can hold a formula too: `1: 2, 10: @rank`.
+#### Conditions
 
-A plain number works as well. Results round down.
+With **Target's health at or below**, a **Health % trigger** box appears in the Damage section (for Rank 1) and on each Rank upgrade row (blank keeps the one before). The option reads your current targets, so target them before you attack:
 
-**Conditions.** With **Target's health at or below**, the option reads your current targets (target them before you attack):
-
-- Every target is at or below the threshold: the box starts **ticked**. You can still untick it.
+- Every target is at or below the trigger: the box starts **ticked**. You can still untick it.
 - No target, or a target above it: the box is greyed out and **can't be ticked**, and says why, for example *City Elf is at 36% health (needs 15% or less)*.
 
 Health is a crawler's health bar, or a mob's slots left out of its slots.
 
-**Cooldowns.** A damage effect skill with a **Cooldown** starts it when the attack is made with the box ticked. While it runs, the box is greyed out with the time left. The cooldown can shrink with Rank: see [Cooldowns that change with Rank](Effects-and-Rules#cooldowns-that-change-with-rank).
+**Cooldowns.** A damage effect skill with a **Cooldown** starts it when the attack is made with the box ticked. While it runs, the box is greyed out with the time left. The Rank upgrade rows have a cooldown box too: see [Cooldowns that change with Rank](Effects-and-Rules#cooldowns-that-change-with-rank).
 
 **Advancement.** When a damage effect is ticked, only one of the skills used is marked for advancement. If more than one could be, you are asked which.
 
