@@ -80,7 +80,7 @@ Every rule also has a **When** field. It defaults to **Always (no trigger)**; se
 | Damage response | [Damage Reduction](#damage-reduction), [Anti-Piercing](#anti-piercing) (not in the list; see its section), [Damage Type Resistance](#damage-type-resistance--vulnerability--immunity), [Damage Type Vulnerability](#damage-type-resistance--vulnerability--immunity), [Damage Type Immunity](#damage-type-resistance--vulnerability--immunity), [Condition Immunity](#condition-immunity), [Magic Damage Cap](#magic-damage-cap), [Half Area Damage](#half-area-damage) |
 | Health | [Health Bonus](#health-bonus), [Shield](#shield), [Health Regeneration](#health-regeneration--mana-regeneration) |
 | Mana | [Mana](#mana), [Mana Regeneration](#health-regeneration--mana-regeneration) |
-| Special | [Apply Condition](#apply-condition), [Note](#note), [Hotlist Slots](#hotlist-slots), [Extra Actions](#extra-actions), [Clean Up Damage](#clean-up-damage), [Light](#light), [Raise as Minion](#raise-as-minion), [Custom](#custom) |
+| Special | [Apply Condition](#apply-condition), [Reduce Condition](#reduce-condition), [Note](#note), [Hotlist Slots](#hotlist-slots), [Extra Actions](#extra-actions), [Clean Up Damage](#clean-up-damage), [Light](#light), [Raise as Minion](#raise-as-minion), [Custom](#custom) |
 
 All results round down.
 
@@ -697,6 +697,23 @@ Always triggered. It has no **Always** option, and a new one starts on **Amazing
 
 *A fire sword: a Critical Success sets the target on fire once the damage lands.*
 
+#### Reduce Condition
+
+The opposite of Apply Condition. Use it for cures such as an Antidote.
+
+| Field | Meaning |
+| --- | --- |
+| Condition | A standard debuff's name, a condition's name, or a condition dropped onto the field. |
+| Stacks (0 = all) | How many stacks to take off. Taking off the last stack removes the condition. **0** removes it outright, whatever its stacks. |
+| Applies to | **Yourself**, or **The other side**. |
+
+It has two uses:
+
+- **With a trigger**, it works like Apply Condition: it takes the condition off you or the other side when the trigger fires.
+- **With When set to Always**, it works when the effect is given: when a consumable holding it is used, or when a skill or spell's condition holding it is applied to a target from its card. **Yourself** is the one who gets the effect, and **The other side** is the one it came from. An effect that only reduces conditions isn't left on the target.
+
+For an Antidote: on a consumable, add an effect with **Applies to the owner** off, then add a Reduce Condition rule to it, with Condition **Poisoned**, Stacks **1** and When **Always**. Using the Antidote takes one stack of Poisoned off its user.
+
 #### Note
 
 | Field | Meaning |
@@ -886,6 +903,7 @@ Timing only matters for an attack that hits, which has two moments: the roll and
 | Rule | When it fires |
 | --- | --- |
 | Apply Condition | Puts the condition on yourself, or on the other side: your target, or the one attacking you. The effect holding the rule must still apply to you (see [Apply Condition](#apply-condition)). |
+| Reduce Condition | Takes stacks of the condition off you or the other side (see [Reduce Condition](#reduce-condition)). |
 | Note | Adds its text to the chat card. |
 | Any other rule | Gives you a buff named after the source, holding that one rule. It uses the source effect's Duration text, so give the source effect a duration. Firing again refreshes it. |
 
