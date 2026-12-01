@@ -135,7 +135,7 @@ When the GM allows the [Skill Creator](GM-Guide#skill-creator), a hobby you draw
 
 Weapons, equipment and tattoos only give their effects while equipped.
 
-**On-use abilities.** A weapon or equipment can have abilities that are neither skills nor spells, such as a jacket that turns you invisible once per floor. Add them in the item's Details under **On-use abilities**:
+**On-use abilities.** A weapon or equipment can have abilities that are neither skills nor spells, such as a jacket that turns you invisible once per floor. In the item's Details, tick **Has on-use abilities**, then add them:
 
 - **Table:** Action, Interrupt, or both.
 - **Cooldown:** a time (10 minutes, 1 hour, 1 day), or once per floor, combat, long rest or safe room.
