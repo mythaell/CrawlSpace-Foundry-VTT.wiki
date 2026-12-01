@@ -26,7 +26,8 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
 
 ## Skills and Spells
 
-- **Ranks.** Each row shows a base rank and the rank after effects (the arrow). The enhanced rank is what you roll.
+- **Ranks.** Each row shows a base rank and the rank after effects (the arrow). The base rank includes ranks your race and class give; typing a new base rank keeps those added on top. The enhanced rank is what you roll.
+- **Rank 0.** A skill at Rank 0 (no enhanced ranks either) rolls at Disadvantage. Any use of it, success or failure, marks it for advancement. The usual upkeep rules apply: you choose one untrained skill to learn, and the others are removed.
 - **Rank cap.** Ranks stop at 15. A race or class exception lifts linked skills to 20 from Floor 7.
 - **Marked for advancement.** A successful use marks a skill or spell. Marked rows roll to advance during upkeep.
 - **Rank upgrades.** Rank 5, 10 and 15 upgrades are listed on the item. An effect with a rank requirement switches on when that rank is reached.

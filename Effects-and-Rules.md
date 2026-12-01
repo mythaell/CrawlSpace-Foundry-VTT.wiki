@@ -882,6 +882,7 @@ A rule's **When** field makes it wait for an event instead of always applying.
 | | You are healed | `healed` | You get back health. |
 | | You start Dying | `dying` | You become Dying. |
 | | Each Clean Up | `cleanUp` | Each round's Clean Up, while you are in the combat. |
+| | On use | `onUse` | You use the item the rule is on: its Use button, a consumable, or one of its on-use abilities. A rule on the actor fires for any item used. |
 
 An attack fires the triggers once per target: the attacker's roll triggers and each target's defense triggers.
 

@@ -59,6 +59,8 @@ Attack, check and damage cards have buttons:
 
 You can apply damage to tokens you don't own. The request goes through the GM's client, so a GM must be connected.
 
+Using an item says so on its chat card: "Kim used Rope." A consumable adds "Healing Potion consumed." Posting an item with the chat button doesn't add this.
+
 Item cards that give a condition (a poison, a buff scroll) list it with a crosshair button. Click it to apply the condition to your targets, or drag the condition onto a token.
 
 ## Reacting in combat
@@ -82,8 +84,8 @@ The **hotlist** holds items, potions, scrolls and spells you can reach mid-fight
 What the hotlist adds to your tables:
 
 - **Spells:** an attack spell joins the Attacks table; any other spell joins the Actions tables.
-- **Scrolls:** the same, listed under the scroll's own name. Using a scroll casts its spell (the chat card is the spell's) and uses up one scroll. A scroll is a consumable with **Casts spell** and **Spell Rank** set in its Details. It costs no Mana.
-- **Weapons:** a hotlisted weapon you aren't holding is listed in the Attacks table too. Attacking with it swaps it in as part of the attack: it goes in the hand of the weapon you were holding, and that weapon takes its hotlist slot. The Attacks table stays the same. Cancelling the roll swaps them back.
+- **Scrolls:** the same, listed under the scroll's own name. Using a scroll casts its spell (the chat card is the spell's) and uses up one scroll. A scroll is a consumable with **Casts spell** and **Spell Rank** set in its Details. It costs no Mana. **Casts spell** suggests every spell in the world and the compendiums as you type, and you can drop a spell on it. A blank scroll (such as "Spell Scroll (Standard)") asks which spell it holds and at what Rank when you add it to a sheet, import it, or drop it into a loot box; it is then renamed "Scroll of" that spell.
+- **Weapons:** a hotlisted weapon you aren't holding is listed in the Attacks table too. Attacking with it swaps it in as part of the attack: it goes in the hand of the weapon you were holding, and that weapon takes its hotlist slot. Its Attacks row shows the to-hit and damage it will have once equipped (its equipped bonuses included), but those bonuses only apply once it is actually equipped. Cancelling the roll swaps them back.
 
 The **Actions** tab lists your Actions and Interrupt Actions. Click **Configure** above the table to edit them:
 
@@ -138,8 +140,10 @@ Weapons, equipment and tattoos only give their effects while equipped.
 **On-use abilities.** A weapon or equipment can have abilities that are neither skills nor spells, such as a jacket that turns you invisible once per floor. In the item's Details, tick **Has on-use abilities**, then add them:
 
 - **Table:** Action, Interrupt, or both.
-- **Cooldown:** a time (10 minutes, 1 hour, 1 day), or once per floor, combat, long rest or safe room.
+- **Cooldown:** a time (10 minutes, 1 hour, 1 day), or once per floor, combat, long rest, safe room or day. The clock button picks one.
 - **Applies effect:** one of the item's own effects (from its Rules tab), put on you or your targets when the ability is used. For invisibility, give the item an Invisible effect. For a cure, give the effect a [Reduce Condition](Effects-and-Rules#reduce-condition) rule.
+
+Using an ability also fires the item's [On use](Effects-and-Rules#triggers) rules.
 
 While the item is equipped, each ability is listed in your Actions tables as **Ability (Item)** with its cooldown. A timed cooldown counts down live, and a once-per-floor or once-per-combat one shows **Used**.
 
