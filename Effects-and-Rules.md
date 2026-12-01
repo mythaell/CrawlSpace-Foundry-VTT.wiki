@@ -710,9 +710,9 @@ The opposite of Apply Condition. Use it for cures such as an Antidote.
 It has two uses:
 
 - **With a trigger**, it works like Apply Condition: it takes the condition off you or the other side when the trigger fires.
-- **With When set to Always**, it works when the effect is given: when a consumable holding it is used, or when a skill or spell's condition holding it is applied to a target from its card. **Yourself** is the one who gets the effect, and **The other side** is the one it came from. An effect that only reduces conditions isn't left on the target.
+- **With When set to Always**, it works when the effect is given: when a consumable holding it is used (whether or not its effect is **On self**), or when a skill or spell's condition holding it is applied to a target from its card. **Yourself** is the one who gets the effect, and **The other side** is the one it came from. An effect that only reduces conditions isn't left on the target.
 
-For an Antidote: on a consumable, add an effect with **Applies to the owner** off, then add a Reduce Condition rule to it, with Condition **Poisoned**, Stacks **1** and When **Always**. Using the Antidote takes one stack of Poisoned off its user.
+For an Antidote: on a consumable, add an effect, then add a Reduce Condition rule to it, with Condition **Poisoned**, Stacks **1** and When **Always**. Using the Antidote takes one stack of Poisoned off its user.
 
 #### Note
 
