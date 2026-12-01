@@ -42,13 +42,27 @@ The published game content (book skills, spells, items, races, classes and so on
 
 ## Optional modules
 
-These modules aren't on Foundry's package list. Ask the system's author for a manifest URL, then use **Install Module → Manifest URL**.
+These modules aren't on Foundry's package list. Install each one with **Install Module → Manifest URL** in Foundry's setup (Forge, Molten and other hosts take the same URL).
 
 | Module | Adds |
 | --- | --- |
 | **CrawlSpace Atlas** | Generated neighborhood maps, the Atlas editor, zones and traps, a minimap for players, and borough-to-floor maps. See [[CrawlSpace Atlas]]. |
 | **CrawlSpace: Game Content** | Compendiums of the game's content: skills, spells, items, mobs, NPCs and lore. It holds the books' text, so it is private. |
 | **CrawlSpace: Bestiary** | The game's creature portraits and stat blocks, as a source in the system's [bestiary](GM-Guide#bestiary). |
+
+### CrawlSpace Atlas
+
+Paste this into **Manifest URL**:
+
+```
+https://pub-917b59a4948e4ebf95e2153a634df574.r2.dev/tXRcwJaQ4mgwCG_dSpZ010wdS8-vRpPM/crawlspace-atlas/module.json
+```
+
+### Game Content and Bestiary
+
+These two hold material from the books, so their manifest URLs are only given to people who own the books. To get them, send a Discord DM to the system's author, **.mythael**, with proof that you bought the source material: a receipt or the purchase's confirmation email. Leave your username showing if you can, and black out all other personal information.
+
+> **Note:** the Bestiary module's creature art is AI-generated.
 
 ## First steps in a new world
 

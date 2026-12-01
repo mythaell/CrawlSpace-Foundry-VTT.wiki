@@ -4,7 +4,13 @@ It works with the system's [[Atlas Journals]]. Without the module, those journal
 
 ## Installing
 
-Atlas isn't on Foundry's package list. Ask the system's author for its manifest URL, then use **Install Module → Manifest URL** in Foundry's setup (Forge, Molten and other hosts take the same URL). Foundry checks that URL for updates. Then turn it on in the world's **Manage Modules**.
+Atlas isn't on Foundry's package list. In Foundry's setup, use **Install Module → Manifest URL** and paste this (Forge, Molten and other hosts take the same URL):
+
+```
+https://pub-917b59a4948e4ebf95e2153a634df574.r2.dev/tXRcwJaQ4mgwCG_dSpZ010wdS8-vRpPM/crawlspace-atlas/module.json
+```
+
+Foundry checks that URL for updates. Then turn it on in the world's **Manage Modules**.
 
 ## The Atlas tools
 
