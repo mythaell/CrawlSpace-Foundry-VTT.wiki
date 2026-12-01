@@ -79,6 +79,12 @@ The **hotlist** holds items, potions, scrolls and spells you can reach mid-fight
 1. On the **Actions** tab, click **Configure** on the hotlist.
 2. Drag items, skills or spells from your sheet onto a slot. Drag a filled slot onto another to swap them.
 
+What the hotlist adds to your tables:
+
+- **Spells:** an attack spell joins the Attacks table; any other spell joins the Actions tables.
+- **Scrolls:** the same, listed under the scroll's own name. Using a scroll casts its spell (the chat card is the spell's) and uses up one scroll. A scroll is a consumable with **Casts spell** and **Spell Rank** set in its Details. It costs no Mana.
+- **Weapons:** a hotlisted weapon you aren't holding is listed in the Attacks table too. Attacking with it swaps it in as part of the attack: it goes in the hand of the weapon you were holding, and that weapon takes its hotlist slot. The Attacks table stays the same. Cancelling the roll swaps them back.
+
 The **Actions** tab lists your Actions and Interrupt Actions. Click **Configure** above the table to edit them:
 
 - drag items, skills, spells or abilities from your sheet onto a table;
@@ -128,6 +134,14 @@ When the GM allows the [Skill Creator](GM-Guide#skill-creator), a hobby you draw
 - **Accessories** have their own area.
 
 Weapons, equipment and tattoos only give their effects while equipped.
+
+**On-use abilities.** A weapon or equipment can have abilities that are neither skills nor spells, such as a jacket that turns you invisible once per floor. Add them in the item's Details under **On-use abilities**:
+
+- **Table:** Action, Interrupt, or both.
+- **Cooldown:** a time (10 minutes, 1 hour, 1 day), or once per floor, combat, long rest or safe room.
+- **Applies effect:** one of the item's own effects (from its Rules tab), put on you or your targets when the ability is used. For invisibility, give the item an Invisible effect. For a cure, give the effect a [Reduce Condition](Effects-and-Rules#reduce-condition) rule.
+
+While the item is equipped, each ability is listed in your Actions tables as **Ability (Item)** with its cooldown. A timed cooldown counts down live, and a once-per-floor or once-per-combat one shows **Used**.
 
 A **broken** item does nothing until it is repaired: no effects, no DR, and it can't be used. A successful Repair check posts a **Repair Item** button. Your shields also have their own repair button on the sheet.
 

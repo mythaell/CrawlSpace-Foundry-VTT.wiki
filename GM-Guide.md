@@ -140,7 +140,7 @@ Grinding covers:
 **Crawler Awards** opens from Party Upkeep. It does three things:
 
 - **AI Favor and Popularity.** Enter a total, or `+5` / `-2` to adjust.
-- **Achievements.** Award a premade achievement (drop one from a compendium) or write a custom one. The System AI announces it in chat.
+- **Achievements.** Award a premade achievement (drop one from a compendium) or write a custom one. The System AI announces it in chat. A crawler's achievement list shows each one's reward.
 - **Loot boxes.** Award a box in one of three ways:
   - generate a new box;
   - give a box with prepared contents;
