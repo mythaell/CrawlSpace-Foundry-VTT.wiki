@@ -48,3 +48,4 @@
 **Advanced**
 - [Macros and API](Macros-and-API)
 - [Development](Development)
+- [Changelog](Changelog)

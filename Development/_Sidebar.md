@@ -33,3 +33,4 @@
   - [Setup](Development#setup)
   - [How CrawlSpace maps onto Foundry](Development#how-crawlspace-maps-onto-foundry)
   - [Releasing](Development#releasing)
+- [Changelog](Changelog)

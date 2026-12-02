@@ -1,0 +1,133 @@
+What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
+
+## 0.9.9.21 (2026-12-01)
+- Tomes teach their spell: using one adds the spell to the crawler's spells at the tome's Rank, and the tome is used up.
+
+## 0.9.9.20 (2026-12-01)
+- A blank scroll asks which spell it holds when it's added.
+- Skills at Rank 0 roll at Disadvantage.
+- New **On use** trigger for rules.
+- Sheet fixes.
+
+## 0.9.9.19 (2026-12-01)
+- Scrolls cast their spell for no Mana and are used up; generated scrolls carry their spell.
+- On-use abilities on weapons and equipment, behind a **Has on-use abilities** box.
+- Hotlisted weapons swap into your hands as part of an attack.
+- Consumables run Reduce Condition from their own effects.
+- The achievement list shows each reward.
+
+## 0.9.9.18 (2026-12-01)
+- **Reduce Condition** rule: takes stacks off a condition (an Antidote).
+- Inherent attack spells roll with their own stat and Rank.
+
+## 0.9.9.17 (2026-11-30)
+- Shift-hover cards show a mob's or boss's level.
+
+## 0.9.9.15 and 0.9.9.16 (2026-11-30)
+- The character builder's Combat step offers attack skills and spells made in your world.
+- The Skill Creator makes spells.
+- Starting spells cost at most 4 Mana.
+- A setting hides the builder's homebrew choices.
+
+## 0.9.9.10 to 0.9.9.14 (2026-11-30)
+- Pets, mounts and minions reworked: roles, attitude, taming, guiding, levels from the floor, and commands.
+- A Pets, Mounts & Minions compendium.
+- Clockwork Triplicate copies, which explode when the spell ends or they drop to 0 Health.
+- Stat-opposed checks against a target's Difficulty.
+
+## 0.9.9.4 to 0.9.9.9 (2026-11-29)
+- Race and class benefits can carry rules: choices, kill triggers, rewards and stat choices.
+- **Adopt a race or class** rule, for shapeshifting and borrowed classes.
+- Subraces as a pick-one choice, and race and class selection with a preview.
+- Homebrew import format for races, classes, skills and spells with rules.
+- A GM To Do list.
+
+## 0.9.9.1 to 0.9.9.3 (2026-11-29)
+- Undo reverses a whole damage or healing action; healing clears dead and dying.
+- One Damage/Healing block on sheets; the Area block shows only when Area is ticked.
+- Areas take one size per shape; special ammunition can have areas and its own triggers.
+- Achievements on the Biography tab, and stack counts on tokens.
+
+## 0.9.8.50 (2026-11-28)
+- Spell cast options: other ways to cast a spell for more or less Mana.
+- Damage types that change by Rank.
+- Achievements linked to the loot box they reward, and a loot box contents editor.
+- Ammunition item type, and Create Item types in groups.
+
+## 0.9.8.45 to 0.9.8.49 (2026-11-24)
+- Personal Space training rooms, meals, showers and crafting upgrades.
+- Automated Animations support, with default animations for compendium weapons, skills and spells.
+- Once-a-day uses follow the game clock.
+- Tooltips wait a moment before showing.
+
+## 0.9.8.42 to 0.9.8.44 (2026-11-24)
+- Damage effects can multiply the dice or the total, scale with Rank, and switch on when a target's health is low enough.
+- Rank 5/10/15 cooldown upgrades.
+- Token effect icons sit in an arc around the token.
+
+## 0.9.8.40 and 0.9.8.41 (2026-11-23)
+- Gear sets, item gold values and Determine Value.
+- Bigger minimap stars, and homebrew credits.
+
+## 0.9.8.38 and 0.9.8.39 (2026-11-23)
+- The CarlRPG toolbar group gathers CrawlSpace's windows in one place.
+- Party Upkeep lists crawlers by party and takes dropped crawlers.
+- Crafting fixes for recipes on crawler copies.
+
+## 0.9.8.34 to 0.9.8.37 (2026-11-22)
+- **Crafting**: recipes, the crafting window, GM approval and experiments.
+- Party leader and titles.
+- Skill Creator, reward-table loot boxes, leaderboard and population, day length, the Encounter Tuner, elites and mob kinds.
+- **Personal Spaces**, including conjoined spaces.
+
+## 0.9.8.29 to 0.9.8.33 (2026-11-19)
+- **Party screen**: an Overview of the party and a Quests tab.
+- The bestiary lists a changed book mob as homebrew beside the original.
+- Hotbar drops make players their own macros.
+
+## 0.9.8.28 (2026-11-18)
+- **Bestiary** built into the system: portrait cards with stat blocks, editing, and dragging onto the scene.
+
+## 0.9.8.24 to 0.9.8.27 (2026-11-18)
+- The character builder keeps the typed name and offers only backgrounds in your game.
+- Homebrew compendiums gain 72 backgrounds and the starting skills.
+
+## 0.9.8.20 to 0.9.8.23 (2026-11-17)
+- Conditions, mob Advantage, vehicles and races, journal maps, and settings in boxes.
+- Mobs can be marked as crawlers and join a party.
+- Followers keep their crawler; compendium buffs get their rules.
+- Rests post one card for the whole party.
+
+## 0.9.8.15 to 0.9.8.19 (2026-11-16)
+- **Boss battles**: the VS. splash with headshots and a sound bite, starting on its own with a boss combat.
+- The boss health bar.
+- Parties, and the headshot maker.
+- Kills: skulls and stars on the crawler frames.
+
+## 0.9.8.12 to 0.9.8.14 (2026-11-15)
+- Neighborhood and borough journals, and Atlas Maps for every tier up to floors.
+- Builder weapons attack; Attack-check spells roll damage.
+
+## 0.9.8.6 to 0.9.8.11 (2026-11-14)
+- The minimap.
+- Players see the whole party in the crawler frames.
+- Settings to turn off upkeep automation and the homebrew compendiums.
+- Creature tokens take their size from the creature.
+
+## 0.9.8 to 0.9.8.5 (2026-11-12)
+- Equipment slots.
+- The token maker.
+- Mob attacks declare in combat.
+- Core Foundry icons for skills, spells and items.
+
+## 0.9.7 (2026-11-11)
+- MIT license, and a README pointing to this wiki.
+
+## 0.9.6 (2026-11-08)
+First release:
+- The CrawlSpace game system for Foundry VTT V14: crawler, mob and follower sheets, chat cards and the five-phase combat.
+- Effects and rules, auras and area templates, triggered rules and cooldowns.
+- Timers, upkeep, grinding and crawler awards.
+- The character builder, and race, class, mob and background builders.
+- Crawler frames, the hotlist and Actions tables, broken items and shield wear.
+- Importing CrawlSpace account exports and party backups.

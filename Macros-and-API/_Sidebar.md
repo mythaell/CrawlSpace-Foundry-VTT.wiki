@@ -31,3 +31,4 @@
   - [Hotbar macros](Macros-and-API#hotbar-macros)
   - [game.crawlspace](Macros-and-API#gamecrawlspace)
 - [Development](Development)
+- [Changelog](Changelog)

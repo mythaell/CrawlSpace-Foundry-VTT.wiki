@@ -16,7 +16,7 @@ LAYOUT = [
     ('Running the game', [('GM Guide', 'GM-Guide'), ('Boss Battles', 'Boss-Battles'), ('Personal Spaces', 'Personal-Spaces'), ('Gear Sets', 'Gear-Sets'),
                           ('Atlas Journals', 'Atlas-Journals'), ('Automation', 'Automation'), ('Effects and Rules', 'Effects-and-Rules'), ('Damage Formulas', 'Damage-Formulas')]),
     ('Modules', [('CrawlSpace Atlas', 'CrawlSpace-Atlas')]),
-    ('Advanced', [('Macros and API', 'Macros-and-API'), ('Development', 'Development')]),
+    ('Advanced', [('Macros and API', 'Macros-and-API'), ('Development', 'Development'), ('Changelog', 'Changelog')]),
 ]
 
 
@@ -81,7 +81,7 @@ for page in targets:
     dest = f'{folder}/{page}.md'
     if src != dest:
         os.makedirs(folder, exist_ok=True)
-        git('mv', f'{page}.md', f'{page}/{page}.md')
+        os.replace(src, dest)  # git add -A picks up the move
     open(f'{folder}/_Sidebar.md', 'w', encoding='utf-8', newline='\n').write(sidebar(page))
     print(page, len(headings(page)), 'headings')
 open(W + '_Sidebar.md', 'w', encoding='utf-8', newline='\n').write(sidebar())
