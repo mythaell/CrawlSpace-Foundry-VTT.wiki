@@ -1,31 +1,31 @@
-**[[Home]]**
+**[Home](Home)**
 
 **Getting started**
-- [[Installing]]
-- [[Importing from CrawlSpace]]
+- [Installing](Installing)
+- [Importing from CrawlSpace](Importing-from-CrawlSpace)
 
 **Playing**
-- [[Player Guide]]
-- [[Character Sheet]]
-- [[Combat]]
+- [Player Guide](Player-Guide)
+- [Character Sheet](Character-Sheet)
+- [Combat](Combat)
 - [Pets, Mounts and Minions](Pets-Mounts-and-Minions)
-- [[Party Screen]]
-- [[Crafting]]
-- [[Item Value]]
+- [Party Screen](Party-Screen)
+- [Crafting](Crafting)
+- [Item Value](Item-Value)
 
 **Running the game**
-- [[GM Guide]]
-- [[Boss Battles]]
-- [[Personal Spaces]]
-- [[Gear Sets]]
-- [[Atlas Journals]]
-- [[Automation]]
-- [[Effects and Rules]]
-- [[Damage Formulas]]
+- [GM Guide](GM-Guide)
+- [Boss Battles](Boss-Battles)
+- [Personal Spaces](Personal-Spaces)
+- [Gear Sets](Gear-Sets)
+- [Atlas Journals](Atlas-Journals)
+- [Automation](Automation)
+- [Effects and Rules](Effects-and-Rules)
+- [Damage Formulas](Damage-Formulas)
 
 **Modules**
-- [[CrawlSpace Atlas]]
+- [CrawlSpace Atlas](CrawlSpace-Atlas)
 
 **Advanced**
-- [[Macros and API]]
-- [[Development]]
+- [Macros and API](Macros-and-API)
+- [Development](Development)
