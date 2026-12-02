@@ -64,6 +64,14 @@ These two hold material from the books, so their manifest URLs are only given to
 
 > **Note:** the Bestiary module's creature art is AI-generated.
 
+### Third-party modules that work with CrawlSpace
+
+These are on Foundry's own package list. Install them from **Add-on Modules → Install Module**.
+
+| Module | What CrawlSpace does with it |
+| --- | --- |
+| **Automated Animations** and **JB2A - Jules&Ben's Animated Assets** (the free version) | Animations for CrawlSpace's weapons, attack skills and spells are set up for you when the GM loads the world. See [Automation](Automation#animations). |
+
 ## First steps in a new world
 
 - **Players:** open the **Build a crawler** character builder to make a character (see [Player Guide](Player-Guide#making-a-crawler)).

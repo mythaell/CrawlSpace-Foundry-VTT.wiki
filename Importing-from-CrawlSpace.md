@@ -1,5 +1,5 @@
 
-The **Import** button at the top of the Actors sidebar reads three kinds of file from the CrawlSpace app:
+The **Import** button at the top of the Actors sidebar reads three kinds of file from the CrawlSpace app. To bring in your own homebrew races, classes, skills and spells as JSON instead, see [Importing homebrew](#importing-homebrew).
 
 | File | What it brings in | Who can import it |
 | --- | --- | --- |
@@ -34,6 +34,31 @@ Importing the same export again **updates** what the last import made instead of
 A document you deleted is imported fresh.
 
 **Check these crawlers.** When an account export has characters that might already be in the world but the export can't confirm it, the import asks about each one: **import as a new crawler**, or **replace** a crawler it names (with its folder). Replacing resets that crawler to the export, items included.
+
+## Importing homebrew
+
+**Import homebrew**, at the bottom of the **Items** sidebar (GM only), brings in races, classes, skills and spells written as JSON, **with their rules**. Bonuses then apply on their own, "of your choice" benefits ask the crawler when the race or class is applied, and triggered benefits ("after you kill an enemy…") happen when their trigger does.
+
+1. Write the file. One file can hold a single entry or a batch:
+
+   ```json
+   {
+     "crawlspaceImport": 1,
+     "source": "My Homebrew Document",
+     "entries": [
+       { "type": "class", "name": "Arena Showboat", "stats": { "str": 2, "cha": 2 },
+         "skills": [ { "name": "Performance", "ranks": 2 } ] }
+     ]
+   }
+   ```
+
+2. Click **Import homebrew** and pick the file.
+3. The window lists what the file holds and anything wrong with it, entry by entry. Rules are written in a short form and checked by name, so a misspelled rule is caught here.
+4. Import into a world folder (named after `source`) or the homebrew compendiums.
+
+An entry with the same name and type already there is replaced, so you can fix a file and import it again.
+
+The full format, with every field, rule and choice, is [`docs/import-format.md`](https://github.com/mythaell/CrawlSpace-Foundry-VTT/blob/main/docs/import-format.md) in the system's repository, with [examples](https://github.com/mythaell/CrawlSpace-Foundry-VTT/tree/main/docs/import-examples). From a macro: `game.crawlspace.importHomebrew(json)`.
 
 ## Getting the files
 

@@ -3,6 +3,17 @@ Crafting runs from the **crafting window**. Recipes are kept on the items they m
 
 ## Opening it
 
+![The crafting window](images/Crafting/crafting-window.png)
+
+1. Recipes and Experiment tabs
+2. Categories, with how many recipes each has
+3. Your crafting tables and their tiers
+4. Filters: All, Known, Locked, and Can craft now
+5. Ready or missing, per recipe
+6. What the recipe needs, against what the crawler has
+7. Whether crafts go through the GM
+8. Craft
+
 - **Crafting** in the [CarlRPG toolbar group](GM-Guide#the-carlrpg-toolbar-group);
 - the crafting button at the top of the **Items** sidebar.
 
@@ -21,6 +32,8 @@ A crawler can use:
 - a table **found in the dungeon**: a token on the scene whose actor carries a crafting table, within 10 ft of the crawler's token. You pick which table you are working at. Found tables never unlock recipes.
 
 The homebrew items include **Misc. Junk** and tier-1 crafting tables.
+
+In a [Personal Space](Personal-Spaces#crafting-in-the-space), upgrades can speed crafts up, raise the space's tables a tier for the day, and reroll a failed check once per floor.
 
 ## Recipes
 

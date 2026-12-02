@@ -6,6 +6,15 @@ A boss is a mob whose **Kind** is **Boss** on its sheet (see [GM Guide](GM-Guide
 
 On every client, the screen dims and the two sides face each other across a **VS.**:
 
+![The boss battle splash](images/Boss-Battles/boss-splash.gif)
+
+![The boss battle splash, still](images/Boss-Battles/boss-splash.png)
+
+1. Party banner
+2. The boss, in its own row on top
+3. Name and level tags
+
+
 - **Crawlers** on one side, grouped under party banners: the players' party first, then other parties, then **Solo** for crawlers in none (see [GM Guide](GM-Guide#parties)). Each crawler has a name and level tag.
 - **Enemies** on the other side. Bosses stand in the centre, above the other enemies.
 
@@ -58,6 +67,12 @@ The current headshot shows beside the preview. **Remove** clears it.
 ## The boss health bar
 
 Once a combat with a boss has started, a bar for each boss runs across the top of the screen. It starts green and turns red as the boss loses health slots, like the crawler frames. It shows no numbers. When a boss takes a hit, the bar previews the loss before draining to the new health.
+
+![The boss health bar](images/Boss-Battles/boss-bar.png)
+
+1. Drag the bar by its body
+2. Resize corner
+
 
 - **Hidden bosses** only show for the GM.
 - **The boss's name** shows to players only when its token shows its name to everyone. The GM always sees it.

@@ -13,6 +13,19 @@ Older worlds kept a crawler's personal space as text on the character sheet. Tho
 
 ## The sheet
 
+![A Personal Space sheet](images/Personal-Spaces/space-sheet.png)
+
+1. Level and suggested price
+2. What the space does for a crawler inside
+3. Owners and members
+4. Here now
+5. Train
+6. Upgrades
+7. Use (meals and showers)
+8. Installed
+9. Who owns the upgrade
+10. Crafting tables
+
 - **Level** (1 to 5), with a suggested price and about how many crafting tables a space of that Level holds. More tables than that shows a warning, but is allowed.
 - **Members**: owners, members and guests. Each has a **here now** toggle.
 - **Upgrades**, each with its owner, its kind (upgrade, attachment, level, table tier upgrade, guild service, coupon or feature) and whether it is installed.
@@ -33,6 +46,34 @@ While a crawler is in the space, its installed upgrades can:
 - give their own **Active Effects** (the upgrade's Rules tab), such as Advantage on a named check.
 
 These don't stack: the best of each kind counts, and the sheet names the upgrades that give it.
+
+### Training rooms
+
+A training room upgrade puts a **Train** button on each member's row. Training:
+
+- works once per grinding day per room, for a crawler in the space;
+- puts the room's hours into the grinding logs of the skills the room allows, up to their Rank;
+- rolls the advancement check when a skill's log fills;
+- also adds the hours toward the crawler's next level, as grinding hours do, while **Personal Space training counts toward levels** is on (the default).
+
+### Meals and showers
+
+Meal and wash upgrades have a **Use** button, once per dungeon day per crawler:
+
+- **Meals** give a stat bonus you pick, extra Health Bar slots at the next Short Rest, or both. Meals don't stack.
+- **Showers** give Advantage on the checks the upgrade names.
+
+### Crafting in the space
+
+Crafting upgrades help crafts made at the space's tables (see [Crafting](Crafting)):
+
+- **Attachments** on a table the recipe needs cut the crafting time, and halve the extra time for batch copies.
+- **Tier boosts** raise the space's tables a tier, once a day.
+- **Reroll attachments** reroll one failed crafting check per floor.
+
+The craft's chat card lists each upgrade that helped.
+
+Days follow the game clock (see [GM Guide](GM-Guide#time-and-timers)).
 
 **Party Upkeep** uses them. A rest's time skip lasts only as long as the slowest crawler resting needs, and the rest buttons' tooltips say how long each rest takes.
 
@@ -61,7 +102,12 @@ The **Hobby Tables** compendium has two tables of Earth hobbies: **Earth Hobbies
 
 ## Settings
 
-**Personal Spaces (homebrew by TallJustin)** (world, on by default). Off:
+| Setting | Scope | Default |
+| --- | --- | --- |
+| Personal Spaces (homebrew by TallJustin) | World | On |
+| Personal Space training counts toward levels | World | On |
+
+**Personal Spaces (homebrew by TallJustin)** off:
 
 - the Personal Space compendiums are hidden;
 - the Personal Space and upgrade types leave the Create dialogs;

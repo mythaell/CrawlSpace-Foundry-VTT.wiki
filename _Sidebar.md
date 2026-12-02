@@ -8,6 +8,7 @@
 - [[Player Guide]]
 - [[Character Sheet]]
 - [[Combat]]
+- [Pets, Mounts and Minions](Pets-Mounts-and-Minions)
 - [[Party Screen]]
 - [[Crafting]]
 - [[Item Value]]
@@ -18,6 +19,7 @@
 - [[Personal Spaces]]
 - [[Gear Sets]]
 - [[Atlas Journals]]
+- [[Automation]]
 - [[Effects and Rules]]
 - [[Damage Formulas]]
 

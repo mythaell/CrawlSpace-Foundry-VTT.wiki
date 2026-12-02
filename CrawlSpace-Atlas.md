@@ -28,18 +28,42 @@ Players get the minimap toggle in the token tools.
 
 Pick the options, **Preview** the map, then make it. In the preview, **Another seed** rolls a new map with the same options, and **Change options** goes back to the form.
 
+![The four map kinds](images/CrawlSpace-Atlas/map-kinds.png)
+
+*The same size and seed, one of each kind.*
+
+
 | Option | Choices |
 | --- | --- |
 | Kind | **Dungeon** (rooms and corridors), **Town** (streets, avenues, a plaza, buildings, market squares), **Rail lines** (rail or subway lines, stations and platforms, interchanges), or **Caverns** (lumpy chambers, winding tunnels, no doors). The form shows only the options that kind uses. |
 | Folder | A Foundry scene folder. Use folders for the atlas tree: floor, borough, neighborhood. |
 | Size and square | Up to a mile across, with 10 ft or 5 ft squares. |
 | Layout | Room density, sections (as a grid or pie slices), corridor style and length, side corridor width, room shapes and sizes, doors. |
-| Look | The theme, the floor and rock textures, and the sight limit. |
+| Look | The theme (see [Themes](#themes)), the floor and rock textures, and the sight limit. |
 | Seed | The same options and seed make the same map. |
 
 You get a Scene with the map, its walls and its doors. The scene stores only the options and seed. Every client rebuilds the same map from them, so even a mile-wide map is small.
 
 **Atlas Settings** changes a neighborhood's look, textures and sight limit, rebuilds its walls if they and the map ever disagree, or **Regenerate…** makes a new map from the same form. Regenerating replaces the editor's changes and the walls; tokens, zones, lights and notes stay. Open it from the Atlas group, or from the neighborhood's right-click menu in the Scenes tab.
+
+### Themes
+
+A neighborhood is drawn in one of seven themes. Pick one in **New Neighborhood**, or change it later in **Atlas Settings**.
+
+![The seven themes](images/CrawlSpace-Atlas/map-themes.png)
+
+*One map, with only the theme changed.*
+
+
+| Theme | Rock | Floors | Walls |
+| --- | --- | --- | --- |
+| Ink and Parchment | Parchment | Pale parchment | Pen-stroke hatching |
+| Charcoal | Light grey | White | Hatching |
+| Blueprint | Blueprint blue | White | Plain |
+| Sepia Chart | Tan | Cream | A tan band |
+| Deep Cavern | Grey stone | Off-white | Hatching |
+| Clean Lines | White | White | Plain lines |
+| Night Shift | Near black | Slate | Hatching |
 
 ### Textures
 
@@ -48,6 +72,17 @@ Floors and rock use the theme's colors unless you give them an image. Put images
 ## The Atlas editor
 
 Open it from the Atlas group, or with **Edit Neighborhood** in a neighborhood's right-click menu. It is a workspace over the whole window, separate from the scene canvas. Generated rooms and corridors can be selected, moved, copied and deleted like drawn ones.
+
+![The Atlas editor](images/CrawlSpace-Atlas/atlas-editor.png)
+
+1. Tools: Select, Room, Corridor, Door, Eraser, Zone, Trap, Landmark, Lights
+2. Link a neighborhood journal; make the Neighborhood Map item
+3. A selected room
+4. The panel for the current tool or selection
+5. Undo and Redo
+6. Fit, Atlas Settings, View scene and Close
+7. Journals sidebar
+
 
 | Tool | Key | Does |
 | --- | --- | --- |
@@ -121,6 +156,17 @@ A player whose actor carries it sees the whole neighborhood on the minimap, and 
 ## The minimap
 
 The minimap is a round blue radar, centered on your token.
+
+![The enlarged minimap](images/CrawlSpace-Atlas/minimap-large.png)
+
+1. Crawlers
+2. Pets and mounts
+3. Hostile mobs
+4. See-through
+5. Center on your token
+6. Close
+7. Scale
+
 
 **What players see:**
 

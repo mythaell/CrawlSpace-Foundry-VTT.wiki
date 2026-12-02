@@ -4,6 +4,18 @@ This page covers the effect sheet, every rule element, triggers, durations, and 
 
 ## The effect sheet
 
+![An effect sheet with an Apply Condition rule](images/Effects-and-Rules/effect-sheet.png)
+
+1. Kind
+2. Applies to the owner
+3. The rule's type
+4. Condition
+5. Applies to
+6. When
+7. Timing
+8. Limit
+9. Only attacks with
+
 | Field | Meaning |
 | --- | --- |
 | On/off toggle (header) | Switches the effect on or off. |
@@ -359,7 +371,7 @@ Grants a spell the owner can cast without knowing it. It appears with the owner'
 | Applies to | Names of skills, spells or weapons, separated by commas. `Weapon` matches every weapon attack. |
 | Formula | A damage formula. `RANK` and `RANK_DIE` use the Rank of the skill or spell the effect is on. On a cast buff, they use the Rank it was cast at. Otherwise they use the Rank of the attack. See [Damage Formulas](Damage-Formulas). |
 | Damage types | The bonus damage's types. |
-| Covers | **Named attacks only** (the names in Applies to), **Weapon attacks**, **Skill attacks**, or **Spell attacks**. With Skill or Spell attacks and names in Applies to, only those names count. |
+| Covers | **Named attacks only** (the names in Applies to), **Weapon attacks**, **Skill attacks**, **Spell attacks**, **Melee attacks** or **Ranged attacks**. With Skill or Spell attacks and names in Applies to, only those names count. |
 | Armor piercing | **Yes** makes covered attacks ignore DR. |
 
 The formula is added to every attack it covers. Stacks multiply it: 3 stacks of `1d4` add `3*(1d4)`.
@@ -833,6 +845,43 @@ When it dies again, or the condition ends, it goes back to being the dead mob it
 }
 ```
 
+#### Copies of a pet or minion
+
+One field: **Copies**, how many copies to make. Put it on a spell's effect that is cast on a pet or minion, as Clockwork Triplicate does. When it lands, the follower's token splits into that many extra copies for the spell's duration. Each copy needs its own command. A copy that runs out of Health explodes, and every copy explodes when the spell ends. See [Clockwork Triplicate](Pets-Mounts-and-Minions#clockwork-triplicate).
+
+#### Roll Check for a Reward
+
+A check that pays out when it goes well, such as a race that rolls Performance after a kill to gain Popularity. It always has a trigger, **You kill a foe** by default.
+
+| Field | Meaning |
+| --- | --- |
+| Skill | The skill or stat to roll. |
+| On this result or better | **Success**, **Amazing Success** (the default) or **Critical Success**. |
+| Reward | **Popularity**, **Gold**, **AI Favor**, or **Heal Health Bar slots**. |
+| Amount | How much. It can be a formula. |
+
+When the trigger fires, the check is rolled for the owner and posted to chat. On the result or better, the reward is given, with a line in chat ("+1 Popularity").
+
+#### Reward
+
+The same reward with no check: **Popularity**, **Gold**, **AI Favor** or **Heal Health Bar slots**, and an **Amount**. It always has a trigger, **You kill a foe** by default. Use a [limit](#limits-and-filters) to keep it to once per round, combat, day or floor.
+
+#### Adopt a race or class
+
+Lets the item's owner take on another race's or class's abilities for a while: a shapeshifter that becomes races it has touched, or an actor who borrows a new class each floor. The owner picks and ends forms in the **Forms** section of the Abilities tab (see [Character Sheet](Character-Sheet#forms)).
+
+| Setting | Choices |
+| --- | --- |
+| Race or class | Which one the rule adopts. |
+| Choices come from | The owner's **library** of learned forms, a **random** few (with how many to offer), or **any**. "Any" can also open up from a Rank of the item. |
+| Stat bonuses, Skills | Come along **always**, **never**, or **on a roll**. |
+| Benefits and detriments | **All**, **none**, or **each on a roll**. |
+| The roll | The die rolled for each part on a roll, and the result it needs (for example `1d2`, needing 2). |
+| Lasts | Until the owner changes back, or until they reach another floor (then they are asked for a new choice). |
+| Keep ranked skills | From this Rank, skills the form gave that were ranked up stay when the form ends. 0: never. |
+
+Learning a form: target a token and use **Learn from targeted tokens**, or add one by name. When the token's actor has no race, the GM is asked to give it one (see [GM Guide](GM-Guide#mobs-bosses-and-npcs)).
+
 #### Custom
 
 | Field | Meaning |
@@ -883,6 +932,7 @@ A rule's **When** field makes it wait for an event instead of always applying.
 | | You start Dying | `dying` | You become Dying. |
 | | Each Clean Up | `cleanUp` | Each round's Clean Up, while you are in the combat. |
 | | On use | `onUse` | You use the item the rule is on: its Use button, a consumable, or one of its on-use abilities. A rule on the actor fires for any item used. |
+| | You kill a foe | `kill` | One of your attacks or spells drops a creature to 0. |
 
 An attack fires the triggers once per target: the attacker's roll triggers and each target's defense triggers.
 
@@ -899,12 +949,25 @@ A triggered rule also has a **Timing** field:
 
 Timing only matters for an attack that hits, which has two moments: the roll and the damage. A miss, a check, and the "Other" triggers have one moment, so both timings fire then.
 
+### Limits and filters
+
+A triggered rule has three more fields:
+
+| Field | Meaning |
+| --- | --- |
+| **Limit** | **No limit**, **Once per round**, **Once per combat**, **Once per day** or **Once per floor**. A day follows the game clock. |
+| **Uses per limit** | How many times it can fire within that limit (1 by default). |
+| **Only attacks with** | The rule fires only for attacks made with these names, separated by commas: an item, a skill or a spell by name, or `Weapon`, `Melee`, `Ranged` or `Unarmed`. For example, *after you kill an enemy with a melee weapon* is the **You kill a foe** trigger with `Melee`. |
+
+In the stored form these are `limit`, `uses` and `with`, beside `when` and `timing`.
+
 ### What a trigger does
 
 | Rule | When it fires |
 | --- | --- |
 | Apply Condition | Puts the condition on yourself, or on the other side: your target, or the one attacking you. The effect holding the rule must still apply to you (see [Apply Condition](#apply-condition)). |
 | Reduce Condition | Takes stacks of the condition off you or the other side (see [Reduce Condition](#reduce-condition)). |
+| Roll Check for a Reward, Reward | Rolls the check, or gives the reward (see [Roll Check for a Reward](#roll-check-for-a-reward)). |
 | Note | Adds its text to the chat card. |
 | Any other rule | Gives you a buff named after the source, holding that one rule. It uses the source effect's Duration text, so give the source effect a duration. Firing again refreshes it. |
 
@@ -955,10 +1018,12 @@ Type a duration, or pick one with the clock. Foundry tracks it on the game clock
 | Until you finish a full day of rest | A full rest ends. |
 | Until you enter a saferoom | You enter a safe room. |
 | Until you leave this floor | You leave the floor. |
-| Until cured with a bandage | Never on its own: remove it by hand. |
+| Until cured with a bandage | Not on its own: an item or effect that reduces the condition (a bandage) removes it, or remove it by hand. |
 | While the source is active | Never on its own: remove it by hand. |
 
-Other text, such as *until treated with an antidote*, is kept but needs the GM to end it.
+Other text, such as *until treated with an antidote*, is kept and doesn't end on a timer. An item or effect with a [Reduce Condition](#reduce-condition) rule removes the condition when it's used (an Antidote that reduces Poisoned), or remove it by hand.
+
+**Per Rank.** `1 minute per Rank` (or `/ Rank`, `x Rank`) is multiplied by the Rank the spell or skill was cast at: at Rank 6 it lasts 6 minutes. Without a Rank, it stays for the GM to end.
 
 ## Conditions and stacks
 
@@ -971,6 +1036,8 @@ Debuffs replace Foundry's core status effects. There are 27 standard debuffs, av
 - halve Move.
 
 A creature immune to a debuff never gets it (see [Condition Immunity](#condition-immunity)).
+
+On the canvas, a token's effects show as round badges on an arc around it, with a second ring when the first is full. A stacked condition shows its stack count at its badge's lower right. Gear set bonuses show no badge.
 
 ### Rules built into the standard debuffs
 
@@ -1037,3 +1104,14 @@ A race, class or background item has a **Build** tab:
 - **Benefits and detriments.** Pick from templates. Some templates have a built-in mechanic: rank cap 20, skill bonuses, resistances, immunities, vulnerabilities, and advancement bonuses or advantage.
 
 The build's stat, skill, spell and DR bonuses go on the item's **Build** effect automatically. A build that breaks a rule can still be saved for the GM to review.
+
+### Benefits with rules, and choices
+
+A race's or class's benefits can carry rules of their own, so they work at the table instead of being only text:
+
+- **Benefit effects.** An effect on the race or class can belong to one of its benefits. When the race or class is applied, the effect moves onto that benefit's ability, with its rules (for example a Kill trigger that heals, or a Damage Bonus for melee attacks).
+- **"Of your choice" benefits.** A rule can name `{choice}` where a skill, spell or stat goes: "+2 in a Weapon Skill of your choice", "+2 to a stat of your choice". The crawler is asked when the race or class is applied, and the pick fills `{choice}`.
+- **Pick one.** Benefits that share a **Pick one** label form a group, such as a race's subraces. The crawler picks one; only that benefit becomes an ability, with its rules and spells. A member's own choices are asked only once it is picked.
+- **Choices for the whole race or class**, such as a passive spell to learn, with filters (a skill choice can be limited to skills of one stat).
+
+Races and classes with rules can be written as JSON and brought in with **Import homebrew** (see [Importing from CrawlSpace](Importing-from-CrawlSpace#importing-homebrew)).

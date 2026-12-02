@@ -11,6 +11,15 @@ It has two tabs, **Overview** and **Quests**, and a third, **Conjoined Space**, 
 
 Each party crawler gets a big frame:
 
+![The party Overview](images/Party-Screen/party-overview.png)
+
+1. The leader's crown
+2. Unenhanced stat points (Base)
+3. A title before the name
+4. The party's skills, at the best rank anyone has
+5. The party's spells
+
+
 - its token, with its [skulls and stars](GM-Guide#skulls-and-stars);
 - race and class;
 - Evade and DR;

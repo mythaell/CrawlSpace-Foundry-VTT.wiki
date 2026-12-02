@@ -18,6 +18,12 @@ It also brings in the tools from the CrawlSpace app:
 - a character builder and a token maker;
 - boss battles, vehicles, races and chases;
 - journals for neighborhoods, boroughs and everything up to floors.
+- pets that level and are tamed, mounts you ride, minions you command;
+- ammunition, scrolls, on-use gear abilities and gear swaps from the hotlist;
+- races and classes whose benefits work by themselves, with choices and subraces;
+- animations through the Automated Animations module.
+
+Most of the bookkeeping runs on its own: see [[Automation]] for what is automated and how to turn each part off.
 
 Homebrew extras, each with its own switch in the settings: Personal Spaces, the Skill Creator, reward tables for loot boxes, gear sets, and the Determine Value perks at ranks 1 and 5.
 
@@ -30,6 +36,8 @@ The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps a
 | Setting up a world | [[Installing]] |
 | A player | [[Player Guide]] and [[Character Sheet]] |
 | Running combat | [[Combat]] |
+| Looking after pets, mounts or minions | [Pets, Mounts and Minions](Pets-Mounts-and-Minions) |
+| Wondering what runs by itself | [[Automation]] |
 | The GM | [[GM Guide]] |
 | Running a boss fight | [[Boss Battles]] |
 | Looking at the party, or writing quests | [[Party Screen]] |

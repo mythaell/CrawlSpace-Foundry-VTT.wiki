@@ -4,13 +4,15 @@ Damage and healing formulas are Foundry dice formulas with a few CrawlSpace word
 
 | Where | Field | What it is |
 | --- | --- | --- |
-| Skill or spell | **Damage** | The damage at the current rank. |
-| Skill or spell | The damage box on each **Rank upgrades** row (Rank 5, 10, 15) | Replaces **Damage** from that rank on. Leave blank to keep using **Damage**. |
-| Skill or spell | **Healing**, and **From Rank 5 / 10 / 15** | Health slots restored, not hit points. |
+| Skill or spell | **Damage/Healing** block: the formula | The damage at Rank 1 and up. Tick the block's **Healing** box to make it healing instead (health slots, not hit points). |
+| Skill or spell | The damage box on each **Rank upgrades** row (Rank 5, 10, 15) | Replaces the formula from that rank on. Leave blank to keep the one before. With **Healing** ticked, these are healing boxes. |
+| Skill or spell | The damage types on each **Rank upgrades** row | Replace the damage types from that rank on (see [Damage types](#damage-types)). |
+| Spell | Each **Cast option**'s **Damage** and **Healing** | Blank keeps the spell's. Starting with `+` or `−` changes the spell's at its rank (`−4`, `+RANK_DIE`); anything else replaces it (`3d4+INT`). |
 | Weapon | **Damage** | Added on top of the weapon skill's damage (see [Weapons](#weapons)). |
+| Ammunition | **Damage** | Special ammunition's extra damage, added to attacks that spend it. |
 | Consumable | **Damage** | A thrown or used item's own damage. |
-| Attacks table row (the pen) | **Damage formula** | Replaces the row's damage entirely. Leave blank to use the weapon or skill damage. |
-| Attacks table row (the pen) | **Damage Bonus** | Added to the row's damage. |
+| Custom Attacks row (**Add attack**) | **Damage formula** | Replaces the row's damage entirely. Leave blank to use the weapon or skill damage. |
+| Custom Attacks row (**Add attack**) | **Damage Bonus** | Added to the row's damage. |
 | Mob attack (the pen) | **Damage** | The mob's damage for that attack, often `1d8+F` style. (**Published to hit** takes `15+F` style values the same way.) |
 | Effect | **Damage Bonus** rule element | Added to every attack it covers (see [Damage bonuses from effects](#damage-bonuses-from-effects)). |
 
@@ -70,6 +72,9 @@ Formulas can also use Foundry's `@` roll data from the attacker:
 | `@floor` or `@F` | The current floor. |
 | `@level` | The level. |
 | `@evade`, `@dr` | Crawlers only: total Evade and DR. |
+| `@slotsLost` | Health Bar slots lost so far. A rage-style bonus such as `+1 per slot lost` is `@slotsLost`. |
+
+Put a space after a reference before a minus sign: `@intMod - 2`, not `@intMod-2`. Foundry reads `@intMod-2` as one missing key and rolls it as 0.
 
 ## How damage is built
 
@@ -83,7 +88,8 @@ A weapon's attack rolls **its skill's damage plus the weapon's own Damage**:
 
 - A Handgun skill with `RANK_DIE` and a handgun with `1d4` rolls `RANK_DIE+1d4`.
 - A weapon with no skill damage rolls only its own Damage.
-- A row's **Damage formula** replaces all of it. Its **Damage Bonus** adds to whatever the row rolls.
+- A custom Attacks row's **Damage formula** (set when you **Add attack**) replaces all of it. Its **Damage Bonus** adds to whatever the row rolls. Rows made from your gear have no editor: change the weapon or skill instead.
+- Ammunition adds its own damage on top, and special ammunition can add or replace damage types (see [Ammunition](Character-Sheet#ammunition)).
 
 ### Damage bonuses from effects
 
@@ -91,6 +97,8 @@ A **Damage Bonus** rule element adds its formula to every attack it covers: weap
 
 - `RANK` and `RANK_DIE` in a bonus use the rank of the skill or spell that owns the effect, or else the attack's rank.
 - A condition with stacks multiplies its bonus: 3 stacks of `+2` adds `3*(2)`.
+- `F` in a bonus is the floor, as in any formula.
+- A bonus can cover **melee attacks** or **ranged attacks** only, as well as weapon, skill or spell attacks, or named ones.
 
 ### Damage effect skills
 
@@ -151,11 +159,19 @@ A ticked [damage effect](#damage-effect-skills) can then multiply the dice or th
 
 ## Damage types
 
+A skill or spell picks its damage types in its Damage/Healing block. Each **Rank upgrades** row (Rank 5, 10, 15) has its own damage types: fill them in to change the types from that rank on, or leave them empty to keep the ones before. A spell's cast option can name its own types too. Hover an Attacks row's damage button to see the types it will use at its current rank.
+
+For example, a bolt that is **Fire** until Rank 10 and **Fire, Lightning** from Rank 10 has Fire in the block and Fire and Lightning on the Rank 10 row.
+
 When an attack has more than one damage type, the total is split evenly between them, rounded down, and each share meets the target's resistances, vulnerabilities and immunities on its own. 10 damage that is Fire and Piercing is 5 Fire and 5 Piercing; a target resistant to Fire takes 2 + 5 = 7. See [Combat](Combat#what-happens-when-damage-is-applied) for the full order damage goes through.
 
 ## Healing
 
-Healing formulas use the same words, but the result is **health slots**, not hit points. `1+RANK_DIE` heals 1 slot plus the rank die. **From Rank 5 / 10 / 15** healing replaces the base healing from those ranks, the same way damage does.
+Healing uses the same Damage/Healing block with its **Healing** box ticked. The formula uses the same words, but the result is **health slots**, not hit points: `1+RANK_DIE` heals 1 slot plus the rank die. The Rank upgrade rows' boxes then hold healing, and replace it from those ranks, the same way damage does.
+
+A few older items, such as an attack that also heals its caster, keep a separate **Healing** block with **From Rank 5 / 10 / 15** boxes.
+
+Healing a creature above 0 health clears its **Dead** and **Dying** status and its defeated mark in the combat tracker.
 
 ## Examples
 

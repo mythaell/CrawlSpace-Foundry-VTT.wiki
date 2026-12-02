@@ -23,6 +23,18 @@ The party is also who **Party Upkeep**, **Auto-loot** and **Time & Timers** act 
 
 Party members get a **crawler frame** beside the scene list. Every player sees the whole party's frames. A frame shows:
 
+![Crawler frames](images/GM-Guide/crawler-frames.png)
+
+1. Health and Mana bars
+2. Evade, DR, level, race and class
+3. Effect icons (click adds a stack, right-click removes one)
+4. Followers nested under their crawler
+5. Player name
+6. Party title, before or after the name
+7. Kills: skulls and stars
+8. Party screen, parties and collapse buttons
+
+
 - health and mana;
 - Evade, DR and level;
 - active effects;
@@ -60,6 +72,19 @@ Count kills with **Kills** in the crawler sheet's sidebar. It opens a window wit
 
 CrawlSpace's windows share one group in Foundry's left controls column, the d20 below **Journal** and a divider. Its buttons open a window without changing the canvas layer you're on.
 
+![The CarlRPG toolbar group](images/GM-Guide/carlrpg-toolbar.png)
+
+1. Party screen
+2. Party Upkeep
+3. Crafting
+4. Leaderboard & Population
+5. Time & Timers
+6. Race & Chase
+7. Start a boss battle
+8. Encounter Tuner
+9. The CarlRPG group button
+
+
 | Button | Who sees it | Opens |
 | --- | --- | --- |
 | Party Screen | Everyone | The [[Party Screen]] |
@@ -76,6 +101,14 @@ A button whose feature is turned off in the settings is left out.
 ## Party Upkeep
 
 **Party Upkeep** is in the [CarlRPG group](#the-carlrpg-toolbar-group). It lists crawlers by party: the players' party first, then the other parties, then Solo crawlers. The players' party starts checked.
+
+![Party Upkeep](images/GM-Guide/party-upkeep.png)
+
+1. A party, with check-all and remove buttons
+2. Drag crawlers or a folder of them here
+3. Rests (hover one to see how long it takes)
+4. Everything else Party Upkeep does
+
 
 - Check the crawlers taking part. A party's heading has buttons to check or uncheck the whole party, and to take it off the list. Each crawler can be taken off the list too.
 - Drag crawlers, or a folder of them, from the Actors list to add them.
@@ -110,6 +143,11 @@ A rest or hourly recovery posts **one card for the party**. For each crawler it 
 
 **Time & Timers** is in the [CarlRPG group](#the-carlrpg-toolbar-group), or the button at the top of the combat tracker.
 
+![Time & Timers](images/GM-Guide/time-and-timers.png)
+
+*The clock, the floor collapse and a second countdown.*
+
+
 - **The clock.** Days are 30 hours long. The **Day length** setting can show time in 24-hour Earth days instead, so 30 hours reads as 1 day 6 hours. It changes only how time is shown and typed in: nothing lasts longer or shorter, and a day in rules text is still 30 hours.
   - **Start** runs the clock in real time while a GM is connected.
   - Foundry's pause stops it, and so does an active combat.
@@ -118,7 +156,9 @@ A rest or hourly recovery posts **one card for the party**. For each crawler it 
 - **Countdowns.** Add, pause, adjust or remove countdowns. Each can be shown to players. Durations overflow automatically: 90 minutes becomes 1 h 30 min, and 30 hours becomes 1 day.
 - **Skip time.** Advances the clock once for everyone. Select crawlers to include them in a rest or a safe-room visit.
 
-Cooldowns, effect durations, regeneration and countdowns all run off Foundry's world clock, so they stay in step. Conditional durations also end on their events:
+Cooldowns, effect durations, regeneration and countdowns all run off Foundry's world clock, so they stay in step.
+
+**Once-a-day uses** follow the game clock too: grinding, Personal Space training rooms, meals, showers and the crafting tier boost all reset at each new game day. With a floor-collapse countdown running, a day turns over when the countdown reaches a whole number of days (8 days left, then 7, and so on). Without one, it turns over at whole days of game time. Days use the **Day length** setting. Conditional durations also end on their events:
 
 - entering a safe room;
 - a long rest;
@@ -133,14 +173,27 @@ Grinding covers:
 - **Overtime.** Each hour after that needs an Endurance check, and a failure adds Fatigued.
 - **Map/guide aid.** Neighborhood adds 1 hour and Borough adds 2.
 - **Assigning hours.** Assign the productive hours to skills and spells, then resolve the daily advancement checks.
-- **Banked progress.** Hours bank toward levels. **Start a new grinding day** keeps banked progress.
+- **Banked progress.** Hours bank toward levels, and the bank carries over from day to day.
+- **Grinding days follow the game clock.** A new grinding day starts by itself at each new day of the game clock, so there is nothing to reset. A day's grinding is capped at the day length.
+
+Personal Space training rooms add their own hours to skills' grinding logs (see [Personal Spaces](Personal-Spaces#training-rooms)).
 
 ## Crawler Awards
 
 **Crawler Awards** opens from Party Upkeep. It does three things:
 
+![Crawler Awards](images/GM-Guide/crawler-awards.png)
+
+1. AI Favor and Popularity
+2. Award an achievement
+3. Link the achievement's reward to the awarded box
+4. Award a loot box: generate one, a prepared box, or a named box rolled when opened
+5. Award
+
+
 - **AI Favor and Popularity.** Enter a total, or `+5` / `-2` to adjust.
-- **Achievements.** Award a premade achievement (drop one from a compendium) or write a custom one. The System AI announces it in chat. A crawler's achievement list shows each one's reward beside its name.
+- **Achievements.** Award a premade achievement (drop one from a compendium) or write a custom one. The System AI announces it in chat. A crawler's achievements, on its Biography tab, show each one's reward beside its name.
+  - **Linked rewards.** On an achievement item's sheet, drop items or loot boxes onto **Linked rewards** (or onto its Reward or Contains field). A crawler who receives the achievement receives them too, and undoing the award takes them back.
 - **Loot boxes.** Award a box in one of three ways:
   - generate a new box;
   - give a box with prepared contents;
@@ -154,9 +207,29 @@ The award card has **Undo award**. It works until the box is opened.
 
 A loot box item has a tier and a type. On its sheet:
 
-- **Prepare contents** generates the contents (preview, reroll, edit), lets you drop items in yourself, or blind-generates them sealed and unseen.
+![Opening a loot box](images/Player-Guide/open-loot-box.gif)
+
+*The crawler opens the box from its Details tab; the contents roll and post to chat.*
+
+
+- **Prepare contents** generates the contents (preview, reroll, edit), lets you drop items in yourself, or blind-generates them sealed and unseen. The quantities you choose are kept as they are.
+- **Sealed contents**, on the box's Details tab, is where the GM edits what is inside:
+  - drop items from a compendium or the sidebar to add them (weapons, equipment, consumables, tattoos, loot and materials);
+  - change each item's **quantity**, or remove it;
+  - set the **Gold to award**;
+  - **Save box contents**.
+
+  Items and Gold stay sealed until the box is opened. Removing every item and the Gold makes the box roll its contents when opened instead.
+- A blank scroll (such as "Spell Scroll (Standard)") dropped into a box asks which spell it holds, and at what Rank.
 - With nothing prepared, the contents roll for the box's tier and type when it is opened.
 - **Open box** opens it. Boxes usually open during Safe Room upkeep.
+
+### Giving a box, step by step
+
+1. Make or pick the loot box item, and set its tier and type.
+2. Fill it: **Prepare contents**, drop items into **Sealed contents**, or leave it empty to roll when opened.
+3. Give it: in **Crawler Awards**, choose **Prepared box** and drop it in. Or link it to an achievement as a reward, and award the achievement.
+4. The crawler's **Loot boxes** count on the Inventory tab goes up. The box opens during Safe Room upkeep, or with **Open box**.
 
 **Auto-loot** rolls a chance per party crawler. A hit gives a sealed box of a weighted tier and a random allowed type. Box types can be allowed for everyone or per crawler. Its timer can roll automatically every so many minutes of play; play time counts while you and at least one player are online.
 
@@ -193,7 +266,8 @@ Turn it off to have every box use the generator. Changing it reloads the world.
 - **NPC sheet:** job, notes and description. Drop a Mob actor on it to use that mob as its stat block. Tick **Important** to show the NPC as a star on the minimap.
 - **Tokens:** **Make token**, in every actor sheet's menu and the Actors sidebar's right-click menu, turns a portrait into a ringed token (see [Player Guide](Player-Guide#making-a-token)). **Make headshot**, next to it, crops a headshot for the boss battle splash (see [[Boss Battles]]).
 - **Token size** follows the creature's size, as a number from 1 to 8 or its name (tiny to gargantuan): sizes 1 to 3 are smaller than a square, size 4 takes one square, and sizes 5, 6, 7 and 8 or more take 2×2, 3×3, 4×4 and 5×5. This applies to new and imported actors and when the size changes. A token you resized by hand keeps its size.
-- **Flavor text** shows on Shift-hover. Mobs and NPCs without flavor text show their description instead. A crawler's Shift-hover shows its crawler number, name, level, race and class.
+- **Flavor text** shows on Shift-hover. Mobs and NPCs without flavor text show their description instead. A mob's or boss's card shows its **level** under its name. A crawler's Shift-hover shows its crawler number, name, level, race and class.
+- **Races for mobs.** When a crawler learns from a mob or boss that has no race (a shapeshifter touching it, say), you are asked, even when a player did it: use a compatible race (the likeliest by name is picked), create a new race now, or **later**, which adds an entry to your [To Do list](#to-do-list). The answer is remembered on the mob.
 
 ## Bestiary
 
@@ -220,6 +294,9 @@ Opened from an actor's sheet, the bestiary can set that actor's portrait or toke
 
 **Encounter Tuner** (GM, in the [CarlRPG group](#the-carlrpg-toolbar-group)) says how many mobs to use for a fight. Pick a threat (weak, moderate, strong or overwhelming) and the party size (the players' party by default). It shows the count, and a table for other party sizes. The count is the party size times the threat's share, rounded down, and never below one.
 
+![The Encounter Tuner](images/GM-Guide/encounter-tuner.png)
+
+
 The [[CrawlSpace Atlas]] module uses it to size the mob groups that **Place mobs** puts in each room. Turn it off with the **Encounter Tuner** setting.
 
 ## Leaderboard and population
@@ -235,13 +312,13 @@ Turn both off with the **Leaderboard & crawler population** setting.
 
 The **Skill Creator** is homebrew. It walks through making a new skill step by step, following the community "Homebrew Skill Flow Chart":
 
-1. What the skill is for. A compare box finds skills already made for the same purpose, so you can reflavor one instead.
-2. Attack or utility, and its details: range, weapon or unarmed, stat, damage type and die, or targets.
+1. **Skill or spell**, and what it is for. A compare box finds skills and spells already made for the same purpose (the kind you are making first), so you can reflavor one instead.
+2. Attack or utility, and its details: range, weapon or unarmed, stat, damage type and die, or targets. A **spell** also has a **Mana cost**, and its attack can use any stat (INT by default).
 3. Optionally, a **damage effect**: tick **This skill changes attacks made with other skills**, name the attack skills, and choose whether it adds its damage, multiplies the base dice or multiplies the total. Give a multiplier (a number, or `RANK`), and optionally a condition (the target's health at or below a %). To change them at Rank 5, 10 and 15, fill in the Rank upgrades on the skill's sheet afterwards. See [Damage effect skills](Damage-Formulas#damage-effect-skills).
 4. Optional limitations and a cooldown.
 5. Upgrades at Ranks 5, 10 and 15.
 
-A balance check at the bottom flags anything unusual as you go. **Roll a hobby** names the skill after a random Earth hobby.
+A balance check at the bottom flags anything unusual as you go. **Roll a hobby** names the skill after a random Earth hobby. A spell is made as a spell item. Attack skills and spells made here are offered in the character builder's Combat step.
 
 - **GM:** open it from the **Skill Creator** button at the bottom of the Items sidebar. The skill is made in the world.
 - A hobby drawn from the **Hobby Tables** compendium has a **Make skill** button on its chat card. When a player's crawler drew it, the skill goes onto that crawler.
@@ -251,8 +328,13 @@ Turn it off with the **Skill Creator (homebrew)** setting.
 
 ## Minions, pets and mounts
 
+Pets, mounts and minions have their own page: [Pets, Mounts and Minions](Pets-Mounts-and-Minions). In short:
+
 - **Pets, mounts and vehicles** are their own actor type. Link one to a crawler by dropping it on the crawler's sheet. The link stays when the follower's sheet is edited.
-- **Raise as Minion** effects raise a dead creature's token as the caster's minion. A raised minion can be moved and rolled for by its caster's owner, but only the GM can change it. It falls dead when its condition ends or when it is released.
+- **Pets** level with their crawler, take a role (Tank, Aggressive or Utility), and are tamed and guided with Animal Handling. Their skills' Ranks follow the floor.
+- **Mounts** are ridden with the **M** key.
+- **Raise as Minion** effects raise a dead creature's token as the caster's minion. A raised minion can be moved and rolled for by its caster's owner, but only the GM can change it. It falls dead when its condition ends or when it is released. A minion follows its **command**, and carries on as a **Bereft** minion if its controller dies.
+- **Clockwork Triplicate** splits a pet or minion into copies.
 - **Light** effects give the token light, with bright and dim radius in feet.
 
 ## Vehicles
@@ -314,6 +396,16 @@ To hand out a debuff or buff:
 - drag it from an item card or sheet onto a token;
 - or use the crosshair button on an item card to apply it to your targets.
 
+## To Do list
+
+The GM's **To Do** list is in the Journal Notes tools (the notes layer in the scene controls):
+
+- type a note and **Add** it;
+- tick one off as **Done**, **Remove** it, or **Clear done** to take away every ticked one;
+- some entries come from the system, such as a race to create for a mob. Their **Do it** button brings back the prompt.
+
+When the list has something on it, a small reminder shows when you log in. **Open** it or **Dismiss** the reminder.
+
 ## Grid calibration
 
 For a map with a grid printed on it:
@@ -325,6 +417,12 @@ For a map with a grid printed on it:
 
 The map is scaled and shifted to match Foundry's grid. This works on square grids only.
 
+The scene configuration is tidied for CrawlSpace: the grid size is set on the **Grid** tab only (Foundry's own Grid Configuration buttons are gone; **Calibrate grid from the map** takes their place), and the **initial view position** is on the **Basics** tab.
+
+## Creating items
+
+The **Create Item** dialog lists the item types in three groups: **Physical Items** (weapons, equipment, consumables, ammunition, loot and so on), **Character Building** (races, classes, backgrounds, skills, spells, abilities) and **Other**.
+
 ## Journals for places
 
 Neighborhood, borough, city, province, country and floor journals hold your adventure locations, their quarters and mob tables. See [[Atlas Journals]].
@@ -333,11 +431,15 @@ Neighborhood, borough, city, province, country and floor journals hold your adve
 
 The system settings are grouped into boxes:
 
+![CrawlSpace settings, in groups](images/GM-Guide/settings.png)
+
+
 | Box | Setting | Scope | Default |
 | --- | --- | --- | --- |
 | Crawler Frames | Player names in crawler frames | Each user | On |
 | Crawler Frames | Skulls and stars in crawler frames | Each user | On |
 | Combat | Auto-advance combat phases | World | On |
+| Combat | Spell cast options | World | Chat card |
 | Combat | Encounter Tuner | World | On |
 | Boss Battles | Boss battle when a boss encounter starts | World | On |
 | Boss Battles | Boss health bar | Each user | On |
@@ -350,7 +452,9 @@ The system settings are grouped into boxes:
 | Crafting | Auto-approved crafts | World | Nothing listed |
 | Crafting | Extra crafting categories | World | None |
 | Homebrew | Homebrew compendiums | World | On |
+| Homebrew | Character builder homebrew | World | On |
 | Homebrew | Personal Spaces (homebrew by TallJustin) | World | On |
+| Homebrew | Personal Space training counts toward levels | World | On |
 | Homebrew | Skill Creator (homebrew) | World | On |
 | Homebrew | Reward tables for loot boxes (homebrew) | World | On |
 | Homebrew | Gear sets (homebrew) | World | On |
@@ -359,6 +463,18 @@ The system settings are grouped into boxes:
 | Leaderboard & Population | Leaderboard & crawler population | World | On |
 | Other Settings | Party leader names the party | World | On |
 | Other Settings | Party titles in crawler frames | Each user | On |
+| Other Settings | Tooltip delay (milliseconds) | Each user | 1000 |
+| Other Settings | Automated Animations defaults | World | On |
+
+What the newer ones do:
+
+| Setting | Does |
+| --- | --- |
+| Spell cast options | How a caster picks a spell's Mana option: a chat card with a button for each option, or a popup before the cast. See [Character Sheet](Character-Sheet#skills-and-spells). |
+| Character builder homebrew | Off: the builder leaves out the system's own homebrew backgrounds, starting weapons, hand-to-hand skills and attack spells, wherever they are (the homebrew compendiums, or world copies from a CrawlSpace import). Book choices, and anything made in the world or other compendiums, stay. |
+| Personal Space training counts toward levels | On: hours trained in a Personal Space training room also count toward the crawler's next level, as grinding hours do. Off: they only fill skill grinding logs. |
+| Tooltip delay | How long the cursor rests on something before its tooltip shows. Tooltips hide as soon as you move away. Foundry's own default is 500. |
+| Automated Animations defaults | With the Automated Animations module, adds animations for CrawlSpace's weapons, attack skills and spells. See [Automation](Automation#animations). |
 
 Each homebrew feature has its own switch:
 

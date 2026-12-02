@@ -1,6 +1,26 @@
 
 The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover an icon to see its name.
 
+![The crawler sheet](images/Character-Sheet/sheet-overview.png)
+
+1. Stat block: enhanced, unenhanced and modifier
+2. Health slots, each with its points
+3. Shield slots
+4. Mana, current and max
+5. Evade, DR and Shield; Move, Step and Actions below
+6. Immunities, Vulnerabilities and Resistances, with Edit
+7. Upkeep
+8. Kills
+9. Character tab
+10. Actions tab
+11. Inventory tab
+12. Skills tab
+13. Spells tab
+14. Abilities tab
+15. Effects tab
+16. Biography tab
+
+
 ## Sidebar
 
 - **Stats:** each stat shows its unenhanced score, its enhanced score after effects, and its modifier. Click one to roll a check. Overrides live under **Calculations and overrides**.
@@ -35,7 +55,14 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
 - **Spells** cost mana:
   - Muted crawlers can't cast.
   - A spell you can't afford warns instead of casting.
-  - Scrolls and tomes cast without being learned.
+  - Scrolls cast without being learned, and cost no Mana. A scroll is used up when it casts (see [Hotlist and Actions](Player-Guide#hotlist-and-actions)).
+  - Tomes teach their spell. Using a tome adds the spell to your Spells tab at the tome's Rank, and uses the tome up. From then on it is your own spell: it costs Mana to cast and advances like any other. A crawler who already knows the spell keeps the tome.
+- **Cast options.** A spell can offer more than one way to cast it, each with its own Mana cost, from a Rank. For example, a missile spell might offer 3, 4 or 6 Mana from Rank 5, each firing a different number of missiles. When you cast it, you pick the option:
+  - on a chat card with a button for each option; or
+  - in a popup before the cast.
+
+  The GM picks which with the **Spell cast options** setting (see [GM Guide](GM-Guide#settings)).
+- **Damage types by Rank.** A skill or spell's damage types can change at Rank 5, 10 and 15, or be several at once. Each type meets the target's resistances on its own (see [Damage types](Damage-Formulas#damage-types)).
 - **Inherent spells** are granted by an effect or by setting a spell's usage to **Inherent**. They cast without mana and show which item grants them.
 - **Damage effect skills** change attacks made with other skills. They appear as a tick-box option in that attack's roll dialog. They add their damage (and optionally their rank to hit), or multiply the attack's base dice or its total. One with a condition, such as the target's health being low enough, ticks itself when the condition is met and can't be ticked when it isn't. See [Damage effect skills](Damage-Formulas#damage-effect-skills).
 - **Fill skill damage from compendium** copies damage formulas onto skills and spells that are missing them.
@@ -43,6 +70,17 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
 ### Damage and healing formulas
 
 Formulas use Foundry dice notation plus a few CrawlSpace terms:
+
+![A spell sheet's Damage/Healing block](images/Character-Sheet/spell-damage-block.png)
+
+1. Damage formula
+2. Healing box: the formula heals instead
+3. Damage types
+4. Area box: shows the Area block
+5. Rank upgrades: damage, cooldown and text at Rank 5, 10 and 15
+6. Damage types that change at a Rank (here Fire and Force from Rank 10)
+7. The Area block, with its templates
+
 
 - `RANK`: the current rank.
 - `RANK_DIE`: the die for the current rank (Core Rulebook p.176).
@@ -62,11 +100,20 @@ The Attacks table is built from:
 - unarmed skills (Pugilism, Unarmed Combat and the like, or any skill marked **Unarmed attack**);
 - attack spells.
 
-Click a row to roll it.
+Click a row's picture to roll it. Click its name to expand it. The row's **Attack**, damage and **Critical** buttons roll each part on its own; hover the damage button to see its damage types.
 
-Each row's edit button (the pen) sets its skill, a damage formula override and a hit bonus. The row's **Attack**, damage and **Critical** buttons roll each part on its own.
+Rows are built for you from your gear, skills and spells, and they have no edit button. To change how an attack works, edit the weapon, skill or spell itself. **Add attack** at the top of the table makes a custom row: its editor opens once, to set its skill, a damage formula and a hit bonus. A custom row can be deleted (the bin) but not edited again, so delete it and add a new one to change it.
 
-Ranged weapons use **Ammunition** from your inventory. Explosives use their linked skill to hit, their own damage, and spend one unit once the check is accepted.
+Explosives use their linked skill to hit, their own damage, and spend one unit once the check is accepted.
+
+### Ammunition
+
+**Ammunition** is its own item type: a kind (Arrow, Bolt, Bullet and so on) and a quantity, one item per round.
+
+- A ranged weapon names the kind of ammunition it takes, in its Details.
+- On the Attacks row, the ammunition button shows what is loaded. Click it to pick from the matching ammunition you carry. Each attack spends one.
+- **Special ammunition** can add damage, add or replace damage types, pierce armor, or count as magic. Its Rules tab conditions show on the attack card, and an Apply Condition rule on it fires only for attacks that spend it. It can have an **area**, placed from the attack card like a spell's.
+- Special ammunition with no kind fits any weapon that takes ammunition. A consumable named as a weapon's ammunition still works too.
 
 ## Inventory
 
@@ -82,9 +129,21 @@ This tab lists:
 
 - your **race**, **class** and **backgrounds**;
 - racial, class and other abilities;
-- **achievements**.
+- **Forms**, when an item lets you take on another race or class (see below).
 
-Dropping a race, class or background on the sheet adds its abilities and its skills and spells. Replacing one removes the abilities that came with the old one.
+Dropping a race, class or background on the sheet adds its abilities and its skills and spells. Replacing one removes the abilities that came with the old one. Some races and classes ask you to choose when they are applied, such as a subrace or "+2 to a stat of your choice" (see [Player Guide](Player-Guide#adding-a-race-class-or-background-later)).
+
+Achievements are on the [Biography](#biography) tab.
+
+### Forms
+
+An item with the [Adopt a race or class](Effects-and-Rules#adopt-a-race-or-class) rule, such as a shapeshifter's race, adds a **Forms** section:
+
+- **Current** shows the form you have taken on, if any. **Change back** ends it.
+- **Library** lists the forms you have learned. **Take on** adopts one.
+- **Learn from targeted tokens** adds the race or class of the tokens you target. You can also add one by name.
+
+A form brings its stat bonuses, skills and benefits, as the rule sets. When you reach a new floor, a form that lasts "until the next floor" ends and asks you for a new choice.
 
 ## Effects
 
@@ -100,12 +159,15 @@ See [[Effects and Rules]].
 
 Drop a pet, mount or minion actor on the sheet, or make a new one. Followers appear under their crawler in the combat tracker and on its crawler frame. A vehicle is linked the same way; see [GM Guide](GM-Guide#vehicles).
 
+How pets level, fight and are tamed, how mounts are ridden, and how minions take commands are on [Pets, Mounts and Minions](Pets-Mounts-and-Minions).
+
 ## Biography
 
 This tab holds:
 
 - your story: past trauma, loose ends, regrets;
 - details: gender, pronouns, deity, sponsors, and clubs and societies;
+- **achievements**, each with its reward beside its name as small chips (an item, a loot box, gold);
 - notes.
 
 Personal spaces are their own actors now (see [[Personal Spaces]]). Text from the old Personal Space fields was moved onto the crawler's space.

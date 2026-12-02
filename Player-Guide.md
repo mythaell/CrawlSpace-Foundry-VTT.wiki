@@ -3,13 +3,25 @@
 
 **Build a crawler** opens the character builder:
 
+![The Character Builder, step by step](images/Player-Guide/character-builder.gif)
+
+*The six steps: Background, Combat, Stats, Story, Starting gear, and the recap.*
+
+![The Combat step](images/Player-Guide/builder-combat.png)
+
+1. Weapon skills, including ones made in this world
+2. Hand-to-hand skills
+3. Attack spells
+4. What the choice needs and comes with (a spell needs INT 4 and brings Mana potions)
+
+
 - If you can create actors, it is in Foundry's **Create Actor** dialog.
 - If you can't, it is at the top of the Actors sidebar. The finished crawler goes to the GM's client, which creates it for you.
 
 The builder has six steps:
 
 1. **Background.** Human or animal (an animal crawler needs the GM's agreement). Choose one background per stage, then two different skills from each. Skills can't repeat across backgrounds.
-2. **Combat.** Your starting attack at Rank 3, plus one more combat option at Rank 3: weapon skills, hand-to-hand skills, or an attack spell. An attack spell needs INT 4 or higher and comes with five Standard Mana Potions.
+2. **Combat.** Your starting attack at Rank 3, plus one more combat option at Rank 3: weapon skills, hand-to-hand skills, or an attack spell. An attack spell needs INT 4 or higher and comes with five Standard Mana Potions. Only spells that cost **4 Mana or less** are offered.
 3. **Stats.**
    - Use the standard array: assign 2, 3, 4, 5 and 6, once each.
    - Or roll 1d6 per stat, rerolling 1s. Every roll is posted to chat.
@@ -21,6 +33,8 @@ The builder offers only what this world has:
 
 - **Backgrounds** come from the world's items and compendiums. The Homebrew Items compendium has 72 homebrew backgrounds, so the builder works without the game's content.
 - **Book combat options** show only when their skill or spell is in the world or a compendium.
+- **Attack skills and spells made in your game** are offered too, after the book's: those in the homebrew compendiums, the world's items, the GM's own compendiums, and anything made with the [Skill Creator](GM-Guide#skill-creator). Picking one gives the crawler that exact skill or spell at Rank 3, with its Attacks row. An attack skill that uses no weapon adds no starting weapon. Unarmed Combat and Slice Attack aren't listed again here.
+- The GM can leave out the system's own homebrew backgrounds, starting weapons and combat options with the **Character builder homebrew** setting. The book's choices, and anything made in the world, stay.
 - The Homebrew Skills compendium has the starting skills, such as **Unarmed Combat**, **Slice Attack** and **Heal**, with their attacks and unarmed damage.
 
 Skills, spells and weapons that match a compendium entry copy its properties. Anything without a match is created with only its name and starting rank, for the GM to fill in. The starting weapon shows on the Attacks table, ready to attack.
@@ -29,7 +43,17 @@ A name typed in **Create Actor** before opening the builder is kept. The backgro
 
 ### Adding a race, class or background later
 
-On the sheet, the search button beside the race, class, background and deity fields opens the compendiums that hold them, at the right folder. Drop one onto the sheet to fill the field. A race or class also brings its benefits and detriments as abilities.
+On the sheet, the search button beside the **race** and **class** fields opens a selection window. It lists every race or class in the world and the Item compendiums, with a search box. **Preview** opens one read-only, and **Select** applies it, as a drop would. The button beside the field opens your current race or class.
+
+The search button beside the background and deity fields opens the compendiums that hold them, at the right folder. Drop one onto the sheet to fill the field.
+
+A race or class brings its benefits and detriments as abilities, with their rules. Some ask you to choose when they are applied:
+
+- **A choice inside a benefit**, such as "+2 in a Weapon Skill of your choice" or "+2 to a stat of your choice". You pick the skill or stat, and the benefit's rules use it.
+- **Pick one**: a group of benefits, such as a race's subraces, of which you take one. Only the one you pick becomes an ability, with its rules and spells.
+- **Choices for the race or class as a whole**, such as a passive spell to learn.
+
+Replacing a race or class takes away the abilities it brought.
 
 Dropping a background on a crawler asks for two of its three skills, which are added at that stage's rank. A background's sheet asks human or animal first; animal backgrounds use the animal stage names.
 
@@ -42,6 +66,8 @@ The crawler sheet is described on [[Character Sheet]]. Things you'll use every s
   - an extra situational modifier;
   - for plain checks, a **floor check** option (skill DC 10 + twice the floor; stat DC 10 + the floor).
 
+  A skill at **Rank 0** rolls with Disadvantage. An **opposed** skill or spell (Int-Opposed and the like) rolls against each target's stat: target first (see [Opposed checks](Combat#opposed-checks)).
+
   **Shift-click** skips the dialog.
 - **Click an attack** on the Attacks table to roll it against your targets. Target tokens first (T, or double right-click) and the card shows hit or miss for each target.
 - **Health slots** in the sidebar can be clicked to set health. **Shield slots** can be clicked to spend one.
@@ -50,12 +76,21 @@ The crawler sheet is described on [[Character Sheet]]. Things you'll use every s
 
 Attack, check and damage cards have buttons:
 
+![Attacking, applying damage and undoing it](images/Player-Guide/attack-damage-undo.gif)
+
+*Attack with two mobs targeted: a Hit result per target, then Damage, then apply it. The mob drops and is marked dead; Undo puts it back.*
+
+![Casting with cast options, then a scroll](images/Player-Guide/cast-options-and-scroll.gif)
+
+*A spell with cast options posts a card with a button per option, each with its Mana cost. Casting from a scroll uses one up.*
+
+
 | Button | Does |
 | --- | --- |
 | **Roll damage** | Rolls damage for the hit. Amazing hits add floor damage; critical hits double the dice. |
 | **Apply ×½ / ×1 / ×2** | Applies the damage to the targeted or selected tokens, after DR, resistances and shields. |
 | **Heal** | Heals the tokens by that many slots. |
-| **Undo** | Reverses what the card applied. |
+| **Undo** | Reverses the whole action: health, conditions, dying and dead, kills and the tracker's defeated mark (see [Combat](Combat#what-happens-when-damage-is-applied)). |
 
 You can apply damage to tokens you don't own. The request goes through the GM's client, so a GM must be connected.
 
@@ -78,13 +113,24 @@ When you have answered, click **Done for this phase** in the combat tracker. See
 
 The **hotlist** holds items, potions, scrolls and spells you can reach mid-fight. Its size comes from your stats and effects.
 
+![The Actions tab](images/Player-Guide/actions-tab.png)
+
+1. Hotlist slots in use
+2. Configure picks the hotlist
+3. A scroll in Attacks casts its spell and uses one
+4. An on-use ability from equipment, with its cooldown
+5. Loaded ammunition, with the count
+6. Post to chat
+
+
 1. On the **Actions** tab, click **Configure** on the hotlist.
 2. Drag items, skills or spells from your sheet onto a slot. Drag a filled slot onto another to swap them.
 
 What the hotlist adds to your tables:
 
 - **Spells:** an attack spell joins the Attacks table; any other spell joins the Actions tables.
-- **Scrolls:** the same, listed under the scroll's own name. Using a scroll casts its spell (the chat card is the spell's) and uses up one scroll. A scroll is a consumable with **Casts spell** and **Spell Rank** set in its Details. It costs no Mana. **Casts spell** suggests every spell in the world and the compendiums as you type, and you can drop a spell on it. A blank scroll (such as "Spell Scroll (Standard)") asks which spell it holds and at what Rank when you add it to a sheet, import it, or drop it into a loot box; it is then renamed "Scroll of" that spell.
+- **Scrolls:** the same, listed under the scroll's own name. Using a scroll casts its spell (the chat card is the spell's) and uses up one scroll. A scroll is a consumable with **Spell** and **Spell Rank** set in its Details. It costs no Mana. **Casts spell** suggests every spell in the world and the compendiums as you type, and you can drop a spell on it. A blank scroll (such as "Spell Scroll (Standard)") asks which spell it holds and at what Rank when you add it to a sheet, import it, or drop it into a loot box; it is then renamed "Scroll of" that spell.
+- **Tomes:** a tome is a consumable with **Spell** and **Spell Rank** set and **Teaches the spell (tome)** ticked (an item named "Tome of ..." counts as one too). Using it teaches you the spell at that Rank: the spell joins your Spells tab to cast with Mana and advance as usual, and the tome is used up. If you already know the spell, the tome isn't used.
 - **Weapons:** a hotlisted weapon you aren't holding is listed in the Attacks table too. Attacking with it swaps it in as part of the attack: it goes in the hand of the weapon you were holding, and that weapon takes its hotlist slot. Its Attacks row shows the to-hit and damage it will have once equipped (its equipped bonuses included), but those bonuses only apply once it is actually equipped. Cancelling the roll swaps them back.
 
 The **Actions** tab lists your Actions and Interrupt Actions. Click **Configure** above the table to edit them:
@@ -166,6 +212,11 @@ A rest posts one card for the whole party, showing what each crawler got back.
 
 **Make token** turns a portrait into a round token, like the token maker in the CrawlSpace app. Open it from the menu (⋮) at the top of any actor sheet you own, or right-click the actor in the Actors sidebar.
 
+![The token maker](images/Player-Guide/token-maker.gif)
+
+*Open the token maker, tick pop-out, zoom, erase what should stay inside the ring, and Use token.*
+
+
 - It starts from the actor's portrait. **Choose image** picks another image from the world's files.
 - Drag the portrait, or use the arrow keys, to position it (Shift moves further). Scroll to zoom. **Fit creature** centers it again.
 - Pick the **ring** color, the **border** (classic, thin, thick or double), the **fill** behind the art, and the **ring size** of the PNG (256, 512 or 1024 px).
@@ -189,4 +240,17 @@ The round radar in the corner shows the scene and the tokens you can see. Drag i
 
 ## Token tooltips
 
-Hold **Shift** while hovering a token. A mob or NPC shows its flavor text. A crawler shows its crawler number, name, level, race and class.
+Hold **Shift** while hovering a token. A mob or NPC shows its flavor text. A mob or boss shows its **level** under its name too. A crawler shows its crawler number, name, level, race and class.
+
+![Shift-hover cards](images/Player-Guide/token-tooltips.png)
+
+*Hold Shift over a token: a crawler shows its System card; a mob shows its level and flavor text.*
+
+
+## Effects on tokens
+
+A token's effects show as round badges on an arc around it. When the first arc is full, a second ring starts. A stacked condition shows its stack count at its badge's lower right. Gear set bonuses show no badge.
+
+## Pets, mounts and minions
+
+How to tame and guide a pet, ride a mount, and command a minion is on [Pets, Mounts and Minions](Pets-Mounts-and-Minions).
