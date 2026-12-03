@@ -31,7 +31,7 @@ The tracker shows a strip of the five phases.
 
 ## Mob declarations
 
-In the Mob Action Declaration phase the GM clicks **Declare mob attack** in the combat tracker, or an attack's **Attack** button on a mob or boss sheet. The sheet button opens the same dialog with that mob and attack already chosen. Shift-click it with crawlers targeted to declare straight away. Outside combat, or for NPCs, pets, mounts and minions, the **Attack** button rolls the attack instead.
+In the Mob Action Declaration phase the GM clicks **Declare mob attack** in the combat tracker, or an attack's **Attack** button on a mob or boss sheet. With crawlers targeted, the sheet button declares the attack against them straight away; with none targeted, it opens the same dialog with that mob and attack already chosen. Outside combat, or for NPCs, pets, mounts and minions, the **Attack** button rolls the attack instead.
 
 ![Declare, Evade, damage](images/Combat/declare-evade-damage.gif)
 

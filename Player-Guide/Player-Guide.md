@@ -94,9 +94,11 @@ Attack, check and damage cards have buttons:
 
 You can apply damage to tokens you don't own. The request goes through the GM's client, so a GM must be connected.
 
-Using an item says so on its chat card: "Kim used Rope." A consumable adds "Healing Potion consumed." Posting an item with the chat button doesn't add this.
+Using an item says so on its chat card: "Kim used Rope." A consumable adds "Healing Potion consumed." Using the last one removes it from the sheet. Posting an item with the chat button doesn't add this.
 
 Item cards that give a condition (a poison, a buff scroll) list it with a crosshair button. Click it to apply the condition to your targets, or drag the condition onto a token.
+
+To keep a card in view, right-click it in the chat log and choose **Pop Out Message**. It opens in its own window, in the CrawlSpace frame, with its buttons still working.
 
 ## Reacting in combat
 
@@ -115,22 +117,29 @@ The **hotlist** holds items, potions, scrolls and spells you can reach mid-fight
 
 ![The Actions tab](images/Player-Guide/actions-tab.png)
 
-1. Hotlist slots in use
-2. Configure picks the hotlist
-3. A scroll in Attacks casts its spell and uses one
-4. An on-use ability from equipment, with its cooldown
-5. Loaded ammunition, with the count
-6. Post to chat
+1. The hotlist: one button per slot, with the count left on stacks
+2. Pop out the hotlist, or Configure it
+3. A spell cooling down: an hourglass and the time left
+4. Loaded ammunition, with the count
+5. A scroll in Attacks casts its spell and uses one
+6. The same cooldown on its Actions row, counting down live, with its reset button
 
 
-1. On the **Actions** tab, click **Configure** on the hotlist.
-2. Drag items, skills or spells from your sheet onto a slot. Drag a filled slot onto another to swap them.
+The hotlist is one row of square buttons, like Foundry's macro hotbar. Each shows its slot number and, for stacks, how many are left.
+
+- **Click** a button to use it. **Right-click** for more: use, post to chat, edit, reset its cooldown, or remove it.
+- **Hover** for its details.
+- **Drag** an item, skill or spell from your sheet onto a button to add it, or drag a button onto another to swap them. **Configure** opens the slots in a window, and the **Inventory**, **Skills** and **Spells** tabs have a hotlist button too.
+- **Pop out** opens the hotlist in its own small window, which works with the sheet closed.
+- A skill, spell or item that is cooling down shows an hourglass and the time left over its button. On the Attacks and Actions tables, its row shows a live countdown with a reset button.
+
+The keys **Shift+1** to **Shift+0** use hotlist slots 1 to 10 (change them under **Configure Controls**). They use the crawler the [Action HUD](#action-hud) shows, or else your own character.
 
 What the hotlist adds to your tables:
 
 - **Spells:** an attack spell joins the Attacks table; any other spell joins the Actions tables.
 - **Scrolls:** the same, listed under the scroll's own name. Using a scroll casts its spell (the chat card is the spell's) and uses up one scroll. A scroll is a consumable with **Spell** and **Spell Rank** set in its Details. It costs no Mana. **Casts spell** suggests every spell in the world and the compendiums as you type, and you can drop a spell on it. A blank scroll (such as "Spell Scroll (Standard)") asks which spell it holds and at what Rank when you add it to a sheet, import it, or drop it into a loot box; it is then renamed "Scroll of" that spell.
-- **Tomes:** a tome is a consumable with **Spell** and **Spell Rank** set and **Teaches the spell (tome)** ticked (an item named "Tome of ..." counts as one too). Using it teaches you the spell at that Rank: the spell joins your Spells tab to cast with Mana and advance as usual, and the tome is used up. If you already know the spell, the tome isn't used.
+- **Tomes:** a tome is a consumable with **Spell** and **Spell Rank** set and **Teaches the spell (tome)** ticked (an item named "Tome of ..." counts as one too). A blank tome asks for its spell and Rank when you add it to a sheet, import it or open it from a loot box; a "Tome of" a known spell finds the spell without asking. Using it teaches you the spell at that Rank: the spell joins your Spells tab to cast with Mana and advance as usual, and the tome is used up. If you already know the spell, the tome isn't used.
 - **Weapons:** a hotlisted weapon you aren't holding is listed in the Attacks table too. Attacking with it swaps it in as part of the attack: it goes in the hand of the weapon you were holding, and that weapon takes its hotlist slot. Its Attacks row shows the to-hit and damage it will have once equipped (its equipped bonuses included), but those bonuses only apply once it is actually equipped. Cancelling the roll swaps them back.
 
 The **Actions** tab lists your Actions and Interrupt Actions. Click **Configure** above the table to edit them:
@@ -146,7 +155,8 @@ Each action's edit button (the pen on its row) sets what it does when used:
 - roll Evade;
 - use a hotlist item;
 - use a healing hotlist item;
-- show your movement.
+- show your movement;
+- bump fists (adds [Chat Log](#chat-log) contacts).
 
 ## Hotbar macros
 
@@ -157,6 +167,45 @@ Drag any of these onto Foundry's macro hotbar to make a macro that uses it:
 - a row from the Actions tables.
 
 Each player gets a macro of their own. These are script macros, so your role needs Foundry's **Use Script Macros** permission (the GM sets it under **Configure Permissions**). Without it, a warning says so and no macro is made.
+
+## Action HUD
+
+The Action HUD is a floating bar for fights: your hotlist, plus **Attacks**, **Actions** and **Interrupts** buttons. Each button opens its table above the bar, the same tables as on the Actions tab, so you can play without opening the sheet.
+
+![The Action HUD with its Attacks table open](images/Player-Guide/action-hud.png)
+
+1. Portrait: opens the sheet
+2. Attacks, Actions and Interrupts: each opens its table
+3. The hotlist (Shift+1 to Shift+0)
+4. A spell cooling down
+5. The open table, with the same buttons as on the sheet
+
+- It shows your own character. Select another token you own (a second crawler, a mob, a pet, a mount or a minion) and it shows that one's attacks and abilities instead.
+- Click the portrait to open the sheet.
+- Drag the bar by any spot that isn't a button. It remembers where you left it.
+- Turn it off under **Configure Settings**: **Action HUD** is a setting for each user.
+
+## Chat Log
+
+The **Chat Log** is a messenger for characters. Its button sits above the CarlRPG controls on the left. Messages in it stay out of the main chat; the GM can read every chat.
+
+![The Chat Log](images/Player-Guide/chat-log.png)
+
+1. Chatting as: which of your characters is talking
+2. New chat
+3. Search chats
+4. Your party's chat
+5. Unread messages in a chat
+6. Add people (starts a group)
+7. Type here; Enter sends
+
+- **Chatting as** picks which of your characters is talking. You can switch to any character you own.
+- **New chat**: pick one character for a two-person chat, or several (or give it a name) for a group. Groups can be renamed and have people added.
+- Crawlers can only message characters they have **bumped fists** with. Use the **Bump Fists** action on the Actions tab: pick who (or target their tokens first). Crawlers, friendly NPCs, mercenaries and tourists can bump fists. Dungeon staff and gods can message anyone.
+- Each party has its own chat. The GM can start a **quest chat** for a quest and close it again.
+- Hover your own message to edit or delete it. **Search chats** finds a chat by name.
+- When the window is minimized, new messages show in a preview in the corner and the button blinks with the unread count.
+- **Clear Chat Log** in Foundry's chat tab leaves these messages alone.
 
 ## The party screen
 

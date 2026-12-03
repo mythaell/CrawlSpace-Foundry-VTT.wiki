@@ -141,7 +141,7 @@ Health is a crawler's health bar, or a mob's slots left out of its slots.
 
 **Advancement.** When a damage effect is ticked, only one of the skills used is marked for advancement. If more than one could be, you are asked which.
 
-The Game Content module comes with its damage effect skills set up, including the multiplying ones. Copies already in your world keep their old settings until you drag them in again from the compendium, or set them by hand. The [Skill Creator](GM-Guide#skill-creator) can make homebrew damage effects.
+The Game Content module comes with its damage effect skills set up, including the multiplying ones. A copy in your world that was made before its compendium entry had these settings (an old import, say) picks them up when the world loads. Copies you have set up yourself keep their own settings. The [Skill Creator](GM-Guide#skill-creator) can make homebrew damage effects.
 
 ## Hit tiers
 
@@ -187,4 +187,5 @@ Healing a creature above 0 health clears its **Dead** and **Dying** status and i
 
 - The Attacks table shows each row's damage with `RANK` and `RANK_DIE` already filled in. Hover the damage button to see its types.
 - **Fill skill damage from compendium**, on the Skills tab, copies damage formulas onto skills and spells that are missing them.
-- A formula Foundry can't read shows an error when you roll it. Check for missing `+` signs, lowercase `f` (the floor must be `F`), and unclosed parentheses.
+- A multiplier written as a damage part, such as `×2` or `*2` in a buff or a damage effect's damage, multiplies the whole damage rather than being added to it.
+- A formula that still can't be read shows a warning naming the formula when you roll it. Check for missing `+` signs, lowercase `f` (the floor must be `F`), and unclosed parentheses.

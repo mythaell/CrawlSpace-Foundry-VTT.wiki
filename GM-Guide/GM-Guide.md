@@ -257,7 +257,7 @@ Turn it off to have every box use the generator. Changing it reloads the world.
   - stat points by level, with a budget counter;
   - health slots and health per slot;
   - to hit;
-  - attacks with an area and a debuff on hit. In combat, a mob's or boss's **Attack** button declares the attack (see [Combat](Combat#mob-declarations)). Damage formulas are covered in [[Damage Formulas]];
+  - attacks with an area and a debuff on hit. In combat, a mob's or boss's **Attack** button declares the attack against the crawlers you have targeted, or opens the declaration dialog if none are (see [Combat](Combat#mob-declarations)). Damage formulas are covered in [[Damage Formulas]];
   - abilities, items and tags.
 
   Every stat starts at 1 for mobs, and at 5 for bosses and gods. Mobs get 3 stat points per level; bosses and gods get their tier's points. Changing the kind moves untouched stats to the new starting value.
@@ -267,7 +267,7 @@ Turn it off to have every box use the generator. Changing it reloads the world.
 - **Tokens:** **Make token**, in every actor sheet's menu and the Actors sidebar's right-click menu, turns a portrait into a ringed token (see [Player Guide](Player-Guide#making-a-token)). **Make headshot**, next to it, crops a headshot for the boss battle splash (see [[Boss Battles]]).
 - **Token size** follows the creature's size, as a number from 1 to 8 or its name (tiny to gargantuan): sizes 1 to 3 are smaller than a square, size 4 takes one square, and sizes 5, 6, 7 and 8 or more take 2×2, 3×3, 4×4 and 5×5. This applies to new and imported actors and when the size changes. A token you resized by hand keeps its size.
 - **Flavor text** shows on Shift-hover. Mobs and NPCs without flavor text show their description instead. A mob's or boss's card shows its **level** under its name. A crawler's Shift-hover shows its crawler number, name, level, race and class.
-- **Races for mobs.** When a crawler learns from a mob or boss that has no race (a shapeshifter touching it, say), you are asked, even when a player did it: use a compatible race (the likeliest by name is picked), create a new race now, or **later**, which adds an entry to your [To Do list](#to-do-list). The answer is remembered on the mob.
+- **Races for mobs.** Mob and boss sheets have a **Race** box. A shapeshifter who touches the mob learns the race written there, and free text finds the closest race ("Blue-Skinned City Elf" finds Elf (City)). NPCs' races count too. When a crawler learns from a mob or boss that has no race (a shapeshifter touching it, say), you are asked, even when a player did it: use a compatible race (the likeliest by name is picked), create a new race now, or **later**, which adds an entry to your [To Do list](#to-do-list). The answer is remembered on the mob.
 
 ## Bestiary
 
@@ -381,6 +381,17 @@ Markers follow what the actor is:
 
 The [[CrawlSpace Atlas]] module replaces it with its own minimap when it is active.
 
+## Chat Log
+
+The [Chat Log](Player-Guide#chat-log) is the characters' messenger. As GM:
+
+- **All chats (GM)** under **Chatting as** shows every chat. You can reply as any character in a chat.
+- Dungeon staff and gods can message anyone without bumping fists first.
+- **New quest chat** starts a chat for a quest (pick parties, single crawlers or both). Close it to hide it from the crawlers, and open it again later.
+- Each party gets its own chat.
+- A GM has to be online for players to bump fists.
+- Action items can use the **Bump fists** behavior, so a homebrew action can add contacts too.
+
 ## Conditions
 
 Debuffs replace Foundry's core status effects. They:
@@ -463,7 +474,9 @@ The system settings are grouped into boxes:
 | Leaderboard & Population | Leaderboard & crawler population | World | On |
 | Other Settings | Party leader names the party | World | On |
 | Other Settings | Party titles in crawler frames | Each user | On |
-| Other Settings | Tooltip delay (milliseconds) | Each user | 1000 |
+| Other Settings | Tooltip delay (milliseconds) | Each user | 600 |
+| Other Settings | Action HUD | Each user | On |
+| Other Settings | Torch orb follows its caster | Each user | On |
 | Other Settings | Automated Animations defaults | World | On |
 
 What the newer ones do:
@@ -473,7 +486,8 @@ What the newer ones do:
 | Spell cast options | How a caster picks a spell's Mana option: a chat card with a button for each option, or a popup before the cast. See [Character Sheet](Character-Sheet#skills-and-spells). |
 | Character builder homebrew | Off: the builder leaves out the system's own homebrew backgrounds, starting weapons, hand-to-hand skills and attack spells, wherever they are (the homebrew compendiums, or world copies from a CrawlSpace import). Book choices, and anything made in the world or other compendiums, stay. |
 | Personal Space training counts toward levels | On: hours trained in a Personal Space training room also count toward the crawler's next level, as grinding hours do. Off: they only fill skill grinding logs. |
-| Tooltip delay | How long the cursor rests on something before its tooltip shows. Tooltips hide as soon as you move away. Foundry's own default is 500. |
+| Tooltip delay | How long the cursor rests on something before its tooltip shows. Tooltips hide a quarter second after you move away. Foundry's own default is 500. |
+| Action HUD | Shows the floating action bar with the hotlist and the Attacks, Actions and Interrupts tables. See [Player Guide](Player-Guide#action-hud). |
 | Automated Animations defaults | With the Automated Animations module, adds animations for CrawlSpace's weapons, attack skills and spells. See [Automation](Automation#animations). |
 
 Each homebrew feature has its own switch:

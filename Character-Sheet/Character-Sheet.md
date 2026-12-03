@@ -50,13 +50,13 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
 - **Rank 0.** A skill at Rank 0 (no enhanced ranks either) rolls at Disadvantage. Any use of it, success or failure, marks it for advancement. The usual upkeep rules apply: you choose one untrained skill to learn, and the others are removed.
 - **Rank cap.** Ranks stop at 15. A race or class exception lifts linked skills to 20 from Floor 7.
 - **Marked for advancement.** A successful use marks a skill or spell. Marked rows roll to advance during upkeep.
-- **Rank upgrades.** Rank 5, 10 and 15 upgrades are listed on the item. An effect with a rank requirement switches on when that rank is reached.
-- **Cooldowns.** These start only after the skill or spell is actually used, or, for a damage effect skill, when an attack is made with it ticked. A cooldown can get shorter at Rank 5, 10 and 15. Active cooldowns show on the Actions tab, where they can be reset.
+- **Rank upgrades.** Rank 5, 10 and 15 upgrades are listed on the item, and written at the end of its description under a **Rank upgrades** heading. Roll cards leave that list out, and the sheet's rows don't repeat it. An effect with a rank requirement switches on when that rank is reached.
+- **Cooldowns.** These start only after the skill or spell is actually used, or, for a damage effect skill, when an attack is made with it ticked. A cooldown can get shorter at Rank 5, 10 and 15. A running cooldown shows a live countdown on its row on the Actions tab, with a reset button, and an hourglass over its hotlist button.
 - **Spells** cost mana:
   - Muted crawlers can't cast.
   - A spell you can't afford warns instead of casting.
   - Scrolls cast without being learned, and cost no Mana. A scroll is used up when it casts (see [Hotlist and Actions](Player-Guide#hotlist-and-actions)).
-  - Tomes teach their spell. Using a tome adds the spell to your Spells tab at the tome's Rank, and uses the tome up. From then on it is your own spell: it costs Mana to cast and advances like any other. A crawler who already knows the spell keeps the tome.
+  - Tomes teach their spell. Using a tome adds the spell to your Spells tab at the tome's Rank, and uses the tome up. From then on it is your own spell: it costs Mana to cast and advances like any other. A crawler who already knows the spell keeps the tome. A blank tome asks which spell and Rank it teaches when it's added to the sheet.
 - **Cast options.** A spell can offer more than one way to cast it, each with its own Mana cost, from a Rank. For example, a missile spell might offer 3, 4 or 6 Mana from Rank 5, each firing a different number of missiles. When you cast it, you pick the option:
   - on a chat card with a button for each option; or
   - in a popup before the cast.
@@ -91,6 +91,13 @@ A healing formula is in health slots.
 See [[Damage Formulas]] for every word you can use, how weapon and skill damage combine, and how critical hits double dice.
 
 When an attack does several damage types, the damage is split evenly between them, rounded down. Each part meets the target's resistances on its own.
+
+### Spells with their own tools
+
+A few spells do more than post a card:
+
+- **Torch.** Casting gives the caster the Light condition for the spell's Rank and places a **light orb** token next to them. Only the caster's owners and the GM can move the orb. While you drag it, a line runs from your token to the orb: green within the spell's range at your Rank, red beyond it. When you move, an orb that would fall out of reach trails behind you along your path; right-click the orb to lock it in place (a padlock shows), and again to let it follow. The cast card keeps a **Place light orb** button, which also brings back an orb that was removed. The **Torch orb follows its caster** setting turns the trailing off for you.
+- **Puddle Jumper.** Casting asks where you'll appear: the token preview follows your cursor, and the spot must be in sight and within reach for your Rank. Then pick up to three party members you can see to bring along; each player is asked first. The card shows the countdown and a **Resolve teleport** button. Everyone lands on the nearest free spaces that can be reached without crossing walls; if there isn't room for everyone, you're asked for another spot.
 
 ## Attacks
 

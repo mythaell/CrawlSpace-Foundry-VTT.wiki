@@ -808,7 +808,7 @@ Rolled against the condition's owner at each round's Clean Up, times its stacks.
 | --- | --- |
 | Bright (ft) | Bright light radius. |
 | Dim (ft) | Dim light radius. It is never less than Bright. |
-| Range (ft) | The orb's range. It is stored for reference; the token's light uses Bright and Dim. |
+| Range (ft) | How far the light orb can be moved from its caster (see [Character Sheet](Character-Sheet#spells-with-their-own-tools)). The light itself uses Bright and Dim. |
 
 While the actor has this effect, its tokens glow with that light. The token's own light comes back when the effect ends. With several lights, the brightest one wins.
 

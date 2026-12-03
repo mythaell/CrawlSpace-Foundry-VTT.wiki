@@ -40,6 +40,9 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | Rank upgrades switch on effects with a Required Rank | Reaching the Rank | — | [Effects and Rules](Effects-and-Rules#where-effects-come-from) |
 | Scrolls cast their spell for no Mana and are used up; tomes teach their spell and are used up; ammunition and explosives are spent | Using them | — | [Player Guide](Player-Guide#hotlist-and-actions) |
 | A hotlisted weapon swaps into your hand | Attacking with it | Cancelling the roll swaps it back | [Player Guide](Player-Guide#hotlist-and-actions) |
+| Using the last of a consumable removes it | Using it | — | [Player Guide](Player-Guide#chat-cards) |
+| Blank scrolls and tomes ask for their spell and Rank; "Tome of ..." finds its spell by name | Adding, importing, or opening one from a loot box | — | [Player Guide](Player-Guide#hotlist-and-actions) |
+| Torch places a light orb; Puddle Jumper teleports the caster and willing allies to free spaces | Casting | **Place light orb** / **Resolve teleport** on the card | [Character Sheet](Character-Sheet#spells-with-their-own-tools) |
 
 ## Effects and conditions
 
@@ -97,6 +100,8 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | Effect badges round the token, with stack counts | Effects change | — | [Effects and Rules](Effects-and-Rules#conditions-and-stacks) |
 | Minimap markers follow what the actor is | Always | **Minimap** in the token controls hides it | [GM Guide](GM-Guide#the-minimap) |
 | Crawler frames show health, mana, effects and kills live | Always | Collapse them from their header | [GM Guide](GM-Guide#crawler-frames) |
+| A Torch light orb trails its caster | The caster moves out of the orb's reach | Right-click the orb to lock it; **Torch orb follows its caster** | [Character Sheet](Character-Sheet#spells-with-their-own-tools) |
+| The Action HUD follows your selected token | Selecting one of your tokens | **Action HUD** setting | [Player Guide](Player-Guide#action-hud) |
 
 ## Animations
 

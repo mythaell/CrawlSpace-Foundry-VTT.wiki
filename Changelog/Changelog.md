@@ -1,5 +1,39 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.28 (2026-12-02)
+- **Chat Log**: a messenger window for character-to-character chat. Private chats, party chats and quest chats, with an unread blink and a corner preview. See [Chat Log](Player-Guide#chat-log).
+- **Bump Fists** adds contacts; action items can be given the Bump Fists behavior.
+- A multiplier written as a damage part (`×2`, `*2`) multiplies the total; a formula that can't be read names itself in the warning.
+- Damage effect skills made before their compendium entry gained rules pick those rules up when the world loads.
+
+## 0.9.9.27 (2026-12-02)
+- Mob and boss attacks declare against targeted crawlers without opening the dialog.
+
+## 0.9.9.26 (2026-12-02)
+- Puddle Jumper places with a token preview, takes up to three willing allies, and lands everyone on the nearest free spaces.
+- Sheet rows don't repeat Rank upgrades already written into the description.
+- Action HUD fixes.
+
+## 0.9.9.25 (2026-12-02)
+- Action HUD hotkeys: Shift+1 to Shift+0 use the hotlist (rebindable).
+
+## 0.9.9.24 (2026-12-02)
+- **Action HUD**: a floating bar with your hotlist and Attacks, Actions and Interrupts buttons. See [Action HUD](Player-Guide#action-hud).
+- Pop out any chat card from its right-click menu.
+- Torch's light orb trails its caster and can be locked in place.
+
+## 0.9.9.23 (2026-12-02)
+- Torch places a light orb with a range line; owners and the GM can move it.
+- Tooltips show after 0.6 seconds and hide after 0.25.
+- Using the last of a consumable removes it.
+
+## 0.9.9.22 (2026-12-02)
+- Actions tab redesign: one row of 10 hotlist buttons with live cooldown overlays, a pop-out hotlist window, and hotlist buttons on the Inventory, Skills and Spells tabs.
+- Blank tomes ask for their spell and Rank when added; "Tome of ..." finds the spell by name.
+- Rank upgrades are written at the end of skill and spell descriptions.
+- Mobs and bosses have a race; a Changeling touching one learns it.
+- Torch casts give the Light condition and a light orb.
+
 ## 0.9.9.21 (2026-12-01)
 - Tomes teach their spell: using one adds the spell to the crawler's spells at the tome's Rank, and the tome is used up.
 
@@ -131,3 +165,8 @@ First release:
 - The character builder, and race, class, mob and background builders.
 - Crawler frames, the hotlist and Actions tables, broken items and shield wear.
 - Importing CrawlSpace account exports and party backups.
+
+## CrawlSpace Atlas
+
+### 0.4.19 (2026-12-02)
+- Find Trap no longer interrupts teleports.

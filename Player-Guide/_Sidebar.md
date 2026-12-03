@@ -12,6 +12,8 @@
   - [Reacting in combat](Player-Guide#reacting-in-combat)
   - [Hotlist and Actions](Player-Guide#hotlist-and-actions)
   - [Hotbar macros](Player-Guide#hotbar-macros)
+  - [Action HUD](Player-Guide#action-hud)
+  - [Chat Log](Player-Guide#chat-log)
   - [The party screen](Player-Guide#the-party-screen)
   - [Crafting](Player-Guide#crafting)
   - [Personal Space](Player-Guide#personal-space)

@@ -32,6 +32,7 @@
   - [Vehicles](GM-Guide#vehicles)
   - [Race & Chase](GM-Guide#race--chase)
   - [The minimap](GM-Guide#the-minimap)
+  - [Chat Log](GM-Guide#chat-log)
   - [Conditions](GM-Guide#conditions)
   - [To Do list](GM-Guide#to-do-list)
   - [Grid calibration](GM-Guide#grid-calibration)
