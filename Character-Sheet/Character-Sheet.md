@@ -42,7 +42,7 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
   - **Actions per round:** 2, plus Extra Actions effects.
 - **Immunities, vulnerabilities and resistances**, gathered from all your effects.
 - The **Upkeep** button (see [Player Guide](Player-Guide#upkeep)).
-- The **Kills** button: counts the crawler's kills by kind, from floor bosses down to crawlers, with − and + buttons. They show as skulls and stars on the crawler frame (see [GM Guide](GM-Guide#skulls-and-stars)).
+- The **Kills** button: counts the crawler's kills by kind, from floor bosses down to crawlers, with − and + buttons. They show as skulls, stars and daggers on the crawler frame, and count themselves when the crawler lands a killing blow (see [GM Guide](GM-Guide#skulls-and-stars)).
 
 ## Skills and Spells
 
@@ -97,7 +97,7 @@ When an attack does several damage types, the damage is split evenly between the
 A few spells do more than post a card:
 
 - **Torch.** Casting gives the caster the Light condition for the spell's Rank and places a **light orb** token next to them. Only the caster's owners and the GM can move the orb. While you drag it, a line runs from your token to the orb: green within the spell's range at your Rank, red beyond it. When you move, an orb that would fall out of reach trails behind you along your path; right-click the orb to lock it in place (a padlock shows), and again to let it follow. The cast card keeps a **Place light orb** button, which also brings back an orb that was removed. The **Torch orb follows its caster** setting turns the trailing off for you.
-- **Puddle Jumper.** Casting asks where you'll appear: the token preview follows your cursor, and the spot must be in sight and within reach for your Rank. Then pick up to three party members you can see to bring along; each player is asked first. The card shows the countdown and a **Resolve teleport** button. Everyone lands on the nearest free spaces that can be reached without crossing walls; if there isn't room for everyone, you're asked for another spot.
+- **Puddle Jumper.** Casting asks where you'll appear: the token preview follows your cursor, and the spot must be in sight and within reach for your Rank. Then pick up to three party members you can see to bring along; each player is asked first. The card shows the countdown and a **Resolve teleport** button. Everyone lands on the nearest free spaces that can be reached without crossing walls; if there isn't room for everyone, you're asked for another spot. With the Sequencer and JB2A modules active, each traveller vanishes where they stood and appears where they land, on every screen.
 
 ## Attacks
 
@@ -111,7 +111,13 @@ Click a row's picture to roll it. Click its name to expand it. The row's **Attac
 
 Rows are built for you from your gear, skills and spells, and they have no edit button. To change how an attack works, edit the weapon, skill or spell itself. **Add attack** at the top of the table makes a custom row: its editor opens once, to set its skill, a damage formula and a hit bonus. A custom row can be deleted (the bin) but not edited again, so delete it and add a new one to change it.
 
-Explosives use their linked skill to hit, their own damage, and spend one unit once the check is accepted.
+### Bombs and explosives
+
+Explosives (consumables of the Explosives kind) need no skill to own or use. Their attack is thrown: it uses your **Throwing** skill, or DEX if you don't have it, never the skill named in their details. They do their own damage, and spend one unit once the check is accepted.
+
+- **Area.** Tick the **Area** box in the bomb's Damage block to give it an area (a 10 ft circle until you change it in its Area editor). Place it from the attack card, as for special ammunition. The card keeps the area, so it still places after your last bomb is gone.
+- **Handling.** Before each throw you're asked whether to roll a handling check first: **Yes** rolls it and then throws, **No** just throws, and closing the prompt throws nothing.
+- **Handle** on the attack row rolls the same check on its own: an unopposed INT check with Explosives Handling (or the handling skill the bomb names) against the floor's Difficulty. On a failure the GM is shown your skill's description and decides what happens.
 
 ### Ammunition
 
@@ -120,6 +126,7 @@ Explosives use their linked skill to hit, their own damage, and spend one unit o
 - A ranged weapon names the kind of ammunition it takes, in its Details.
 - On the Attacks row, the ammunition button shows what is loaded. Click it to pick from the matching ammunition you carry. Each attack spends one.
 - **Special ammunition** can add damage, add or replace damage types, pierce armor, or count as magic. Its Rules tab conditions show on the attack card, and an Apply Condition rule on it fires only for attacks that spend it. It can have an **area**, placed from the attack card like a spell's.
+- **Infinite** ammunition (a box on the ammunition item) is never spent or removed, even at 0, and counts as loaded while empty. Its attack row shows ∞ instead of a count.
 - Special ammunition with no kind fits any weapon that takes ammunition. A consumable named as a weapon's ammunition still works too.
 
 ## Inventory

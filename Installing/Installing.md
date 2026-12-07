@@ -71,8 +71,13 @@ These are on Foundry's own package list. Install them from **Add-on Modules → 
 | Module | What CrawlSpace does with it |
 | --- | --- |
 | **Automated Animations** and **JB2A - Jules&Ben's Animated Assets** (the free version) | Animations for CrawlSpace's weapons, attack skills and spells are set up for you when the GM loads the world. See [Automation](Automation#animations). |
+| **Sequencer** and **JB2A** (free or Patreon) | Puddle Jumper's teleport: travellers vanish and reappear. |
 
 ## First steps in a new world
+
+- **Help is in the Settings tab.** Foundry's **Settings** sidebar has a **CrawlSpace** section under Help and Documentation, with buttons for this wiki, the CrawlSpace Discord and the Patreon.
+
+  ![The CrawlSpace section of the Settings tab](images/Installing/settings-links.png)
 
 - **Players:** open the **Build a crawler** character builder to make a character (see [Player Guide](Player-Guide#making-a-crawler)).
 - **GM:** decide who is in the party: right-click a crawler and choose **Add to Party**. Members get a crawler frame (see [GM Guide](GM-Guide#parties)).

@@ -20,7 +20,7 @@ Each party crawler gets a big frame:
 5. The party's spells
 
 
-- its token, with its [skulls and stars](GM-Guide#skulls-and-stars);
+- its token, with its [skulls, stars and daggers](GM-Guide#skulls-and-stars);
 - race and class;
 - Evade and DR;
 - enhanced stats, and the **unenhanced stat points** (the five stats before enhancements, added up);

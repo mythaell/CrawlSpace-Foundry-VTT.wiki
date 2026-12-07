@@ -25,7 +25,9 @@ It also brings in the tools from the CrawlSpace app:
 
 Most of the bookkeeping runs on its own: see [[Automation]] for what is automated and how to turn each part off.
 
-Homebrew extras, each with its own switch in the settings: Personal Spaces, the Skill Creator, reward tables for loot boxes, gear sets, and the Determine Value perks at ranks 1 and 5.
+Homebrew extras, each with its own switch in the **Homebrew** settings window: Personal Spaces, the Skill Creator, reward tables for loot boxes, gear sets, and the Determine Value perks at ranks 1 and 5. Two [house rules](House-Rules) are there too: Mana Recovery and Item Economy (prices, merchants and haggling).
+
+In Foundry, the **Settings** sidebar tab has a **CrawlSpace** section under Help and Documentation, with buttons that open this wiki, the CrawlSpace Discord and the Patreon.
 
 The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps and adds a minimap for players.
 
@@ -44,6 +46,7 @@ The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps a
 | Crafting items | [[Crafting]] |
 | Running personal spaces | [[Personal Spaces]] |
 | Pricing items, or using Determine Value | [[Item Value]] |
+| Using house rules: mana recovery, prices, merchants | [House Rules](House-Rules) |
 | Making gear sets with set bonuses | [[Gear Sets]] |
 | Writing up neighborhoods and boroughs | [[Atlas Journals]] |
 | Generating maps | [[CrawlSpace Atlas]] |
@@ -75,6 +78,8 @@ CrawlSpace adds to them where its rules differ. For example, "next turn" moves t
 Homebrew content in the system comes from the community. Thank you to:
 
 - **TallJustin** (Crawler #7641; Discord: justinthegiant2): the Personal Space system and its tables. See [[Personal Spaces]].
+- **Taldak** (Discord: Taldak1337): the Mana Recovery house rule, first coded by **Rob** (rtwarren; Discord: bobbo_w). See [House Rules](House-Rules#mana-recovery).
+- **flamepulse** (Discord: flamepulse): the Item Economy house rule, from the fan supplement *Dungeon Crawler Carl RPG: Item Economy*. See [House Rules](House-Rules#item-economy).
 - **diffendice & Dungeon Anarchists**: the Homebrew Skill Flow Chart the Skill Creator follows.
 - **Chorus of Sanctuary**: the 1000 Hobbies roll tables ([pointmongo.com](https://pointmongo.com)) in the Hobby Tables compendium.
 - The community **"Earth Hobbies"** sheet: the Earth Hobbies (80) table.

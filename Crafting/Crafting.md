@@ -33,6 +33,10 @@ A crawler can use:
 
 The homebrew items include **Misc. Junk** and tier-1 crafting tables.
 
+### Table upgrades
+
+A **table upgrade** is a consumable whose Details name an upgrade (such as "Ventilation") and the kind of table it fits, or any table. Using it, or dropping it on a crawler, installs the upgrade on one of the crawler's crafting tables: you're asked which table when more than one fits. A table never gets the same upgrade twice. A chat line says what was installed, and one item is used up. Recipes can require upgrades, and the crafting window lists each table's upgrades.
+
 In a [Personal Space](Personal-Spaces#crafting-in-the-space), upgrades can speed crafts up, raise the space's tables a tier for the day, and reroll a failed check once per floor.
 
 ## Recipes

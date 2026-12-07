@@ -17,7 +17,7 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | Hit or miss per target, with Evade, Advantage and to hit counted | An attack card | — | [Combat](Combat#crawler-attacks) |
 | Damage goes through shields, Shield Block, DR, damage types, resistances and immunities, then removes health slots | **Apply ×½ / ×1 / ×2** | Click health slots by hand | [Combat](Combat#what-happens-when-damage-is-applied) |
 | A failed Shield Block wears the shield (1 DR on a Major Fail, 2 on a Critical Fail); a shield at 0 DR breaks | Shield Block | Repair it | [Combat](Combat#mob-declarations) |
-| Dying at 0, Dead and the tracker's defeated mark; kills counted for skulls and stars | Damage applied | **Undo** on the card; the Kills window | [Combat](Combat#what-happens-when-damage-is-applied) |
+| Dying at 0, Dead and the tracker's defeated mark; kills counted for skulls, stars and daggers (the attacker's crawler, or a pet's or minion's master) | Damage applied | **Undo** on the card; the Kills window | [Combat](Combat#what-happens-when-damage-is-applied) |
 | **Undo** reverses the whole action: health, conditions, dying and dead, kills and the defeated mark | **Undo** on a damage or healing card | — | [Combat](Combat#what-happens-when-damage-is-applied) |
 | Healing above 0 clears Dead and Dying | Healing applied | — | [Damage Formulas](Damage-Formulas#healing) |
 | Clean Up damage, regeneration, duration ticks and expired effects | Clean Up phase | Remove the effect | [Combat](Combat#clean-up) |
@@ -39,6 +39,8 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | A damage effect skill ticks itself when its health condition is met | Opening the attack's roll dialog | Untick it | [Damage Formulas](Damage-Formulas#damage-effect-skills) |
 | Rank upgrades switch on effects with a Required Rank | Reaching the Rank | — | [Effects and Rules](Effects-and-Rules#where-effects-come-from) |
 | Scrolls cast their spell for no Mana and are used up; tomes teach their spell and are used up; ammunition and explosives are spent | Using them | — | [Player Guide](Player-Guide#hotlist-and-actions) |
+| Infinite ammunition is never spent | Firing it | Untick **Infinite** | [Character Sheet](Character-Sheet#ammunition) |
+| A bomb asks about a handling check before each throw | Throwing it | Answer **No** | [Character Sheet](Character-Sheet#bombs-and-explosives) |
 | A hotlisted weapon swaps into your hand | Attacking with it | Cancelling the roll swaps it back | [Player Guide](Player-Guide#hotlist-and-actions) |
 | Using the last of a consumable removes it | Using it | — | [Player Guide](Player-Guide#chat-cards) |
 | Blank scrolls and tomes ask for their spell and Rank; "Tome of ..." finds its spell by name | Adding, importing, or opening one from a loot box | — | [Player Guide](Player-Guide#hotlist-and-actions) |
@@ -60,6 +62,7 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 
 | What happens by itself | When | Turn off, or do by hand | More |
 | --- | --- | --- | --- |
+| With Mana Recovery, Combat Recovery restores mana at Clean Up, and calm hours on the clock ask the GM about Hourly Recovery | Clean Up; each calm hour | **House rule: Mana Recovery**; **Calm hours recover on the clock** | [House Rules](House-Rules#mana-recovery) |
 | The clock runs in real time; pause and combat stop it | **Start** in Time & Timers | **Pause** | [GM Guide](GM-Guide#time-and-timers) |
 | Countdowns and the floor collapse count down | The clock moves | Edit or pause them | [GM Guide](GM-Guide#time-and-timers) |
 | Once-a-day uses reset (grinding, training rooms, meals, showers, the crafting boost) | Each new game day | — | [GM Guide](GM-Guide#time-and-timers) |
@@ -75,6 +78,8 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | --- | --- | --- | --- |
 | Auto-loot rolls a chance per party crawler for a sealed box | Its timer, every so many minutes of play | Stop the timer | [GM Guide](GM-Guide#loot-boxes) |
 | Loot boxes roll their contents on the d100 reward tables, or the Item Generator | Opening a box with nothing prepared | **Reward tables for loot boxes (homebrew)**; prepare contents by hand | [GM Guide](GM-Guide#reward-tables) |
+| With Item Economy, loot arrives priced | Opening a box | **House rule: Item Economy** | [House Rules](House-Rules#item-economy) |
+| Table upgrade items install on a crafting table | Using one, or dropping it on the crawler | — | [Crafting](Crafting#table-upgrades) |
 | Achievement rewards are given with the achievement, and taken back by Undo | Awarding it | Leave **Linked rewards** empty | [GM Guide](GM-Guide#crawler-awards) |
 | Every item records its owners, uses and loot box | Changing hands, use, opening a box | — | [Item Value](Item-Value#history) |
 | Determine Value 15 toasts a new item's value | Items arrive | **Determine Value perks** covers ranks 1 and 5 only | [Item Value](Item-Value) |

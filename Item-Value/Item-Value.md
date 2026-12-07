@@ -4,12 +4,13 @@ Items have a **gold value**, and every physical item keeps a **History**. Player
 
 Weapons, equipment, consumables, tattoos, loot, crafting materials and crafting tables have a **Gold value**: what one unit is worth. Values are whole numbers and round down.
 
-The GM sets it in the item sheet's left-hand summary column, under the quantity.
+The GM sets it in the item sheet's left-hand summary column, under the quantity. With the [Item Economy](House-Rules#item-economy) house rule on, a **Suggest price** button beside it prices the item by that rule, and loot arrives priced.
 
 Players don't see it by default. A player sees an item's value only if:
 
 - the world setting **Players see item gold values** is on (it shows every value, read-only); or
-- their crawler has **Determine Value** at rank 15 (see below).
+- their crawler has **Determine Value** at rank 15 (see below); or
+- a merchant appraised the item for them ([Item Economy](House-Rules#services)).
 
 ## History
 
@@ -53,6 +54,8 @@ For an item with no recorded box, the guess combines two things:
   | 6,000 | Gold |
   | 12,000 | Platinum |
   | More | Legendary |
+
+  With the Item Economy house rule on, the tiers follow its price bands instead (up to 75 Bronze, 750 Silver, 5,250 Gold, 22,500 Platinum, 90,000 Legendary), and an item's rarity, when it has one, wins over its value.
 
   An item with no value uses its rarity instead (common Bronze, uncommon Silver, rare Gold, epic Platinum, legendary Legendary, unique Celestial).
 - **Type,** from words in its name and tags (a sword is a Weapon box, boots Apparel, a potion Survivor's, dynamite Goblin, a wrench Mechanic's), or else from its item type (weapons Weapon, equipment Apparel, consumables Survivor's, materials Crafter's, loot Looter).

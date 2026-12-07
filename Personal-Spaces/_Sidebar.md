@@ -25,6 +25,7 @@
   - [Roll tables](Personal-Spaces#roll-tables)
   - [Settings](Personal-Spaces#settings)
 - [Gear Sets](Gear-Sets)
+- [House Rules](House-Rules)
 - [Atlas Journals](Atlas-Journals)
 - [Automation](Automation)
 - [Effects and Rules](Effects-and-Rules)

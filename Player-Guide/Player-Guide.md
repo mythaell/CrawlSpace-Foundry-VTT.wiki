@@ -18,6 +18,8 @@
 - If you can create actors, it is in Foundry's **Create Actor** dialog.
 - If you can't, it is at the top of the Actors sidebar. The finished crawler goes to the GM's client, which creates it for you.
 
+A crawler made blank instead, without the builder, starts with **Unarmed Combat** at Rank 3 and **Heal** on its hotlist.
+
 The builder has six steps:
 
 1. **Background.** Human or animal (an animal crawler needs the GM's agreement). Choose one background per stage, then two different skills from each. Skills can't repeat across backgrounds.
@@ -128,7 +130,7 @@ The **hotlist** holds items, potions, scrolls and spells you can reach mid-fight
 The hotlist is one row of square buttons, like Foundry's macro hotbar. Each shows its slot number and, for stacks, how many are left.
 
 - **Click** a button to use it. **Right-click** for more: use, post to chat, edit, reset its cooldown, or remove it.
-- **Hover** for its details.
+- **Hover** for its details. A scroll's card shows the spell it holds, at the scroll's Rank: range, damage and description, as on the spell's own button. This works on the sheet, the pop-out hotlist and the Action HUD.
 - **Drag** an item, skill or spell from your sheet onto a button to add it, or drag a button onto another to swap them. **Configure** opens the slots in a window, and the **Inventory**, **Skills** and **Spells** tabs have a hotlist button too.
 - **Pop out** opens the hotlist in its own small window, which works with the sheet closed.
 - A skill, spell or item that is cooling down shows an hourglass and the time left over its button. On the Attacks and Actions tables, its row shows a live countdown with a reset button.

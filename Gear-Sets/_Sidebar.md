@@ -23,6 +23,7 @@
   - [On the crawler](Gear-Sets#on-the-crawler)
   - [On a piece's sheet](Gear-Sets#on-a-pieces-sheet)
   - [Turning it off](Gear-Sets#turning-it-off)
+- [House Rules](House-Rules)
 - [Atlas Journals](Atlas-Journals)
 - [Automation](Automation)
 - [Effects and Rules](Effects-and-Rules)

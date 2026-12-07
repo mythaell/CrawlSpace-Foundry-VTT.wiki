@@ -1,5 +1,26 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.31 (2026-12-06)
+- **House rule: Item Economy** (by flamepulse): item prices, merchants with a Shop window, Negotiation haggling, and paid services. See [House Rules](House-Rules#item-economy).
+- Red daggers count hunter and tourist kills. Kills now count themselves when a crawler (or its pet or minion) lands the killing blow, and Undo takes them back.
+- Bombs are thrown with Throwing, can place an area, ask about a handling check on each throw, and have a **Handle** button.
+- **Infinite** ammunition, shown as ∞.
+- Table upgrade items install an upgrade on one of the crawler's crafting tables.
+- Spell scroll hover cards show the spell the scroll holds.
+- Grinding: each player picks their own crawler's skills.
+- The Time window's time skip comes first and applies to the party.
+- A CrawlSpace section in the Settings sidebar links to the wiki, the Discord and the Patreon.
+- Crawler frames no longer jump while dragged; typing a party name or title is no longer wiped.
+
+## 0.9.9.30 (2026-12-03)
+- A **Homebrew** button in the settings opens one window for every homebrew and house-rule setting.
+- Puddle Jumper teleports play a vanish and appear animation (with Sequencer and JB2A).
+- New blank crawlers start with Unarmed Combat at Rank 3 and Heal on the hotlist.
+
+## 0.9.9.29 (2026-12-03)
+- **House rule: Mana Recovery** (by Taldak, coded by Rob): Calm Hours restore 20% of max mana, Combat Recovery at Clean Up, and a Meditate action. See [House Rules](House-Rules#mana-recovery).
+- Optional: calm hours that pass on the clock ask the GM about Hourly Recovery.
+
 ## 0.9.9.28 (2026-12-02)
 - **Chat Log**: a messenger window for character-to-character chat. Private chats, party chats and quest chats, with an unread blink and a corner preview. See [Chat Log](Player-Guide#chat-log).
 - **Bump Fists** adds contacts; action items can be given the Bump Fists behavior.

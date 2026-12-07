@@ -39,6 +39,7 @@
 - [Boss Battles](Boss-Battles)
 - [Personal Spaces](Personal-Spaces)
 - [Gear Sets](Gear-Sets)
+- [House Rules](House-Rules)
 - [Atlas Journals](Atlas-Journals)
 - [Automation](Automation)
 - [Effects and Rules](Effects-and-Rules)

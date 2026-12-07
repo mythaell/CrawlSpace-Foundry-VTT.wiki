@@ -23,6 +23,7 @@
   - [From a macro](Boss-Battles#from-a-macro)
 - [Personal Spaces](Personal-Spaces)
 - [Gear Sets](Gear-Sets)
+- [House Rules](House-Rules)
 - [Atlas Journals](Atlas-Journals)
 - [Automation](Automation)
 - [Effects and Rules](Effects-and-Rules)

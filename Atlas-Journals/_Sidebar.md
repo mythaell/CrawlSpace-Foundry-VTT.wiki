@@ -18,6 +18,7 @@
 - [Boss Battles](Boss-Battles)
 - [Personal Spaces](Personal-Spaces)
 - [Gear Sets](Gear-Sets)
+- [House Rules](House-Rules)
 - [**Atlas Journals**](Atlas-Journals)
   - [The tiers](Atlas-Journals#the-tiers)
   - [Making one](Atlas-Journals#making-one)

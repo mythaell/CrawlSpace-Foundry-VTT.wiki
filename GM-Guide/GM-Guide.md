@@ -41,7 +41,7 @@ Party members get a **crawler frame** beside the scene list. Every player sees t
 - followers;
 - the crawler's players, beside its name (the **Player names in crawler frames** setting);
 - its party title, given by the party leader (the **Party titles in crawler frames** setting; see [[Party Screen]]);
-- **skulls and stars** for kills (the **Skulls and stars in crawler frames** setting).
+- **skulls, stars and daggers** for kills (the **Skulls, stars and daggers in crawler frames** setting).
 
 The button in the frames' header opens the [party screen](Party-Screen). From a frame you can:
 
@@ -65,8 +65,15 @@ Each kind of kill shows once, with **×N** for its count, most important first. 
 | Bronze star | Neighborhood boss |
 | Gold skull | Leaderboard crawler |
 | White skull | Crawler |
+| Red dagger | Hunter or tourist |
 
-Count kills with **Kills** in the crawler sheet's sidebar. It opens a window with − and + beside each kind.
+![Kill marks in a crawler frame](images/GM-Guide/kill-marks.png)
+
+*Two Borough bosses, three Neighborhood bosses, a crawler and two hunters or tourists.*
+
+Kills count themselves. When damage from a crawler, or from its pet or minion, drops a boss, a hunter or tourist, or another crawler to 0 health, that crawler gets the mark. A crawler is counted when its health reaches 0, even though it dies later (Dying, then Clean Up). Each victim counts once, the damage card's **Undo** takes the count back, and damage applied with no attacker counts for nobody.
+
+Change the counts by hand with **Kills** in the crawler sheet's sidebar. It opens a window with − and + beside each kind.
 
 ## The CarlRPG toolbar group
 
@@ -120,6 +127,7 @@ Then choose an activity:
 | --- | --- |
 | Short Rest (2 h), Long Rest (8 h), Full Rest (30 h) | Restores health and mana, clears debuffs that rests clear, and advances the clock once for everyone. |
 | Hourly Recovery | Calm hourly recovery for a number of hours. |
+| Meditate | Only with the [Mana Recovery](House-Rules#mana-recovery) house rule: an INT check for mana, once an hour. |
 | Enter Safe Room | Safe-room advancement: each marked skill and spell rolls d20 against its rank. |
 | End Session | End-of-session advancement. |
 | End Floor | End-of-floor advancement and the next floor. |
@@ -154,7 +162,7 @@ A rest or hourly recovery posts **one card for the party**. For each crawler it 
   - Disconnected time is not counted.
 - **Floor collapse.** When the world has none, you are asked to set the floor-collapse countdown.
 - **Countdowns.** Add, pause, adjust or remove countdowns. Each can be shown to players. Durations overflow automatically: 90 minutes becomes 1 h 30 min, and 30 hours becomes 1 day.
-- **Skip time.** Advances the clock once for everyone. Select crawlers to include them in a rest or a safe-room visit.
+- **Skip time** is at the top of the window. It advances the clock once for everyone. Rests, grinding and safe-room advancement from here apply to the party's crawlers, each where it is now. Use the Personal Space sheet to move a crawler in or out of its space.
 
 Cooldowns, effect durations, regeneration and countdowns all run off Foundry's world clock, so they stay in step.
 
@@ -174,6 +182,7 @@ Grinding covers:
 - **Map/guide aid.** Neighborhood adds 1 hour and Borough adds 2.
 - **Assigning hours.** Assign the productive hours to skills and spells, then resolve the daily advancement checks.
 - **Banked progress.** Hours bank toward levels, and the bank carries over from day to day.
+- **Players choose.** When the GM starts grinding, each crawler's player gets the window on their own screen and assigns its hours; everyone chooses at once. The GM is told as each player confirms, then the GM's client rolls and posts the cards. Crawlers with no player online stay with the GM. A player who closes the window cancels grinding for everyone; one who leaves hands the choice back to the GM.
 - **Grinding days follow the game clock.** A new grinding day starts by itself at each new day of the game clock, so there is nothing to reset. A day's grinding is capped at the day length.
 
 Personal Space training rooms add their own hours to skills' grinding logs (see [Personal Spaces](Personal-Spaces#training-rooms)).
@@ -448,7 +457,7 @@ The system settings are grouped into boxes:
 | Box | Setting | Scope | Default |
 | --- | --- | --- | --- |
 | Crawler Frames | Player names in crawler frames | Each user | On |
-| Crawler Frames | Skulls and stars in crawler frames | Each user | On |
+| Crawler Frames | Skulls, stars and daggers in crawler frames | Each user | On |
 | Combat | Auto-advance combat phases | World | On |
 | Combat | Spell cast options | World | Chat card |
 | Combat | Encounter Tuner | World | On |
@@ -464,6 +473,9 @@ The system settings are grouped into boxes:
 | Crafting | Extra crafting categories | World | None |
 | Homebrew | Homebrew compendiums | World | On |
 | Homebrew | Character builder homebrew | World | On |
+| Homebrew | House rule: Mana Recovery | World | Off |
+| Homebrew | Calm hours recover on the clock | World | On |
+| Homebrew | House rule: Item Economy | World | Off |
 | Homebrew | Personal Spaces (homebrew by TallJustin) | World | On |
 | Homebrew | Personal Space training counts toward levels | World | On |
 | Homebrew | Skill Creator (homebrew) | World | On |
@@ -489,6 +501,14 @@ What the newer ones do:
 | Tooltip delay | How long the cursor rests on something before its tooltip shows. Tooltips hide a quarter second after you move away. Foundry's own default is 500. |
 | Action HUD | Shows the floating action bar with the hotlist and the Attacks, Actions and Interrupts tables. See [Player Guide](Player-Guide#action-hud). |
 | Automated Animations defaults | With the Automated Animations module, adds animations for CrawlSpace's weapons, attack skills and spells. See [Automation](Automation#animations). |
+
+### Homebrew settings
+
+The homebrew and house-rule settings sit behind one **Homebrew** button in CrawlSpace's settings. It opens the **CrawlSpace Homebrew** window, which lists the Homebrew settings from the table above and saves them like Foundry's own settings window. Setting names and values haven't changed.
+
+![The CrawlSpace Homebrew window](images/GM-Guide/homebrew-settings.png)
+
+House rules have their own page: [House Rules](House-Rules) covers Mana Recovery and Item Economy.
 
 Each homebrew feature has its own switch:
 
