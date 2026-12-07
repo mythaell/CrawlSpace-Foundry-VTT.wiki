@@ -1,5 +1,8 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.32 (2026-12-06)
+- The Homebrew settings window scrolls, so every setting can be reached, and its Save button stays in view.
+
 ## 0.9.9.31 (2026-12-06)
 - **House rule: Item Economy** (by flamepulse): item prices, merchants with a Shop window, Negotiation haggling, and paid services. See [House Rules](House-Rules#item-economy).
 - Red daggers count hunter and tourist kills. Kills now count themselves when a crawler (or its pet or minion) lands the killing blow, and Undo takes them back.
