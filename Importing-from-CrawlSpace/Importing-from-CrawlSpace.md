@@ -23,6 +23,23 @@ The `.zip` exports include images: maps, tiles, portraits and tokens. They are u
 
 Imported party crawlers are added to the party (see [GM Guide](GM-Guide#parties)).
 
+## How entries are matched
+
+A character's skills, spells, items, abilities, achievements, loot boxes, background, race and class are looked up in the compendiums first. The importer checks game content, then homebrew, then the system's packs, then the world. The crawler's own values from the file go on top, including:
+
+- Rank;
+- quantity;
+- equipped;
+- tags;
+- notes that differ from the entry's text.
+
+Only what matches nothing is built from the file. Names match loosely, ignoring case, punctuation, plurals and a trailing "(...)", and loose matches are listed in the summary.
+
+- **Backgrounds**: a skill note that names a background ("Background: X", "Hobby - X", or just its name) adds that background and marks those skills as its own.
+- **Race and class** bonuses come from the race and class items, so they are no longer counted twice. A human below floor 3 keeps "Human" as plain text, since crawlers pick a race on floor 3.
+- **Starting kit**: a crawler missing Unarmed Combat or Heal gets them, Unarmed Combat at Rank 3.
+- The app's empty rows (blank abilities, nameless items and buffs) are skipped.
+
 ## Importing again
 
 Importing the same export again **updates** what the last import made instead of making copies:

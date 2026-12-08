@@ -1,5 +1,24 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.35 (2026-12-07)
+- **Loot Box Manager** (Configure Settings → Loot, or **Edit loot tables** in Crawler Awards): choose the loot system every box uses, Default, Homebrew or any number of your own Custom systems, and edit what each box kind and tier holds. Includes Quick Settings, a box editor, Bulk Edit, a Loot Simulator and import/export. See [Loot Box Manager](GM-Guide#loot-box-manager).
+- Auto-loot and boxes awarded without contents roll the active loot system.
+- The Homebrew window's **Reward tables for loot boxes** switch is replaced by the Homebrew loot system. Worlds that had it on start on Homebrew, and worlds that had it off start on Default.
+
+## 0.9.9.34 (2026-12-07)
+- Character imports take every skill, spell, item, ability, background, race and class from the compendiums first, with the crawler's own Ranks, notes and quantities on top. Only what matches nothing is built from the file. See [Importing from CrawlSpace](Importing-from-CrawlSpace#how-entries-are-matched).
+- Backgrounds named in skill notes are added and their skills marked as theirs.
+- Race and class bonuses are no longer counted twice.
+- Imports add Unarmed Combat (Rank 3) and Heal when a backup lacks them.
+- A human below floor 3 keeps "Human" as plain text.
+- The app's empty rows no longer import.
+- Imports of app characters with abilities no longer fail.
+
+## 0.9.9.33 (2026-12-07)
+- **Compendium Browser**: search every compendium with filters, then add entries to the sheet or window that opened it. Every "Add from database" and search button opens it on the matching tab, and drop zones that had no button now have one. See [Compendium Browser](GM-Guide#compendium-browser).
+- Race, class and background **Browse** buttons open the Compendium Browser.
+- New **Condition** item type for custom buffs and debuffs; dropping one on an actor gives the condition.
+
 ## 0.9.9.32 (2026-12-06)
 - The Homebrew settings window scrolls, so every setting can be reached, and its Save button stays in view.
 
@@ -191,6 +210,13 @@ First release:
 - Importing CrawlSpace account exports and party backups.
 
 ## CrawlSpace Atlas
+
+### 0.4.20 (2026-12-07)
+- **Adopt your own maps**: any square-grid scene with its own image and Foundry walls becomes an Atlas map. Rooms and corridors are worked out from the walls, and it gets the minimap, senses, zones, traps, landmarks, the Neighborhood Map item and a place on borough maps. See [Adopting your own maps](CrawlSpace-Atlas#adopting-your-own-maps).
+- **Place mobs** fills rooms drawn in the Atlas editor, and no longer uses rooms that were deleted.
+- **Mix different mobs in each room** picks each mob separately from the quarter's list.
+- Big mobs take squares of their own size inside the room, so they no longer overlap or cross walls.
+- Zooming in the Atlas editor no longer leaves trails.
 
 ### 0.4.19 (2026-12-02)
 - Find Trap no longer interrupts teleports.

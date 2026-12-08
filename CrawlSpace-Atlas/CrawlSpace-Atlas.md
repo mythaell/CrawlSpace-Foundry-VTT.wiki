@@ -19,6 +19,7 @@ The GM gets an **Atlas** group in the scene controls (the dungeon icon):
 - **Atlas editor**: the full-window map editor.
 - **Minimap**: shows or hides the minimap.
 - **Atlas Settings**: the viewed neighborhood's look and walls.
+- **Adopt as Atlas map**: makes the viewed scene an Atlas map (see [Adopting your own maps](#adopting-your-own-maps)).
 - **New Neighborhood**: generates a new neighborhood scene.
 - **Zone area**: on a battlemap a zone links to.
 
@@ -117,6 +118,47 @@ Landmarks are **safe rooms**, **guilds** and **stairs**. Stairs can name the sce
 
 Pick a zone, then where the lights go: on one wall, both walls or centered, set separately for corridors and rooms. Set the bright and dim radii and the spacing (-10 to +10). Dashed circles preview the lights. **Edit lights** opens Foundry's light sheet; every light in the zone takes what you change there, and filling again keeps it. Filling and removing can be undone.
 
+## Adopting your own maps
+
+Any scene with a square grid can be an Atlas map without being generated:
+
+1. Upload your map as the scene's background.
+2. Draw its walls and doors with Foundry's own wall tools.
+3. Choose **Adopt as Atlas map**, from the Scenes tab's right-click menu or the Atlas group's map button on that scene.
+
+**Rooms come from the walls**, never from the picture:
+
+- Every closed pocket of the scene is floor, and a door splits two rooms.
+- Wall ends less than half a square apart still close a room.
+- A long, narrow pocket (two squares wide or less) is a corridor.
+- Add, move or delete a wall and the map is worked out again a moment later.
+
+**The whole scene is floor**, when adopting or in Atlas Settings, is for maps with no walls round the edge, such as outdoor maps or open caves. Everything inside the scene is floor, split into rooms wherever walls close them.
+
+**The Atlas editor** opens an adopted scene over its own image:
+
+- Select a room or corridor and pick its **Kind**: room (what Place Mobs fills), corridor, main corridor (what a city's map shows) or not floor. The choice stays when the walls change. **Forget hand-set rooms** in Atlas Settings clears them.
+- The Room, Corridor and Eraser tools add or carve floor where the walls can't say, such as an open courtyard. They never touch the walls.
+- There is no Door tool, because an adopted scene's walls and doors are always Foundry's own.
+- Zones, traps, landmarks, Lights, dropped mobs, the journal pane, Quarter zones and Place Mobs work as on a generated map.
+
+**What an adopted map gets:**
+
+- the minimap;
+- every automated sense (Acute Ears, Find Crawler, Find Trap, Hide in Shadows, Pathfinder, Ping);
+- zones and their battlemaps, traps and landmarks;
+- the Neighborhood Map item;
+- Borough Field Guides;
+- a place on borough, city and higher maps.
+
+**What it doesn't get:**
+
+- Atlas tiles and textures, since the scene keeps its own image;
+- New Neighborhood, Regenerate and Rebuild walls;
+- town districts and rail stations.
+
+**Stop using as Atlas map**, in the right-click menu or Atlas Settings, only forgets the Atlas's own data. Walls, zones, traps, landmarks, lights and tokens stay.
+
 ## Zones and traps
 
 Zones and traps are Foundry **Regions**:
@@ -140,8 +182,10 @@ Linking opens **Quarter zones**: for each quarter, choose its zone from a list, 
 
 **Place mobs** (the skull button in the editor, or in Quarter zones) fills rooms in each quarter's zone with mobs from that quarter's mob list, picked by weight:
 
-- each room gets one kind of mob. **Mobs per room** is either random (two to five), or a threat from the system's [Encounter Tuner](GM-Guide#encounter-tuner): as many as a fight of that threat needs for the party's size (fewer if the room is too small);
+- each room gets one kind of mob, or, with **Mix different mobs in each room** ticked, each mob is picked by weight on its own, so brutes, hooligans and shamans can share a room. **Mobs per room** is either random (two to five), or a threat from the system's [Encounter Tuner](GM-Guide#encounter-tuner): as many as a fight of that threat needs for the party's size (fewer if the room is too small);
 - choose the quarters and the share of rooms to fill;
+- rooms you drew or changed in the Atlas editor are filled like generated ones, and deleted rooms are not;
+- each mob takes squares of its own token size inside its room, so big mobs don't overlap or cross walls, and squares under existing tokens count as taken;
 - bosses are left out, and so are safe rooms (a safe room landmark, or a zone named "Safe Room");
 - compendium mobs are imported once, into an *Atlas Mobs* actor folder.
 

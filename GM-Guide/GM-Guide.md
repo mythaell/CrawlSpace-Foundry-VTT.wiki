@@ -244,17 +244,66 @@ A loot box item has a tier and a type. On its sheet:
 
 The **Item Generator**, at the bottom of the Items sidebar and in Party Upkeep, rolls an item for a tier, floor and type. The item goes into the Items directory.
 
-### Reward tables
+### Loot Box Manager
 
-**Reward tables for loot boxes** is homebrew, on by default. It uses the community d100 reward-box tables, one per box type and tier from Bronze to Legendary:
+The **Loot Box Manager** decides what every randomly filled loot box holds. Open it with **Loot Box Manager** under the Loot heading in Configure Settings, or with **Edit loot tables** in Crawler Awards.
 
-- A box whose type and tier have a table rolls a d100 on it first. The row decides what's inside: gold, junk, named items, scrolls and tomes, skill potions, or a magic item that the Item Generator makes with that many property rolls.
-- The roll shows on the box's chat card and in the Crawler Awards preview. Such a box's sheet doesn't offer the generator's contents or **Adjust contents**.
-- The tables' spell lists decide which spells each box tier can give, for the generator too. Their list of random items widens what the generator makes.
-- Box types and tiers with no table (Celestial, Boss, Quest and so on) keep the generator.
-- When a row names a scroll or tome that isn't in the world or compendiums, the card asks the GM to pick a spell from the list.
+It opens on its **loot systems**. The active one fills every box:
 
-Turn it off to have every box use the generator. Changing it reloads the world.
+- **Default**: the built-in Item Generator.
+- **Homebrew**: the community d100 reward-box tables, one per box type and tier from Bronze to Legendary. A row decides what's inside: gold, junk, named items, scrolls and tomes, skill potions, or a generated magic item. Box kinds and tiers with no table (Celestial, Boss, Quest and so on) use Default's contents. The Homebrew spell lists and random items come with this system.
+- **Custom**: as many named systems of your own as you like.
+
+Default and Homebrew never change. Editing one of them saves a new Custom copy. Only **Make active** changes the system in use. Switching to or from Homebrew asks to reload the world.
+
+Each box (a kind and a tier) has **guaranteed rewards**, which are always inside, and **random rewards**, which are rolled a set number of times. A reward can be:
+
+- an item;
+- a Roll Table;
+- a generated item;
+- gold (dice, or the tier's gold);
+- another box's table;
+- nothing.
+
+Weights can be a frequency preset or an exact number, and the editor shows each reward's chance.
+
+The tools:
+
+- **Quick Settings**, per system:
+  - generosity (multiplies random rolls and gold);
+  - extra rewards per tier;
+  - gold on or off.
+- **Loot Boxes**: search the boxes and edit one. You can duplicate, equalize weights, copy to other kinds and tiers, reset, and test roll.
+- **Bulk Edit**: change many boxes at once, with a preview and undo.
+- **Loot Simulator**: open a box up to 1,000 times without giving anything away. It shows how often each reward came up, the expected and actual odds, and gold.
+- **Advanced**: the kind × tier grid. Select rows, columns or cells to copy, paste, reset or bulk edit.
+- **Export and import**: export a whole system, its changes, some kinds or tiers, one box, or Quick Settings. Import previews the boxes, lists missing items, and can skip, replace, merge or make a new system.
+
+What uses the active system:
+
+- **Generate** and **Blind** in Crawler Awards;
+- opening a box that was awarded without contents (named boxes, achievement boxes);
+- **Auto-loot**.
+
+Prepared boxes, and contents you choose yourself, are unchanged.
+
+## Compendium Browser
+
+The **Compendium Browser** searches every compendium you can see. Open it with the button in the Compendium sidebar, or with any **Add from database** or search button on a sheet. It opens on the matching tab, already filtered. Drop zones that had no button, such as loot box contents, achievement rewards, recipe ingredients, Awards and the Shop, now have one.
+
+- **Tabs**: Skills, Spells, Items, Loot Boxes, Abilities & Actions, Races & Classes, Achievements, Bestiary, Pets & Mounts, Traps, Effects and Conditions.
+- **Filters**:
+  - search;
+  - sort by any column;
+  - tags (all or any);
+  - checkbox groups such as stat, damage type, item type, slot, rarity and tier;
+  - ranges such as price, level, floor, mana and DR;
+  - which compendiums to search.
+
+  Prices show only to users who can see item values.
+- Click a row to open its sheet, or drag it onto a sheet or the canvas. When the browser was opened from a window, each row has an **Add** button that adds it there.
+- The Race, Class and Background **Browse** buttons on a crawler's sheet open it filtered to that type. Adding one applies it as if you had dropped it on the sheet.
+- From a macro: `game.crawlspace.openCompendiumBrowser(tab, preset)`.
 
 ## Mobs, bosses and NPCs
 
@@ -416,6 +465,8 @@ To hand out a debuff or buff:
 - drag it from an item card or sheet onto a token;
 - or use the crosshair button on an item card to apply it to your targets.
 
+For a custom buff or debuff, make a **Condition** item. Its effect holds the rules and takes the item's name, picture, duration and stacks. Dropping it on an actor or token gives the condition, not the item.
+
 ## To Do list
 
 The GM's **To Do** list is in the Journal Notes tools (the notes layer in the scene controls):
@@ -479,7 +530,6 @@ The system settings are grouped into boxes:
 | Homebrew | Personal Spaces (homebrew by TallJustin) | World | On |
 | Homebrew | Personal Space training counts toward levels | World | On |
 | Homebrew | Skill Creator (homebrew) | World | On |
-| Homebrew | Reward tables for loot boxes (homebrew) | World | On |
 | Homebrew | Gear sets (homebrew) | World | On |
 | Homebrew | Determine Value perks at ranks 1 and 5 (homebrew) | World | On |
 | Homebrew | Players see item gold values | World | Off |
@@ -517,7 +567,6 @@ Each homebrew feature has its own switch:
 | Homebrew compendiums | Removes all six homebrew compendiums: Homebrew Skills, Spells and Items, Personal Space Upgrades, Personal Space Tables and Hobby Tables. Entries already on actors stay. Reloads the world. |
 | Personal Spaces (homebrew by TallJustin) | Hides the Personal Space compendiums and types, and stops spaces changing rests, grinding and crafting. Existing spaces are kept. Reloads the world. See [[Personal Spaces]]. |
 | Skill Creator (homebrew) | Removes the Skill Creator and the **Make skill** button on hobby cards. See [Skill Creator](#skill-creator). |
-| Reward tables for loot boxes (homebrew) | Every loot box uses the Item Generator. Reloads the world. See [Reward tables](#reward-tables). |
 | Gear sets (homebrew) | Hides the Gear Set type, and no set bonuses apply. Existing sets are kept. Reloads the world. See [[Gear Sets]]. |
 | Determine Value perks at ranks 1 and 5 (homebrew) | Players lose the inventory's **By value** sort and the item History tab. Items keep recording History. See [[Item Value]]. |
 
