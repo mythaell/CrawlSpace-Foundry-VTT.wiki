@@ -185,6 +185,8 @@ Grinding covers:
 - **Players choose.** When the GM starts grinding, each crawler's player gets the window on their own screen and assigns its hours; everyone chooses at once. The GM is told as each player confirms, then the GM's client rolls and posts the cards. Crawlers with no player online stay with the GM. A player who closes the window cancels grinding for everyone; one who leaves hands the choice back to the GM.
 - **Grinding days follow the game clock.** A new grinding day starts by itself at each new day of the game clock, so there is nothing to reset. A day's grinding is capped at the day length.
 
+- **Atlas grinding zones.** With CrawlSpace Atlas, the Grinding window lists the map's grinding zones. Pick the zones the crawlers ground in and clear each one fully or by a percentage. Rooms are cleared nearest the crawlers first, and their mobs are marked defeated. See [Grinding zones](CrawlSpace-Atlas#grinding-zones).
+
 Personal Space training rooms add their own hours to skills' grinding logs (see [Personal Spaces](Personal-Spaces#training-rooms)).
 
 ## Crawler Awards
@@ -512,6 +514,10 @@ The system settings are grouped into boxes:
 | Combat | Auto-advance combat phases | World | On |
 | Combat | Spell cast options | World | Chat card |
 | Combat | Encounter Tuner | World | On |
+| Combat | Size rule: classes apart | World | 4 |
+| Combat | Action economy tracker | World | On |
+| Combat | Step and Move ruler colours | Each user | On |
+| Combat | Warn when out of Actions | World | Off |
 | Boss Battles | Boss battle when a boss encounter starts | World | On |
 | Boss Battles | Boss health bar | Each user | On |
 | Boss Battles | Boss battle sound | World | The bundled sound |

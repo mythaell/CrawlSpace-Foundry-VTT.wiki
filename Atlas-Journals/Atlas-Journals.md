@@ -116,6 +116,7 @@ With a scene already linked, the button is **Update map scene** and changes that
 
 ## With CrawlSpace Atlas
 
+- A neighborhood page with no map offers **Generate neighborhood map** (New Neighborhood, named after the page) and **Adopt a scene** (pick a square-grid scene and adopt it). Either links the new map to the page, then asks which zone each quarter is. Once the page has a map, **Edit map** opens the Atlas editor.
 - **Neighborhood map** (Quarters tab) links the neighborhood to its atlas scene. Linking it asks which zone each quarter is.
 - **Make the Neighborhood Map item** makes the map item players can carry. Set the neighborhood map first.
 - Borough and higher pages get **Borough Map** buttons (City Map and so on) for the GM's layouts.

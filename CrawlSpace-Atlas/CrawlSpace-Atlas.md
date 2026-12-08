@@ -72,7 +72,7 @@ Floors and rock use the theme's colors unless you give them an image. Put images
 
 ## The Atlas editor
 
-Open it from the Atlas group, or with **Edit Neighborhood** in a neighborhood's right-click menu. It is a workspace over the whole window, separate from the scene canvas. Generated rooms and corridors can be selected, moved, copied and deleted like drawn ones.
+Open it from the Atlas group, with **Edit Neighborhood** in a neighborhood's right-click menu, or with **Edit map** on a neighborhood journal page. It is a workspace over the whole window, separate from the scene canvas. Generated rooms and corridors can be selected, moved, copied and deleted like drawn ones.
 
 ![The Atlas editor](images/CrawlSpace-Atlas/atlas-editor.png)
 
@@ -84,6 +84,8 @@ Open it from the Atlas group, or with **Edit Neighborhood** in a neighborhood's 
 6. Fit, Atlas Settings, View scene and Close
 7. Journals sidebar
 
+
+The tool strip on the left folds out to show each tool's name and key; it remembers this for each user. The panel for the current tool sits beside it. The editor follows Foundry's light or dark theme.
 
 | Tool | Key | Does |
 | --- | --- | --- |
@@ -112,7 +114,9 @@ Undo and redo (Ctrl+Z, Ctrl+Y), copy, cut, paste, duplicate, and arrow-key nudge
 
 ### Landmarks
 
-Landmarks are **safe rooms**, **guilds** and **stairs**. Stairs can name the scene they lead to; the GM is offered it when the party gets there. Mark a landmark **Hidden** to keep it from players, such as stairs that open after the boss falls. The GM sees it faded.
+Landmarks are **safe rooms**, **guilds**, **stairs**, and four places to search: **dumpster diving**, **salvage**, **points of interest** and **loot**. Stairs can name the scene they lead to; the GM is offered it when the party gets there. Mark a landmark **Hidden** to keep it from players, such as stairs that open after the boss falls. The GM sees it faded.
+
+**Search places** start hidden from players. When a token walks into one, the GM gets a card. The search rolls the place's skill with the system's check, or the crawler picks a skill when none is set. It spends the place's time and can be limited to once per crawler or once per party. Then the place is marked resolved. A loot place gives the loot the GM chose for it, picked from the neighborhood journal's items (the quarter's first). Nothing goes in a room unless the GM picks it.
 
 ### Lights
 
@@ -159,6 +163,48 @@ Any scene with a square grid can be an Atlas map without being generated:
 
 **Stop using as Atlas map**, in the right-click menu or Atlas Settings, only forgets the Atlas's own data. Walls, zones, traps, landmarks, lights and tokens stay.
 
+## Rooms
+
+The **Rooms** panel on the right of the editor lists every room in the neighborhood. While it is open, each room's number shows on the map. The numbers show only in the editor, never on the scene, and they stay the same when rooms are edited.
+
+Each room has a card with:
+
+- its type: empty, mob encounter, boss, NPC encounter, trap, loot or special;
+- a description;
+- a lock, so Configure Rooms leaves it alone;
+- what is in it, such as "2 defeated · Cleared".
+
+The panel can filter rooms by type. A GM-only **Room Key** page in the neighborhood journal lists the rooms.
+
+### Configure Rooms
+
+**Configure Rooms** at the top of the panel assigns room types:
+
+- **Rooms:** which rooms to include, written as a list such as `1-10, 15, 17, 21-23`, or `all`.
+- **Room types:** weights for each type.
+- **Landmarks:** the boss room, safe rooms per quarter, tutorial guilds, and stairs, placed beside the boss room or at random.
+- **Search places:** the share of dumpster places.
+- **Quarters:** each quarter can have its own settings.
+
+**Preview** shows the result, **Shuffle** rolls again, and **Undo** puts the rooms back as they were. Safe rooms, guilds and stairs you placed by hand are kept and counted.
+
+### Generators
+
+At the top of the Rooms panel:
+
+- **Place mobs** (see [Placing mobs](#placing-mobs)). With rooms configured, it fills the mob rooms, puts the boss in the boss room, and puts each NPC once in the NPC rooms.
+- **Place traps** reads each quarter's traps from the neighborhood journal. It places them in the trap rooms, or at random when no rooms are configured. Each trap's size and weight can be set, and are remembered for the map.
+- **Grinding zones** (see below).
+
+### Grinding zones
+
+**Grinding zones** lists each quarter's zones. **Draw zone** draws one in the editor, or click a zone already there, then name it. When crawlers grind, the system's [Grinding window](GM-Guide#grinding) lists the zones and shows how much of each is cleared. The GM picks the zones used and clears each one:
+
+- **fully**: every mob in it is marked defeated;
+- **partly**: a percentage of its rooms, nearest the crawlers first, room by room, so you can see how many rooms are left.
+
+The chat summary says what was cleared.
+
 ## Zones and traps
 
 Zones and traps are Foundry **Regions**:
@@ -182,6 +228,7 @@ Linking opens **Quarter zones**: for each quarter, choose its zone from a list, 
 
 **Place mobs** (the skull button in the editor, or in Quarter zones) fills rooms in each quarter's zone with mobs from that quarter's mob list, picked by weight:
 
+- with rooms configured (see [Configure Rooms](#configure-rooms)), only mob encounter rooms are filled;
 - each room gets one kind of mob, or, with **Mix different mobs in each room** ticked, each mob is picked by weight on its own, so brutes, hooligans and shamans can share a room. **Mobs per room** is either random (two to five), or a threat from the system's [Encounter Tuner](GM-Guide#encounter-tuner): as many as a fight of that threat needs for the party's size (fewer if the room is too small);
 - choose the quarters and the share of rooms to fill;
 - rooms you drew or changed in the Atlas editor are filled like generated ones, and deleted rooms are not;

@@ -1,5 +1,14 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.36 (2026-12-08)
+- **Action economy tracker**: each combatant's Actions, Interrupts, Steps and Moves are counted every round. The movement ruler shows yellow for a Step, green for a Move, and red for movement that can't be afforded. Nothing is blocked. See [Actions and movement](Combat#actions-and-movement).
+- **Size rule**: attacks against a target 4 or more size classes larger roll with Advantage, and against one 4 or more smaller with Disadvantage. Mob attacks move the Difficulty by 5 instead. A big attacker's Disadvantaged melee hit adds its size to the damage. The number of classes is a setting. See [Size](Combat#size).
+- Combat phases mark combatants done on their own, so Auto-advance moves on when everyone has finished.
+- Declaration cards label a **Free Evade**, and an attack that every target avoided counts as resolved without a damage roll.
+- Neighborhood journals have **Generate neighborhood map**, **Adopt a scene** and **Edit map** buttons (with CrawlSpace Atlas).
+- The Grinding window can clear CrawlSpace Atlas grinding zones.
+- The build no longer shows three warnings (thanks, BoomerET).
+
 ## 0.9.9.35 (2026-12-07)
 - **Loot Box Manager** (Configure Settings → Loot, or **Edit loot tables** in Crawler Awards): choose the loot system every box uses, Default, Homebrew or any number of your own Custom systems, and edit what each box kind and tier holds. Includes Quick Settings, a box editor, Bulk Edit, a Loot Simulator and import/export. See [Loot Box Manager](GM-Guide#loot-box-manager).
 - Auto-loot and boxes awarded without contents roll the active loot system.
@@ -210,6 +219,17 @@ First release:
 - Importing CrawlSpace account exports and party backups.
 
 ## CrawlSpace Atlas
+
+### 0.4.21 (2026-12-08)
+- **Rooms panel** in the editor: numbered rooms, each with a type, a description and its contents. A GM-only Room Key page goes in the neighborhood journal. See [Rooms](CrawlSpace-Atlas#rooms).
+- **Configure Rooms**: choose rooms by number and set weights for each room type. Also sets the boss room, safe rooms per quarter, guilds, and stairs (beside the boss or at random). Settings can differ per quarter, with preview, shuffle and undo.
+- **Place mobs** fills mob rooms, puts the boss in the boss room, and puts NPCs in NPC rooms.
+- **Place traps** from the journal's traps, with sizes and weights.
+- **Grinding zones**, cleared fully or partly from the system's Grinding window.
+- New landmarks: **dumpster**, **salvage**, **point of interest** and **loot** places, searched with the system's checks.
+- Neighborhood journals can generate, adopt and edit their map.
+- The editor's tool strip folds out with tool names, and the tool panel is beside it on the left.
+- The editor follows Foundry's light or dark theme.
 
 ### 0.4.20 (2026-12-07)
 - **Adopt your own maps**: any square-grid scene with its own image and Foundry walls becomes an Atlas map. Rooms and corridors are worked out from the walls, and it gets the minimap, senses, zones, traps, landmarks, the Neighborhood Map item and a place on borough maps. See [Adopting your own maps](CrawlSpace-Atlas#adopting-your-own-maps).

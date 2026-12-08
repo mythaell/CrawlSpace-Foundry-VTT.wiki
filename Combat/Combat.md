@@ -27,7 +27,11 @@ The tracker shows a strip of the five phases.
 
 ### Auto-advance
 
-**Auto-advance combat phases** (in the system settings) moves on as soon as everyone on the acting side has clicked **Done for this phase**.
+**Auto-advance combat phases** (in the system settings) moves on as soon as everyone on the acting side is done. Combatants can click **Done for this phase**, and most are marked done on their own:
+
+- a mob, once all its Actions are declared (bosses and Elites have one for each crawler);
+- a crawler, once it has answered every attack on it;
+- a mob in Mob Actions Resolution, once all its damage is rolled. An attack that every target avoided needs no damage roll.
 
 ## Mob declarations
 
@@ -65,7 +69,38 @@ The declaration dialog's **Mob Advantage** picks the mode:
 
 Reasons for Advantage and Disadvantage cancel one for one, and whatever is left counts once. The declaration card shows each target's to hit and mode.
 
-Against a Disadvantaged attack, each target's **Evade is free**. A crawler whose free Evade fails can spend an Action on **Evade again**.
+Against a Disadvantaged attack, each target's **Evade is free**, and the card labels it **Free Evade**. A crawler whose free Evade fails can spend an Action on **Evade again**. A crawler's Evade Action counts once a round: if it was already spent on another attack, Evade again costs nothing more, and the card says so.
+
+### Size
+
+Size classes change attacks. By default, the difference must be 4 classes, as in the Core Rulebook. **Size rule: classes apart** in the Combat settings changes it, and 0 turns the rule off.
+
+- A crawler attacking a target that many classes **larger** rolls with Advantage, and one that many classes **smaller** with Disadvantage.
+- A mob's attack moves the target's Difficulty by 5 instead. A crawler facing a mob attack Disadvantaged by size gets the free Evade.
+- A Disadvantaged **melee** hit from the bigger attacker adds the attacker's size to the damage.
+
+Size counts with the other Advantage and Disadvantage reasons, and shows in the roll dialog and on the attack, declaration and damage cards.
+
+## Actions and movement
+
+The **action economy tracker** counts each combatant's Actions, Interrupts, Steps and Moves every round. It never blocks anything: it shows what has been used so the table can see it.
+
+- **Where it shows:** pips and Step/Move left on each combat tracker row, on crawler frames, and under the Action HUD portrait. The GM and the token's owner can add or take away an Action, undo, or reset movement from the tracker.
+- **What counts:**
+  - action rows, the hotlist and attacks use an Action;
+  - Evade and Shield Block count once a round, and Blade Clap each time it is used;
+  - the free Evade against a Disadvantaged attack costs nothing;
+  - bosses, gods and Elites have one Action for each crawler in the encounter;
+  - mobs and minions get one free Step and Move a round.
+- **Step first, then Move.** Every Action carries a Step. Moving past the Step uses that Action as a Move.
+  - In the Crawler Action Phase, each Action left gives a Step and then a Move.
+  - With no Actions left, a crawler still has two Steps.
+  - An Interrupt's Step must be taken in the phase it was used, and whatever isn't walked is lost. In the Reaction Phase, only the Step is available, since a Move isn't an Interrupt.
+- **The ruler and drag highlight** show the distance moved and colour it: **yellow** for a Step, **green** for a Move, **red** for movement that can't be afforded this round. Red is a warning only.
+- **Conditions:** Stiff Legs removes Steps. Held and Terrified remove Steps and Moves. Staggered and Sepsis take the next Action's Step and Move. Paralyzed leaves no Actions, and Shocked takes one away. Take Down's first Step is spent standing up. The **Movement Limit** effect rule lets homebrew effects do the same.
+- Movement is Foundry's own movement history, so it resets when a new round starts.
+
+Settings: **Action economy tracker** (World, on), **Step and Move ruler colours** (each user, on) and **Warn when out of Actions** (World, off).
 
 A mob that loses a stat modifier (such as DEX from Woozy) loses it from its Evade and its attacks' to hit.
 
