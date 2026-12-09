@@ -104,6 +104,17 @@ Settings: **Action economy tracker** (World, on), **Step and Move ruler colours*
 
 A mob that loses a stat modifier (such as DEX from Woozy) loses it from its Evade and its attacks' to hit.
 
+## AI Favor
+
+A crawler's **AI Favor** is on the sheet's sidebar.
+
+- **Earning it in combat.** Skills and spells can have an AI Favor rating. When a combat of 3 rounds or more ends, a crawler who used one of them in more than half of its rounds gains that much AI Favor. Only the highest rating earned counts, and a chat card says what was earned. A rating marked "no Damage Effect" doesn't count uses with a Damage Effect ticked.
+- **Humans.** A crawler who chose Human as their race (not a human on the first floors) gains 1 AI Favor for each level they gain.
+- **Reroll.** Right-click a crawler's d20 roll in chat (an attack, a check or a defense) and choose **Spend AI Favor to reroll**. It costs 1 AI Favor and replaces the roll, and the card notes what it was. A Natural 1 can't be rerolled, and each roll can only be rerolled once. The player who rolled it or the GM can do it.
+- **Extra Action.** In combat, a crawler can spend 1 AI Favor for an extra non-Attack Action that round, from the action pips on the combat tracker, once a round.
+
+![Spending AI Favor to reroll](images/Combat/ai-favor-reroll.png)
+
 ## Pets, mounts and minions in combat
 
 Followers act under their crawler in the tracker. A pet needs to be **guided** into the fight, a mounted rider and its mount move together, and minions follow their **command**. Clockwork Triplicate splits a pet or minion into copies that each need a command, and explode when the spell ends. See [Pets, Mounts and Minions](Pets-Mounts-and-Minions).

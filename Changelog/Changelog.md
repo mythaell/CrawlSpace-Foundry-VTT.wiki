@@ -1,5 +1,13 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.38 (2026-12-09)
+- **AI Favor**: skills and spells have an **AI Favor** rating (shown on their sheet rows and set on the item sheet). A crawler who uses one in more than half the rounds of a combat of 3 rounds or more earns its AI Favor when the combat ends. A crawler can spend AI Favor to **reroll** a d20 roll (right-click the chat card) or to buy an **extra Action** in a round. Chosen Humans gain AI Favor when they level up. See [AI Favor](Combat#ai-favor).
+- **Merchant sheet**: a merchant NPC now opens on its own sheet with the shop first, replacing the Shop window. The gear opens **Merchant settings**, and a merchant can carry a few of its goods as loot. See [Merchants](House-Rules#merchants).
+- **Bopca Protectors**: a merchant can be a safe room's Bopca, with a restaurant from the new **Safe Room Tables** compendium (250 Bopca names, 250 restaurants), a matching food and drink menu, rooms, and Personal Spaces from the fourth floor. See [Bopca Protectors](House-Rules#bopca-protectors).
+- **Bestiary portraits and tokens**: with the CrawlSpace Bestiary module active, the Game Content mobs take the bestiary's portraits and get tokens made by the token maker, on their own the first time. The Bestiary's cards also have an **Import** button. See [Bestiary](GM-Guide#bestiary).
+- **Token maker**: the creature is cut from its background on its own, Auto-select also pops out arms and claws hanging down beside the ring, and the Reveal and Erase brush has a size, softness, undo and redo, and a zoomed view for fine edges. See [Making a token](Player-Guide#making-a-token).
+- **Randomize everything** in the character builder fills every step with valid choices and goes straight to the recap. See [Making a crawler](Player-Guide#making-a-crawler).
+
 ## 0.9.9.37 (2026-12-09)
 - **New license**: CrawlSpace is now under the **CrawlSpace Community License**, a free-use, source-available license, for the whole codebase. It's still free for you, your group and your community, including Game Masters who run paid games. You may change it for your own use and send contributions. Redistributing it, using it in a commercial product, and selling or sharing modified versions need permission. See [License](Home#license).
 - Earlier versions are no longer offered for download.

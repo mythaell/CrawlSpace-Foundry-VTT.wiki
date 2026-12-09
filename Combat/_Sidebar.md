@@ -10,6 +10,8 @@
 - [**Combat**](Combat)
   - [The five phases](Combat#the-five-phases)
   - [Mob declarations](Combat#mob-declarations)
+  - [Actions and movement](Combat#actions-and-movement)
+  - [AI Favor](Combat#ai-favor)
   - [Pets, mounts and minions in combat](Combat#pets-mounts-and-minions-in-combat)
   - [Boss fights](Combat#boss-fights)
   - [Crawler attacks](Combat#crawler-attacks)

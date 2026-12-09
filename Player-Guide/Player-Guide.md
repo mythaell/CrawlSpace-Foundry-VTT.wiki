@@ -43,6 +43,12 @@ Skills, spells and weapons that match a compendium entry copy its properties. An
 
 A name typed in **Create Actor** before opening the builder is kept. The backgrounds you chose fill in the sheet's background fields.
 
+### Randomize everything
+
+**Randomize everything**, at the bottom of every step, makes a whole crawler at random and takes you straight to the recap: name, crawler number, backgrounds and their skills, combat choice, stats, story and starting gear. A random attack spell only comes with INT 4 or higher. Look it over, go **Back** to change anything, or click it again for another.
+
+![The recap after Randomize everything](images/Player-Guide/builder-randomize.png)
+
 ### Adding a race, class or background later
 
 On the sheet, the search button beside the **race** and **class** fields opens a selection window. It lists every race or class in the world and the Item compendiums, with a search box. **Preview** opens one read-only, and **Select** applies it, as a drop would. The button beside the field opens your current race or class.
@@ -271,9 +277,14 @@ A rest posts one card for the whole party, showing what each crawler got back.
 - It starts from the actor's portrait. **Choose image** picks another image from the world's files.
 - Drag the portrait, or use the arrow keys, to position it (Shift moves further). Scroll to zoom. **Fit creature** centers it again.
 - Pick the **ring** color, the **border** (classic, thin, thick or double), the **fill** behind the art, and the **ring size** of the PNG (256, 512 or 1024 px).
-- **Pop-out effects** let the art reach past the ring. They appear when the image has a plain background:
-  - **Auto-select** lifts the creature off that background.
+- **Background removal.** When the image has a plain background, the token maker cuts the creature out of it on its own; the checkerboard shows what is now transparent. Bestiary portraits come with their own cut-out.
+- **Pop-out effects** let the art reach past the ring:
+  - **Auto-select** lets the creature's top half (head, raised hands, weapons) reach past the ring, along with anything hanging down from it outside the ring, such as arms, claws and wings. Legs and bodies leaving the bottom of the ring stay inside it.
   - Switch the tool to **Reveal** or **Erase** and brush to adjust what pops out. The faint silhouette shows where the creature is.
+  - The brush has a **size** and a **softness**. **[** and **]** change the size, and holding **Alt** switches Reveal and Erase while you paint. **Undo** and **Redo** (Ctrl+Z, Ctrl+Shift+Z) step through your strokes.
+  - **Ctrl + scroll** zooms the view in to paint fine edges; hold Space or the middle mouse button and drag to look around. The **lock** keeps the artwork where it is, so plain scroll and drag move the view instead. **Larger view** makes the preview bigger.
+
+![The token maker with the background removed and Auto-select on](images/Player-Guide/token-maker-background.png)
 - **Use token** saves the PNG into the world and makes it the actor's token. Linked tokens already on scenes change too. A pop-out token is drawn larger than its square so the art can spill over. Opened from a token's own sheet, it changes only that token.
 - **Download PNG** saves the file to your computer instead. Players who can't upload files in this world only get this button.
 

@@ -351,6 +351,17 @@ A module's creature becomes a world actor, linked to its entry, the first time y
 
 Opened from an actor's sheet, the bestiary can set that actor's portrait or token picture from a card.
 
+**Import** on a card adds the creature to the Actors directory, in a Bestiary folder, linked to its entry. You can also drag its picture onto the scene.
+
+### Bestiary portraits and tokens
+
+With the CrawlSpace Bestiary module active, the Game Content compendium's mobs take the bestiary's portraits, and a token made from each by the token maker: the creature without its background on a light grey ring, its head, hands and weapons popping out over the top, and arms hanging down beside the ring.
+
+- It runs on its own the first time the bestiary is active in a world, and again after the content module or the bestiary updates.
+- A small window shows its progress. **Pause** carries on the next time the world loads; **Skip** stops it.
+- Mobs with their own portrait or token keep them.
+- **Make portraits and tokens** in the CrawlSpace settings runs it again.
+
 ## Encounter Tuner
 
 **Encounter Tuner** (GM, in the [CarlRPG group](#the-carlrpg-toolbar-group)) says how many mobs to use for a fight. Pick a threat (weak, moderate, strong or overwhelming) and the party size (the players' party by default). It shows the count, and a table for other party sizes. The count is the party size times the threat's share, rounded down, and never below one.

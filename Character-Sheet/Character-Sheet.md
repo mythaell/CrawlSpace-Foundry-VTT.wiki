@@ -65,6 +65,9 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
 - **Damage types by Rank.** A skill or spell's damage types can change at Rank 5, 10 and 15, or be several at once. Each type meets the target's resistances on its own (see [Damage types](Damage-Formulas#damage-types)).
 - **Inherent spells** are granted by an effect or by setting a spell's usage to **Inherent**. They cast without mana and show which item grants them.
 - **Damage effect skills** change attacks made with other skills. They appear as a tick-box option in that attack's roll dialog. They add their damage (and optionally their rank to hit), or multiply the attack's base dice or its total. One with a condition, such as the target's health being low enough, ticks itself when the condition is met and can't be ticked when it isn't. See [Damage effect skills](Damage-Formulas#damage-effect-skills).
+- **AI Favor.** A skill or spell with an AI Favor rating shows an **AI Favor** tag when its row is expanded. "(no Damage Effect)" means uses with a Damage Effect ticked don't count. The rating is set on the item sheet's details. See [AI Favor](Combat#ai-favor).
+
+  ![A spell row with its AI Favor tag](images/Character-Sheet/ai-favor-tag.png)
 - **Fill skill damage from compendium** copies damage formulas onto skills and spells that are missing them.
 
 ### Damage and healing formulas

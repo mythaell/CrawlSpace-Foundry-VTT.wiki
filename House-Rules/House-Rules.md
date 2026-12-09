@@ -58,34 +58,48 @@ The Game Content module comes with prices for the book's items.
 
 ### Merchants
 
-Any NPC can be a merchant. On the NPC's sheet, the GM uses the **Merchant** control in the header:
+Any NPC can be a merchant: the GM ticks **Merchant** in the NPC sheet's header. From then on it opens on the **Merchant sheet**, with its **Shop** tab first, then its Stat Block, Effects and Notes.
+
+The gear on the Shop tab opens **Merchant settings**:
+
+![Merchant settings](images/House-Rules/merchant-settings.png)
 
 | Setting | Choices |
 | --- | --- |
 | This NPC is a merchant | On to trade. |
+| Bopca | Makes it a safe room's Bopca Protector (see [Bopca Protectors](#bopca-protectors)). |
 | Kind | **Specialty shop**: sells its goods at list price and buys them at half. **General store**: sells anything at 3× list and buys anything at a third. |
 | Trades in | For a specialty shop: weapons and ammo, armor and clothing, potions, scrolls and tomes, crafting, supplies. |
 | Purse floor | The merchant has 500 × Floor² gold a day for buying from crawlers. 0 uses the crawler's floor. |
+| Purse per day | A daily purse of your own instead. 0 uses 500 × Floor². |
 | Stock never runs out | For a shop that never sells out. |
 | Services | Safe room, lessons, repairs, appraisal (see [Services](#services)). |
 
-The merchant's items are its stock: drop items on its **Shop** window to stock it. Unpriced items get the Item Economy price.
+The merchant's items are its stock: drop items on its sheet to stock it. Unpriced items get the Item Economy price.
 
-**Open shop** in the sheet's header opens the Shop window. The GM's **Open shop for players** posts a card with a button that opens it for everyone.
+The megaphone on the Shop tab posts a card with a button that opens the shop for every player.
 
-### The Shop window
+### The Shop tab
 
-![A merchant's Shop window](images/House-Rules/shop.png)
+![A Bopca's Shop tab](images/House-Rules/bopca-shop.png)
 
-1. Shopping as: the crawler who is buying, and their gold
-2. The merchant's purse left today for buying
-3. Today's negotiation for this crawler (the **Negotiate** button, until it's used)
-4. Buy, Sell and Services tabs
-5. The price for this crawler, after any haggling
-
-- **Buy:** buying takes the gold and moves the item to the crawler. A limited stock goes down.
+- **Shopping as:** the crawler who is buying, and their gold. Beside it is the merchant's purse left today for buying.
+- **Negotiate:** today's negotiation for this crawler, until it's used.
+- **Buy, Sell and Services** tabs, and **Personal Space** for a Bopca. The search filters the list.
+- **Buy:** buying takes the gold and moves the item to the crawler. A limited stock goes down. The GM can change a row's stock and list price in place, and edit or remove it.
 - **Sell:** the crawler's items, each with the merchant's offer. Items the merchant won't take say why: not its trade, bound, not for sale, or worthless. Selling stops when the merchant's purse for the day runs out.
 - Trades run on the GM's client, so a GM has to be online.
+
+**Carried goods.** When stock is added, the merchant is marked as carrying a random 10–20% of its physical goods (at least one item). Those are on its person and can be looted. The Stat Block tab lists only them, plus anything that isn't for sale. The GM's sack icon on a Buy row marks or unmarks it as carried.
+
+### Bopca Protectors
+
+A **Bopca** keeps a safe room. It sells food and drink, rents rooms (the safe room services), and from the fourth floor sells Personal Spaces, their Levels and upgrades.
+
+- **Bopca** in Merchant settings turns it on and sets up its stock. The dice beside **Name** roll a Bopca name, and the dice beside **Safe room restaurant** roll a restaurant, with its food and vibe, from the **Safe Room Tables** compendium (250 of each).
+- Its food and drink follow the restaurant: a sushi place serves sushi. **Add the Bopca's stock** stocks the menu for the restaurant in the settings, and swaps out the old menu if you changed restaurant. Items you stocked by hand stay.
+- **Personal Space** tab: every Personal Space, Level and upgrade, straight from the Personal Space Upgrades compendium. Entries above the shopper's floor are hidden, and those they can't buy yet say why. The GM can change an entry's price for this Bopca. Personal Spaces must be on in the Homebrew settings.
+- Negotiating with a Bopca only brings its prices down: 10% a success level, up to 25%. A failure leaves them as they are.
 
 ### Negotiation
 
