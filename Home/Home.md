@@ -73,6 +73,17 @@ The system uses Foundry's own tools wherever they work the same way:
 
 CrawlSpace adds to them where its rules differ. For example, "next turn" moves through the five phases instead of initiative order.
 
+## License
+
+CrawlSpace and CrawlSpace Atlas are under the **CrawlSpace Community License**, a free-use, source-available license:
+
+- **Free to use** for yourself, your group and your community, including Game Masters who run paid games. Charge for your game, not for CrawlSpace.
+- **Change it for your own use**, and send contributions to the [CrawlSpace repository](https://github.com/mythaell/CrawlSpace-Foundry-VTT).
+- **Not allowed without permission:** redistributing it outside the official releases, using it in a commercial product or service, or selling or sharing modified versions.
+- **Commercial use** needs a separate license: open an issue in the repository to ask.
+
+It covers our own work only, not the game, books or community homebrew it supports. Read the full [LICENSE](https://github.com/mythaell/CrawlSpace-Foundry-VTT/blob/main/LICENSE).
+
 ## Credits
 
 Homebrew content in the system comes from the community. Thank you to:

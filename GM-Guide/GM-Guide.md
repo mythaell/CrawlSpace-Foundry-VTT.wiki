@@ -305,6 +305,7 @@ The **Compendium Browser** searches every compendium you can see. Open it with t
   Prices show only to users who can see item values.
 - Click a row to open its sheet, or drag it onto a sheet or the canvas. When the browser was opened from a window, each row has an **Add** button that adds it there.
 - The Race, Class and Background **Browse** buttons on a crawler's sheet open it filtered to that type. Adding one applies it as if you had dropped it on the sheet.
+- In [Atlas journals](Atlas-Journals), the **Browse** buttons on mob, boss, NPC, trap, item, reward and achievement lists open it on the matching tab. Adding an entry puts it on that list.
 - From a macro: `game.crawlspace.openCompendiumBrowser(tab, preset)`.
 
 ## Mobs, bosses and NPCs

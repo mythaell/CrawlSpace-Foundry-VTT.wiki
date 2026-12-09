@@ -34,7 +34,7 @@ In a journal, a page reads like an adventure write-up. Linked mobs, NPCs, traps 
 Editing a page opens tabs of fields. **Linked lists** take documents in three ways:
 
 - drop a document on the list;
-- **Browse** the world and the compendiums;
+- **Browse**: mob, boss, NPC, trap, item, reward and achievement lists open the [Compendium Browser](GM-Guide#compendium-browser) on the matching tab, where each row's **Add** button puts it on the list. Other lists browse the world and the compendiums;
 - or add a **Custom** entry with only a name.
 
 Each list only takes the right kind of document. For example, the Mobs list takes mobs, and the Neighborhoods list takes neighborhood journals.

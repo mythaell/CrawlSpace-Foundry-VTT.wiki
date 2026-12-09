@@ -99,6 +99,8 @@ The tool strip on the left folds out to show each tool's name and key; it rememb
 | Landmark | K | Draw a safe room, guild or stairs. |
 | Lights | L | Fill a zone with Foundry lights. |
 
+**Drawing zones inside zones:** with the Zone, Trap or Landmark tool, dragging inside a zone draws a new one there, even when that zone is selected. Click a zone to select it, then drag its corners to reshape it, or **Alt-drag** it to move it. The Select tool moves zones too.
+
 **Drawing aids:**
 
 - **Snap** (S) to wall ends, middles and lines, corridor points, and lines carried from a corner.

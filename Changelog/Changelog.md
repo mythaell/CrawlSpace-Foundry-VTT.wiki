@@ -1,5 +1,11 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.37 (2026-12-09)
+- **New license**: CrawlSpace is now under the **CrawlSpace Community License**, a free-use, source-available license, for the whole codebase. It's still free for you, your group and your community, including Game Masters who run paid games. You may change it for your own use and send contributions. Redistributing it, using it in a commercial product, and selling or sharing modified versions need permission. See [License](Home#license).
+- Earlier versions are no longer offered for download.
+- In Atlas journals, the **Browse** button on mob, boss, NPC, trap, item, reward and achievement lists opens the [Compendium Browser](GM-Guide#compendium-browser) on the matching tab. Its **Add** button puts the entry on the list.
+- Linked entries in the Add Quarter window, the Neighborhood Builder and the borough, city, province, country and floor journals are easier to read.
+
 ## 0.9.9.36 (2026-12-08)
 - **Action economy tracker**: each combatant's Actions, Interrupts, Steps and Moves are counted every round. The movement ruler shows yellow for a Step, green for a Move, and red for movement that can't be afforded. Nothing is blocked. See [Actions and movement](Combat#actions-and-movement).
 - **Size rule**: attacks against a target 4 or more size classes larger roll with Advantage, and against one 4 or more smaller with Disadvantage. Mob attacks move the Difficulty by 5 instead. A big attacker's Disadvantaged melee hit adds its size to the damage. The number of classes is a setting. See [Size](Combat#size).
@@ -219,6 +225,11 @@ First release:
 - Importing CrawlSpace account exports and party backups.
 
 ## CrawlSpace Atlas
+
+### 0.4.22 (2026-12-09)
+- Under the **CrawlSpace Community License**, like the system. See [License](Home#license).
+- Dragging inside a zone with the Zone, Trap or Landmark tool draws a new zone there instead of moving the old one. Alt-drag a selected zone to move it, or move it with Select. See [The Atlas editor](CrawlSpace-Atlas#the-atlas-editor).
+- The Rooms panel keeps its place when you edit a room's description, instead of jumping back to the top.
 
 ### 0.4.21 (2026-12-08)
 - **Rooms panel** in the editor: numbered rooms, each with a type, a description and its contents. A GM-only Room Key page goes in the neighborhood journal. See [Rooms](CrawlSpace-Atlas#rooms).
