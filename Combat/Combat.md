@@ -33,6 +33,14 @@ The tracker shows a strip of the five phases.
 - a crawler, once it has answered every attack on it;
 - a mob in Mob Actions Resolution, once all its damage is rolled. An attack that every target avoided needs no damage roll.
 
+## Surprise Round
+
+When the crawlers catch the mobs unaware, the GM clicks **Surprise Round** in the combat tracker before the first round. The Surprise Round:
+
+- goes straight to the Crawler Action Phase and then Clean Up, skipping the mob and Reaction phases;
+- gives each crawler (and follower) one Action, and the mobs none;
+- shows as "Surprise Round" in the tracker. The round after it is round 1.
+
 ## Mob declarations
 
 In the Mob Action Declaration phase the GM clicks **Declare mob attack** in the combat tracker, or an attack's **Attack** button on a mob or boss sheet. With crawlers targeted, the sheet button declares the attack against them straight away; with none targeted, it opens the same dialog with that mob and attack already chosen. Outside combat, or for NPCs, pets, mounts and minions, the **Attack** button rolls the attack instead.
@@ -103,6 +111,39 @@ The **action economy tracker** counts each combatant's Actions, Interrupts, Step
 Settings: **Action economy tracker** (World, on), **Step and Move ruler colours** (each user, on) and **Warn when out of Actions** (World, off).
 
 A mob that loses a stat modifier (such as DEX from Woozy) loses it from its Evade and its attacks' to hit.
+
+## Evade results
+
+How well an Evade goes changes more than hit or miss:
+
+- **Major Fail:** the Floor is added to the damage, and the crawler gets a **Minor Injury** after combat.
+- **Critical Fail:** the damage is doubled, and the crawler gets a **Major Injury** after combat.
+- **Amazing or Critical Success:** the crawler has Advantage on their next Attack against that mob.
+
+When combat ends, a card lists the injuries from failed Evades, who gets first pick of each kill's loot, and the conditions that ended with the fight. A second Minor or Major Injury becomes a **Long-Term Injury**.
+
+Damage from debuffs (burning, poison and so on) ignores DR but still meets resistances and immunities. When a debuff's damage would drop a crawler to 0%, they get a **Con save** against 10 + Floor; on a success the debuff ends and the damage is avoided.
+
+## Helping each other
+
+| Help | When | How |
+| --- | --- | --- |
+| **Intervene** | Combat, after a failed roll | Spend an Interrupt to roll 1d6 and add it to an ally's d20 Check. The button shows on the card only when the die could still turn the Fail into a Success, never for a Stat Check or a Natural 1. It also works on a declaration's failed Evade. |
+| **Catch** | Combat, on a mob's declaration | Spend an Interrupt to take the hit in an ally's place. You Tank it. |
+| **Taunt** | Combat, on a mob's declaration | Spend an Interrupt and roll INT against the mob's INT Difficulty. On a success the attack turns on you, and you can still Evade. |
+| **Call a Play** | Combat, before the roll | An action from the Actions compendium: target one ally and roll 2d6 keep highest. It's added to their next Check, and if the Check succeeds without it, it goes to the damage instead. |
+| **Help** | Outside combat, before the roll | Target one ally and pick the skill. With Ranks in it you add 1d6, without 1d2. It's added to their next check with that skill. Party Checks don't take Help. |
+
+Select your own token before you click, so the system knows who is helping. A fail by 1 or 2 shows as a **Near Miss**.
+
+## PvP mode
+
+For fights between crawlers, the GM turns on **PvP mode** from the CarlRPG controls. While it's on:
+
+- every crawler in the fight rolls initiative (d20 + DEX) each round, shown on the tracker, and they act in that order, highest first. Equal totals act at the same time;
+- with no mobs in the fight, rounds skip the mob and Reaction phases;
+- each crawler has one Action a round plus an Evade;
+- a crawler attacked by another crawler Evades against the attack's total, from the **Evade** button on the attack card.
 
 ## AI Favor
 

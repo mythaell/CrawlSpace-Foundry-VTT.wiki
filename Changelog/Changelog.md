@@ -1,5 +1,20 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.39 (2026-12-09)
+- **Surprise Round**: the combat tracker's **Surprise Round** button gives crawlers who caught the mobs unaware a round of their own before round 1, with one Action each, straight to the Crawler Action Phase. The mobs don't act. See [Surprise Round](Combat#surprise-round).
+- **Helping in combat**: **Intervene** adds 1d6 to an ally's failed roll for an Interrupt, when it could still turn the Fail into a Success. **Catch** and **Taunt** take an attack meant for an ally. **Call a Play** gives an ally a bonus for their next Check, which goes to the damage if they didn't need it. Outside combat, **Help** adds 1d6 (1d2 without Ranks) before a check. See [Helping each other](Combat#helping-each-other).
+- **Evade results**: a Major Fail Evade adds the Floor to the damage and a Critical Fail doubles it, each leaving an Injury after combat. An Amazing or Critical Evade gives Advantage on the next Attack against that mob. A second Minor or Major Injury becomes Long-Term. See [Evade results](Combat#evade-results).
+- **Debuff damage** ignores DR, and a debuff that would drop a crawler to 0% allows a Con save against 10 + Floor.
+- **PvP mode** (CarlRPG controls): crawler-against-crawler fights with initiative each round (d20 + DEX), one Action plus an Evade, and Evades rolled against the attack's total. See [PvP mode](Combat#pvp-mode).
+- **Table Tools** (CarlRPG controls, GM): call for a check from the party, including **Party Checks** and **Escalating Checks**; falling damage; travel pace and hours; and level awards for Boss kills, crawler kills and quests. See [Table Tools](GM-Guide#table-tools).
+- **Standard buffs** beside the debuffs on the token HUD and in the Buffs & Conditions compendium, each Internal or External, with a warning past the **Rule of Three**. See [Standard buffs](Effects-and-Rules#standard-buffs).
+- **Die Size** rule: an effect can raise or lower the dice on damage, healing, Intervene, Call a Play, Help, a named skill, spell or weapon, or only the item it's on. See [Die Size](Effects-and-Rules#die-size).
+- More Core Rulebook rules: Near Misses, no retry after a Major or Critical Fail, Potion Sickness, Ranged attacks within 5 ft at Disadvantage, Hide in Shadows makes you Invisible, Burned and Held have Extinguish and Escape buttons, First Aid heals more on better successes and stops Blood Trail, the lifting limit (STR × 15 lb), tomes of unknown Rank, and Ranks past 15 working from the Sixth Floor.
+- **Hide Difficulties from players** (setting, on by default): players see results and Near Misses but not the Difficulty.
+- Items added from the Compendium Browser or dropped on a sheet join a matching stack (potions, ammo, materials, loot, empty loot boxes) instead of becoming a new item.
+- Escape Artist and Escape Plan no longer have each other's descriptions and upgrades.
+- Chat card target names stay on one line, and the combat tracker's phase buttons wrap instead of being cut off.
+
 ## 0.9.9.38 (2026-12-09)
 - **AI Favor**: skills and spells have an **AI Favor** rating (shown on their sheet rows and set on the item sheet). A crawler who uses one in more than half the rounds of a combat of 3 rounds or more earns its AI Favor when the combat ends. A crawler can spend AI Favor to **reroll** a d20 roll (right-click the chat card) or to buy an **extra Action** in a round. Chosen Humans gain AI Favor when they level up. See [AI Favor](Combat#ai-favor).
 - **Merchant sheet**: a merchant NPC now opens on its own sheet with the shop first, replacing the Shop window. The gear opens **Merchant settings**, and a merchant can carry a few of its goods as loot. See [Merchants](House-Rules#merchants).

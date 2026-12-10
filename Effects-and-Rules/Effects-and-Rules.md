@@ -266,6 +266,31 @@ Added on top of the base Rank. The total can't go past the Rank cap (15, or 20 w
 }
 ```
 
+#### Die Size
+
+| Field | Meaning |
+| --- | --- |
+| Rolls | What it changes, separated by commas: **This item**, **Damage**, **Healing**, **Intervene**, **Call a Play**, **Help**, **All**, or a skill, spell or weapon by name. |
+| Die size | Up or down 1 to 3 sizes, or set to a size. |
+
+Dice move along d2, d4, d6, d8, d10, d12, d20 and stop at the ends. Every die in the roll changes. With several rules on one roll, the largest set size wins and then the steps add. **This item** changes only rolls made with the item the rule is on, such as one weapon's damage.
+
+```json
+{
+  "key": "Call a Play",
+  "type": "crawlspace.dieSize",
+  "value": "d8"
+}
+```
+
+```json
+{
+  "key": "This item",
+  "type": "crawlspace.dieSize",
+  "value": "+1"
+}
+```
+
 #### Base Skill Rank / Base Spell Rank
 
 | Field | Meaning |
@@ -1052,6 +1077,15 @@ Some standard debuffs carry rule elements of their own. They are added when the 
 | Woozy | Modifier Loss: DEX, for attacks and Evade. |
 
 Mobs don't roll, so a mob's conditions that end on its next check or next action end when it declares an attack.
+
+### Standard buffs
+
+The standard buffs sit beside the debuffs on the token HUD's status list and in the Game Content **Buffs & Conditions** compendium. Each is **Internal** (always working) or **External** (it fires when something triggers it, and the player chooses whether to use it). More than three External Buffs at once breaks the **Rule of Three**, and the system warns.
+
+- **Damage Reflection** asks on a card, after the crawler loses slots to an attacker, whether to make the attacker lose 1 slot. It needs as many slots as it has stacks.
+- **Resistances & Immunities** asks for the damage types it covers and renames itself to match, such as *Resistance (Fire)*.
+- **Sticky Feet** lasts DEX minutes.
+- **Safe Fall** prevents falling damage.
 
 ### Rules built into compendium buffs
 
