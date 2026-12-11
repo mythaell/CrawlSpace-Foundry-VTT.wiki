@@ -30,6 +30,8 @@
   - [The Atlas tools](CrawlSpace-Atlas#the-atlas-tools)
   - [New Neighborhood](CrawlSpace-Atlas#new-neighborhood)
   - [The Atlas editor](CrawlSpace-Atlas#the-atlas-editor)
+  - [Adopting your own maps](CrawlSpace-Atlas#adopting-your-own-maps)
+  - [Rooms](CrawlSpace-Atlas#rooms)
   - [Zones and traps](CrawlSpace-Atlas#zones-and-traps)
   - [Linking a neighborhood journal](CrawlSpace-Atlas#linking-a-neighborhood-journal)
   - [The minimap](CrawlSpace-Atlas#the-minimap)

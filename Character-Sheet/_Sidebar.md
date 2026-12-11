@@ -7,6 +7,7 @@
 **Playing**
 - [Player Guide](Player-Guide)
 - [**Character Sheet**](Character-Sheet)
+  - [Sorting tables](Character-Sheet#sorting-tables)
   - [Sidebar](Character-Sheet#sidebar)
   - [Skills and Spells](Character-Sheet#skills-and-spells)
   - [Attacks](Character-Sheet#attacks)

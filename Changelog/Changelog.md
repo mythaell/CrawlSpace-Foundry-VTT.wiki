@@ -1,5 +1,14 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.40 (2026-12-11)
+- **Multiple parties**: every party now has its own crawler frames, party screen and party chat. Players see only their own party's. The GM switches the party shown with the switch in the crawler frames' header. See [Parties](GM-Guide#parties).
+- **Viewers**: in the Parties window, a player with no character (a stream's audience, say) can watch a party. They see its crawler frames, its party chat and what its crawlers see on the canvas, with no rights to their sheets. **Viewers see private chats** (off by default) also lets them read the party's other chats. See [Viewers](GM-Guide#viewers).
+- **Sorting sheet tables**: click a column header on a sheet's tables to sort A–Z, again for Z–A, and again for your own order. Drag rows to set your own order; dragging in a sorted table keeps the order shown. See [Sorting tables](Character-Sheet#sorting-tables).
+- **Shift+Space** opens the [Compendium Browser](GM-Guide#compendium-browser). Change the key under Configure Controls.
+- The Compendium sidebar's search matches parts of words, as the Compendium Browser does.
+- The Bestiary lists a mob printed twice in the books once, using the entry with art. A mob imported from the compendium shows the entry's art instead of a placeholder. Update the CrawlSpace Bestiary module to 1.3.3 as well.
+- A player with no character no longer sees every chat in the Chat Log.
+
 ## 0.9.9.39 (2026-12-09)
 - **Surprise Round**: the combat tracker's **Surprise Round** button gives crawlers who caught the mobs unaware a round of their own before round 1, with one Action each, straight to the Crawler Action Phase. The mobs don't act. See [Surprise Round](Combat#surprise-round).
 - **Helping in combat**: **Intervene** adds 1d6 to an ally's failed roll for an Interrupt, when it could still turn the Fail into a Success. **Catch** and **Taunt** take an attack meant for an ally. **Call a Play** gives an ally a bonus for their next Check, which goes to the damage if they didn't need it. Outside combat, **Help** adds 1d6 (1d2 without Ranks) before a check. See [Helping each other](Combat#helping-each-other).

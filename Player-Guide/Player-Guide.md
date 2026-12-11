@@ -294,7 +294,7 @@ A rest posts one card for the whole party, showing what each crawler got back.
 
 ## Crawler frames
 
-Every player sees the whole party's crawler frames beside the scene list: health, mana, defenses, effects and followers. Skulls and stars beside a name count that crawler's kills. Click a name to open the sheet, if you can see it. Each player can turn the skulls and stars, and the player names, off in the system settings.
+Every player sees their own party's crawler frames beside the scene list: health, mana, defenses, effects and followers. Skulls and stars beside a name count that crawler's kills. Click a name to open the sheet, if you can see it. Each player can turn the skulls and stars, and the player names, off in the system settings.
 
 ## The minimap
 

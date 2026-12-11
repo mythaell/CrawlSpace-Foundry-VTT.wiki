@@ -21,6 +21,10 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
 16. Biography tab
 
 
+## Sorting tables
+
+Click a column header on a sheet's tables (skills, spells, inventory, abilities and the like) to sort by that column A–Z. Click again for Z–A, and again for your own order. The mark, hotlist, add and browse columns don't sort. Drag rows to set your own order. Dragging a row while a table is sorted keeps the order shown, so you can sort first and then adjust. Each table remembers its sort for you.
+
 ## Sidebar
 
 - **Stats:** each stat shows its unenhanced score, its enhanced score after effects, and its modifier. Click one to roll a check. Overrides live under **Calculations and overrides**.

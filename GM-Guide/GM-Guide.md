@@ -1,7 +1,7 @@
 
 ## Parties
 
-**The players' party** is the one with crawler frames. Right-click a crawler in the Actors sidebar and choose **Add to Party** or **Remove from Party**. Members have a small party icon next to their name.
+**The players' party** is the main one. Right-click a crawler in the Actors sidebar and choose **Add to Party** or **Remove from Party**. Members have a small party icon next to their name.
 
 Until you add anyone, the party is guessed:
 
@@ -12,10 +12,17 @@ Anyone you removed is left out.
 
 The party is also who **Party Upkeep**, **Auto-loot** and **Time & Timers** act on by default, and who the [party screen](Party-Screen) shows.
 
-**Other parties** are rival or NPC crawler groups. They are only a name and their crawlers, and have no frames. They group crawlers on the [boss battle splash](Boss-Battles).
+**Other parties** are rival crawler groups, or groups of players in the same world. Each party has its own crawler frames, [party screen](Party-Screen) and party chat. Players see only the party their character is in. They also stand with their party on the [boss battle splash](Boss-Battles).
 
 - **Parties window:** the group icon in the crawler frames' header (GM only). Name the players' party (unnamed, it shows as *Crawlers*), add, rename or remove other parties, and see who is **Solo**. Removing a party makes its crawlers Solo.
 - **Choose Party…** in a crawler's right-click menu puts it in a party.
+- **Party shown:** the switch in the crawler frames' header picks which party's frames, party screen and party chat you see. Only you see it.
+
+### Viewers
+
+A **viewer**, such as a stream's audience, watches a party without a character in it. In the Parties window's **Viewers** section, pick the party each player watches. A viewer sees that party's crawler frames, its party chat and quest chats, and what its crawlers see on the canvas, including the party's explored fog. They get no rights to the crawlers' sheets. Give a viewer no character of their own.
+
+**Viewers see private chats** (off by default) also lets viewers read the chats their party's crawlers have with each other and with NPCs, as the GM can.
 
 **Crawler mobs.** Tick **Crawler** on a mob's sheet for a GM-run crawler kept on the simpler mob sheet. It can join parties and stands with its party on the boss battle splash. It joins the players' party only when you add it.
 
@@ -304,7 +311,7 @@ Prepared boxes, and contents you choose yourself, are unchanged.
 
 ## Compendium Browser
 
-The **Compendium Browser** searches every compendium you can see. Open it with the button in the Compendium sidebar, or with any **Add from database** or search button on a sheet. It opens on the matching tab, already filtered. Drop zones that had no button, such as loot box contents, achievement rewards, recipe ingredients, Awards and the Shop, now have one.
+The **Compendium Browser** searches every compendium you can see. Open it with the button in the Compendium sidebar, with **Shift+Space** (change it under Configure Controls), or with any **Add from database** or search button on a sheet. It opens on the matching tab, already filtered. Drop zones that had no button, such as loot box contents, achievement rewards, recipe ingredients, Awards and the Shop, now have one.
 
 - **Tabs**: Skills, Spells, Items, Loot Boxes, Abilities & Actions, Races & Classes, Achievements, Bestiary, Pets & Mounts, Traps, Effects and Conditions.
 - **Filters**:
@@ -320,6 +327,8 @@ The **Compendium Browser** searches every compendium you can see. Open it with t
 - The Race, Class and Background **Browse** buttons on a crawler's sheet open it filtered to that type. Adding one applies it as if you had dropped it on the sheet.
 - In [Atlas journals](Atlas-Journals), the **Browse** buttons on mob, boss, NPC, trap, item, reward and achievement lists open it on the matching tab. Adding an entry puts it on that list.
 - From a macro: `game.crawlspace.openCompendiumBrowser(tab, preset)`.
+
+The Compendium sidebar's own search also matches parts of words, as the browser does.
 
 ## Mobs, bosses and NPCs
 
@@ -363,6 +372,8 @@ Each card shows its stat block on demand. From a card you can:
 A module's creature becomes a world actor, linked to its entry, the first time you edit it. A mob from a game compendium shows once while it is unchanged. Once you change it, your copy is listed as homebrew beside the original.
 
 Opened from an actor's sheet, the bestiary can set that actor's portrait or token picture from a card.
+
+A mob the books print twice is listed once, using the entry with art. A mob imported from a compendium that only has a placeholder portrait shows the entry's art.
 
 **Import** on a card adds the creature to the Actors directory, in a Bestiary folder, linked to its entry. You can also drag its picture onto the scene.
 
@@ -473,7 +484,7 @@ The [Chat Log](Player-Guide#chat-log) is the characters' messenger. As GM:
 - **All chats (GM)** under **Chatting as** shows every chat. You can reply as any character in a chat.
 - Dungeon staff and gods can message anyone without bumping fists first.
 - **New quest chat** starts a chat for a quest (pick parties, single crawlers or both). Close it to hide it from the crawlers, and open it again later.
-- Each party gets its own chat.
+- Each party gets its own chat, which only its players and [viewers](#viewers) see.
 - A GM has to be online for players to bump fists.
 - Action items can use the **Bump fists** behavior, so a homebrew action can add contacts too.
 

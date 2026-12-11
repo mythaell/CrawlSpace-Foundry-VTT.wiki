@@ -2,6 +2,7 @@
   - [Start here](Home#start-here)
   - [Rounding](Home#rounding)
   - [Where Foundry does it already](Home#where-foundry-does-it-already)
+  - [License](Home#license)
   - [Credits](Home#credits)
 
 **Getting started**

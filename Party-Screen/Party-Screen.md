@@ -1,5 +1,5 @@
 
-The **party screen** is a larger look at the players' party. Everyone can open it:
+The **party screen** is a larger look at your own party (the GM sees the party chosen in the crawler frames' header). Everyone can open it:
 
 - the **Party Screen** button in the [CarlRPG toolbar group](GM-Guide#the-carlrpg-toolbar-group);
 - the button in the crawler frames' header;

@@ -5,6 +5,7 @@
 - [**Importing from CrawlSpace**](Importing-from-CrawlSpace)
   - [Images](Importing-from-CrawlSpace#images)
   - [Where things go](Importing-from-CrawlSpace#where-things-go)
+  - [How entries are matched](Importing-from-CrawlSpace#how-entries-are-matched)
   - [Importing again](Importing-from-CrawlSpace#importing-again)
   - [Importing homebrew](Importing-from-CrawlSpace#importing-homebrew)
   - [Getting the files](Importing-from-CrawlSpace#getting-the-files)
