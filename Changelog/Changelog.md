@@ -1,5 +1,13 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.41 (2026-12-12)
+- **Potion limit**: the crawler's Inventory tab counts the skill potions and stat potions they've drunk, two of each. A third of either kind asks the GM to Allow or Refuse; refused, the potion isn't drunk. Earth Hobby Potions never count. Turn it off with the **Potion limit** setting. See [Skill and stat potions](Character-Sheet#skill-and-stat-potions).
+- **Skill and stat potions raise what they name**: a new skill potion asks which skill it raises: one skill, a choice of several when drunk, any skill chosen when drunk, a random skill, or a random skill the crawler already has. A stat potion asks for its stat. Drinking one raises the Rank (up to 15) or the stat, and a crawler without the skill learns it. A potion set to one skill or stat is named after it: "+2 Skill Potion of Lockpicking".
+- **Mob attack animations**: with Automated Animations, a mob's attacks play by name as weapons do. Each attack row on the mob sheet has a button to set its own animation. The animation plays when the GM rolls the attack's damage, as a miss on the crawlers who avoided it. See [Animations](Automation#animations).
+- **Monk's Little Details**: with its labelled token HUD, status names wrap to two lines instead of being cut off, the panel holds every status, Foundry's white icons stay visible, and **Clear All** works. See [Monk's Little Details](GM-Guide#monks-little-details).
+- The content pack's "+1 Skill Potion" is a consumable, so **Use** drinks it. Update the CrawlSpace Content module as well.
+- Potion Sickness has an icon.
+
 ## 0.9.9.40 (2026-12-11)
 - **Multiple parties**: every party now has its own crawler frames, party screen and party chat. Players see only their own party's. The GM switches the party shown with the switch in the crawler frames' header. See [Parties](GM-Guide#parties).
 - **Viewers**: in the Parties window, a player with no character (a stream's audience, say) can watch a party. They see its crawler frames, its party chat and what its crawlers see on the canvas, with no rights to their sheets. **Viewers see private chats** (off by default) also lets them read the party's other chats. See [Viewers](GM-Guide#viewers).

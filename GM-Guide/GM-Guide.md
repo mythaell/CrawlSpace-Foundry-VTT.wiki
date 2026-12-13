@@ -503,6 +503,10 @@ To hand out a debuff or buff:
 - drag it from an item card or sheet onto a token;
 - or use the crosshair button on an item card to apply it to your targets.
 
+### Monk's Little Details
+
+The **Monk's Little Details** module can label the token HUD's status list. Turn on its **Alter the Token HUD status effects** setting (world, reloads). CrawlSpace fits the labelled panel to its statuses: names wrap to two lines, so the Long-Term injuries read in full, and the panel grows to hold every status. Its **Clear all** button removes every status from the token's actor. Leave its **Add extra statuses** setting off: those are D&D conditions CrawlSpace's rules don't use.
+
 For a custom buff or debuff, make a **Condition** item. Its effect holds the rules and takes the item's name, picture, duration and stacks. Dropping it on an actor or token gives the condition, not the item.
 
 ## To Do list
@@ -583,6 +587,7 @@ The system settings are grouped into boxes:
 | Other Settings | Action HUD | Each user | On |
 | Other Settings | Torch orb follows its caster | Each user | On |
 | Other Settings | Automated Animations defaults | World | On |
+| Other Settings | Potion limit | World | On |
 
 What the newer ones do:
 
@@ -594,6 +599,7 @@ What the newer ones do:
 | Tooltip delay | How long the cursor rests on something before its tooltip shows. Tooltips hide a quarter second after you move away. Foundry's own default is 500. |
 | Action HUD | Shows the floating action bar with the hotlist and the Attacks, Actions and Interrupts tables. See [Player Guide](Player-Guide#action-hud). |
 | Automated Animations defaults | With the Automated Animations module, adds animations for CrawlSpace's weapons, attack skills and spells. See [Automation](Automation#animations). |
+| Potion limit | Counts the skill and stat potions each crawler drinks, two of each, and asks the GM before a third. See [Character Sheet](Character-Sheet#skill-and-stat-potions). |
 
 ### Homebrew settings
 

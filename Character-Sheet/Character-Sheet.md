@@ -146,6 +146,23 @@ With **Determine Value** at rank 1 or more, a **By value** button sorts the inve
 
 Gear that belongs to a **gear set** says so on its sheet, with the set's bonuses and how many pieces you have on. See [[Gear Sets]].
 
+### Skill and stat potions
+
+A crawler may drink two skill potions and two stat potions over the crawl. The Inventory tab counts each: it turns orange when full and red past the limit. Drinking a third of either kind asks the GM to **Allow** or **Refuse**; refused, or with no GM online, the potion isn't drunk. The **Potion limit** setting turns the counters and the question off.
+
+A consumable's **Counts toward potion limit** field says which kind it is. **Auto** goes by the name: skill potions by theirs, and names such as "Strength Potion" or "Potion of +1 DEX" as stat potions. Earth Hobby Potions never count.
+
+When a skill potion is made, imported into the world or added to a sheet, it asks which skill it raises:
+
+- **The listed skills**: one skill, or several (Ctrl-click) to choose from when it's drunk.
+- **Chosen when drunk**: any skill.
+- **Random**: any skill, picked when drunk.
+- **Random from the crawler's own**: one of the skills already on the sheet.
+
+A stat potion asks for its stat. A name that already says it ("Potion of +2 Lockpicking", "Strength Potion") fills it in without asking. The item sheet has the same choices, and an **Amount** to override the "+N" in the name.
+
+Drinking one raises the skill's Rank by the potion's amount, up to 15 (a Max potion makes it 15), or adds it to the stat. A crawler without the skill learns it at that Rank. Closing the skill choice leaves the potion undrunk. A potion set to one skill or stat is named after it: "+2 Skill Potion of Lockpicking".
+
 ## Abilities
 
 This tab lists:
