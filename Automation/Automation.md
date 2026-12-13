@@ -17,7 +17,7 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | Hit or miss per target, with Evade, Advantage and to hit counted | An attack card | — | [Combat](Combat#crawler-attacks) |
 | Damage goes through shields, Shield Block, DR, damage types, resistances and immunities, then removes health slots | **Apply ×½ / ×1 / ×2** | Click health slots by hand | [Combat](Combat#what-happens-when-damage-is-applied) |
 | A failed Shield Block wears the shield (1 DR on a Major Fail, 2 on a Critical Fail); a shield at 0 DR breaks | Shield Block | Repair it | [Combat](Combat#mob-declarations) |
-| Dying at 0, Dead and the tracker's defeated mark; kills counted for skulls, stars and daggers (the attacker's crawler, or a pet's or minion's master) | Damage applied | **Undo** on the card; the Kills window | [Combat](Combat#what-happens-when-damage-is-applied) |
+| Dying at 0, Dead and the tracker's defeated mark; kills counted for skulls and daggers (the attacker's crawler, or a pet's or minion's master) and stars (that crawler's whole party) | Damage applied | **Undo** on the card; the Kills window | [Combat](Combat#what-happens-when-damage-is-applied) |
 | **Undo** reverses the whole action: health, conditions, dying and dead, kills and the defeated mark | **Undo** on a damage or healing card | — | [Combat](Combat#what-happens-when-damage-is-applied) |
 | Healing above 0 clears Dead and Dying | Healing applied | — | [Damage Formulas](Damage-Formulas#healing) |
 | Clean Up damage, regeneration, duration ticks and expired effects | Clean Up phase | Remove the effect | [Combat](Combat#clean-up) |

@@ -78,7 +78,7 @@ Each kind of kill shows once, with **×N** for its count, most important first. 
 
 *Two Borough bosses, three Neighborhood bosses, a crawler and two hunters or tourists.*
 
-Kills count themselves. When damage from a crawler, or from its pet or minion, drops a boss, a hunter or tourist, or another crawler to 0 health, that crawler gets the mark. A crawler is counted when its health reaches 0, even though it dies later (Dying, then Clean Up). Each victim counts once, the damage card's **Undo** takes the count back, and damage applied with no attacker counts for nobody.
+Kills count themselves. When damage from a crawler, or from its pet or minion, drops a hunter or tourist, or another crawler, to 0 health, that crawler gets the mark. When it drops a boss, every crawler in that crawler's party gets the star (a Solo crawler gets it alone), and the boss's level card lists that party. A crawler is counted when its health reaches 0, even though it dies later (Dying, then Clean Up). Each victim counts once, the damage card's **Undo** takes the count back, and damage applied with no attacker counts for nobody.
 
 Change the counts by hand with **Kills** in the crawler sheet's sidebar. It opens a window with − and + beside each kind.
 
