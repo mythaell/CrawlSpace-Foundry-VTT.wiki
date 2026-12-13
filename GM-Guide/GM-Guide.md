@@ -133,8 +133,9 @@ A button whose feature is turned off in the settings is left out.
 
 1. A party, with check-all and remove buttons
 2. Drag crawlers or a folder of them here
-3. Rests (hover one to see how long it takes)
-4. Everything else Party Upkeep does, in the Character Management and Loot Management boxes
+3. Rest (hover a rest to see how long it takes)
+4. Character Management: loot boxes, advancement, grinding, stat points, levels and awards
+5. Loot Management (GM only)
 
 
 - Check the crawlers taking part. A party's heading has buttons to check or uncheck the whole party, and to take it off the list. Each crawler can be taken off the list too.
