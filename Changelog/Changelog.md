@@ -1,5 +1,9 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.42 (2026-12-12)
+- **Mob attack animations show misses**: crawlers who evade a mob's attack see it miss, and an attack every crawler avoided plays as soon as the last one answers, with no damage roll. A Shield Block or Blade Clap plays as a hit. A Catch or Taunt moves the animation to the crawler who took the attack. Crawlers' own attacks show their misses too. See [Animations](Automation#animations).
+- **Catch, Taunt and Intervene** find the helping crawler from the selected token, or from a player's character when its token isn't linked. A helper who isn't in the combat gets a warning saying so: add their token to the Combat Tracker.
+
 ## 0.9.9.41 (2026-12-12)
 - **Potion limit**: the crawler's Inventory tab counts the skill potions and stat potions they've drunk, two of each. A third of either kind asks the GM to Allow or Refuse; refused, the potion isn't drunk. Earth Hobby Potions never count. Turn it off with the **Potion limit** setting. See [Skill and stat potions](Character-Sheet#skill-and-stat-potions).
 - **Skill and stat potions raise what they name**: a new skill potion asks which skill it raises: one skill, a choice of several when drunk, any skill chosen when drunk, a random skill, or a random skill the crawler already has. A stat potion asks for its stat. Drinking one raises the Rank (up to 15) or the stat, and a crawler without the skill learns it. A potion set to one skill or stat is named after it: "+2 Skill Potion of Lockpicking".

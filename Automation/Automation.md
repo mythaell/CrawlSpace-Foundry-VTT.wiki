@@ -116,7 +116,7 @@ With the **Automated Animations** module (and the free **JB2A** animations) acti
 - Entries the world already has, or that you edit later, are never overwritten.
 - Animations play from the acting token at your targets, for attacks, skills, spells and consumables. Misses can show as misses.
 - Clockwork copies have their own explosion animation when they end.
-- Mob attacks play by name too, so a mob's "Bowie Knife" uses the Knife entry. Each attack row on the mob sheet has a biohazard button that opens the Automated Animations menu for that attack alone; its settings are kept on the mob. A declared attack plays when the GM rolls its damage, from the mob at every crawler it targeted, as a miss on those who avoided it.
+- Mob attacks play by name too, so a mob's "Bowie Knife" uses the Knife entry. Each attack row on the mob sheet has a biohazard button that opens the Automated Animations menu for that attack alone; its settings are kept on the mob. A declared attack plays once it's resolved: when the GM rolls its damage, or as soon as every crawler has avoided it. It plays at each crawler it ends up targeting (after any Catch or Taunt): a miss on those who evaded, a hit on the rest, Shield Blocks and Blade Claps included.
 
 Turn it off with **Automated Animations defaults** (world setting). Turning it back on adds back any entries you had deleted.
 
