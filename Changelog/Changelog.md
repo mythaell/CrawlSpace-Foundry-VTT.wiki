@@ -1,5 +1,11 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.43 (2026-12-12)
+- **Party Upkeep** groups its buttons into labelled boxes: **Rest**, **Character Management** and **Loot Management**. See [Party Upkeep](GM-Guide#party-upkeep).
+- **Open Loot Boxes** replaces Enter Safe Room. It opens the checked crawlers' sealed loot boxes and nothing else. Safe-room advancement is still in **Time & Timers**.
+- **End Session** is now **Skill Advancement (Mid-Floor)**. It works as before.
+- Various bug fixes.
+
 ## 0.9.9.42 (2026-12-12)
 - **Mob attack animations show misses**: crawlers who evade a mob's attack see it miss, and an attack every crawler avoided plays as soon as the last one answers, with no damage roll. A Shield Block or Blade Clap plays as a hit. A Catch or Taunt moves the animation to the crawler who took the attack. Crawlers' own attacks show their misses too. See [Animations](Automation#animations).
 - **Catch, Taunt and Intervene** find the helping crawler from the selected token, or from a player's character when its token isn't linked. A helper who isn't in the combat gets a warning saying so: add their token to the Combat Tracker.
