@@ -67,7 +67,7 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | Countdowns and the floor collapse count down | The clock moves | Edit or pause them | [GM Guide](GM-Guide#time-and-timers) |
 | Once-a-day uses reset (grinding, training rooms, meals, showers, the crafting boost) | Each new game day | — | [GM Guide](GM-Guide#time-and-timers) |
 | Rests restore health and mana, clear the debuffs that rests clear, and move the clock; one card for the party | A rest in Party Upkeep | **Automate upkeep** off: you are asked each time | [GM Guide](GM-Guide#party-upkeep) |
-| Advancement rolls (safe room, session, floor), Level Up and stat points | Party Upkeep | **Automate upkeep** | [GM Guide](GM-Guide#party-upkeep) |
+| Advancement rolls (mid-floor, end of floor; safe room from Time & Timers), Level Up and stat points | Party Upkeep | **Automate upkeep** | [GM Guide](GM-Guide#party-upkeep) |
 | Personal Space upgrades shorten rests, add slots, boost grinding and crafting | A member is **here now** | **Personal Spaces (homebrew by TallJustin)** | [Personal Spaces](Personal-Spaces) |
 | Player upkeep requests go to the GM to approve | A player asks | **Allow player upkeep without time skips** | [GM Guide](GM-Guide#party-upkeep) |
 | The crawlers-remaining message for a new floor | The party first reaches a floor with a count | The announcement switch in Leaderboard & Population | [GM Guide](GM-Guide#leaderboard-and-population) |

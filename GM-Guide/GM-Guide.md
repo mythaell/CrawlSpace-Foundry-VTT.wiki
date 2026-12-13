@@ -134,30 +134,31 @@ A button whose feature is turned off in the settings is left out.
 1. A party, with check-all and remove buttons
 2. Drag crawlers or a folder of them here
 3. Rests (hover one to see how long it takes)
-4. Everything else Party Upkeep does
+4. Everything else Party Upkeep does, in the Character Management and Loot Management boxes
 
 
 - Check the crawlers taking part. A party's heading has buttons to check or uncheck the whole party, and to take it off the list. Each crawler can be taken off the list too.
 - Drag crawlers, or a folder of them, from the Actors list to add them.
 - Hover a rest button to see how long it takes. [Personal Space](Personal-Spaces) upgrades can shorten a Long Rest; the clock then moves only as long as the slowest crawler resting needs.
 
-Then choose an activity:
+Then choose an activity. The buttons sit in three labelled boxes; players don't see Level Up, Crawler Awards or the Loot Management box.
 
-| Action | Does |
-| --- | --- |
-| Short Rest (2 h), Long Rest (8 h), Full Rest (30 h) | Restores health and mana, clears debuffs that rests clear, and advances the clock once for everyone. |
-| Hourly Recovery | Calm hourly recovery for a number of hours. |
-| Meditate | Only with the [Mana Recovery](House-Rules#mana-recovery) house rule: an INT check for mana, once an hour. |
-| Enter Safe Room | Safe-room advancement: each marked skill and spell rolls d20 against its rank. |
-| End Session | End-of-session advancement. |
-| End Floor | End-of-floor advancement and the next floor. |
-| Grinding | Productive hours, overtime and fatigue (see below). |
-| Assign Stat Points | Spends banked stat points (from floor 3). |
-| Level Up | Raises the level and banks stat points. |
-| Crawler Awards | AI Favor, popularity, achievements and loot boxes (see below). |
-| Time & Timers | The clock and countdowns. |
-| Auto-loot | Random loot box drops. |
-| Item Generator | Rolls an item for a tier and floor. |
+| Box | Action | Does |
+| --- | --- | --- |
+| Rest | Short Rest (2 h), Long Rest (8 h), Full Rest (30 h) | Restores health and mana, clears debuffs that rests clear, and advances the clock once for everyone. |
+| Rest | Hourly Recovery | Calm hourly recovery for a number of hours. |
+| Rest | Meditate | Only with the [Mana Recovery](House-Rules#mana-recovery) house rule: an INT check for mana, once an hour. |
+| Character Management | Open Loot Boxes | Opens every sealed loot box the checked crawlers hold. Nothing else changes. |
+| Character Management | Skill Advancement (Mid-Floor) | Each marked skill and spell rolls d20 against its rank; Rank 5 and up can't advance this way. |
+| Character Management | End Floor | End-of-floor advancement and the next floor. |
+| Character Management | Grinding | Productive hours, overtime and fatigue (see below). |
+| Character Management | Assign Stat Points | Spends banked stat points (from floor 3). |
+| Character Management | Level Up | Raises the level and banks stat points. |
+| Character Management | Crawler Awards | AI Favor, popularity, achievements and loot boxes (see below). |
+| Loot Management | Auto-loot | Random loot box drops. |
+| Loot Management | Item Generator | Rolls an item for a tier and floor. |
+
+Safe-room advancement is in **Time & Timers**: choose *Safe room advancement* as the activity.
 
 Advancement rolls show the modifiers that applied, such as race or class bonuses on end-of-floor checks. When untrained (Rank 0) skills are marked, you choose one to learn at Rank 1; the other untrained skills are removed.
 
