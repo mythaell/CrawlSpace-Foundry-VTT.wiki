@@ -215,7 +215,7 @@ Personal Space training rooms add their own hours to skills' grinding logs (see 
 
 ## Crawler Awards
 
-**Crawler Awards** opens from Party Upkeep, or for the killer's party when a boss falls. It does three things:
+**Crawler Awards** opens from Party Upkeep, or for the killer's party when a boss falls. One window can award several crawlers at once. It does three things:
 
 ![Crawler Awards](images/GM-Guide/crawler-awards.png)
 
@@ -226,7 +226,8 @@ Personal Space training rooms add their own hours to skills' grinding logs (see 
 5. Award
 
 
-- **AI Favor and Popularity.** Enter a total, or `+5` / `-2` to adjust.
+- **Crawlers.** The window lists the crawlers it opened for, their party and the players' party. Tick each crawler to award, or drop one from the Actors list onto the window. Every ticked crawler gets everything below.
+- **AI Favor and Popularity.** Enter a total, or `+5` / `-2` to adjust. With several crawlers, each one's own value changes.
 - **Achievements.** Award a premade achievement (drop one from a compendium) or write a custom one. The System AI announces it in chat. A crawler's achievements, on its Biography tab, show each one's reward beside its name.
   - **Linked rewards.** On an achievement item's sheet, drop items or loot boxes onto **Linked rewards** (or onto its Reward or Contains field). A crawler who receives the achievement receives them too, and undoing the award takes them back.
 - **Loot boxes.** Award a box in one of three ways:
@@ -236,7 +237,12 @@ Personal Space training rooms add their own hours to skills' grinding logs (see 
 
   You can link the achievement's reward to the box. On floors 2 to 18 the box can include Gold.
 
-The award card has **Undo award**. It works until the box is opened.
+  With two or more crawlers ticked, choose **Same box for everyone** (each gets a copy of one box) or **A different box for each**. A different box for each means:
+  - **Generate** rolls a box per crawler, each previewed with its own **Reroll all**; **Blind generate** rolls them apart unseen.
+  - **Prepared box** lets you pick a prepared box per crawler.
+  - A named box already rolls its contents apart when each crawler opens it.
+
+Each crawler gets their own award card with **Undo award**. It works until that crawler's box is opened.
 
 A new achievement can play a sound for the crawler's own players: pick a file in **New achievement sound** (see [Settings](#settings)).
 

@@ -27,7 +27,7 @@ Script macros can call the system through `game.crawlspace`:
 | `advanceTime(seconds)` | GM only, outside combat. Advances the world clock. |
 | `settleTime()` | Waits for recovery triggered by the last clock change to finish. |
 | `openGrinding(actors, hours = 1)` | Opens grinding for these crawlers. |
-| `openAwards(actors)` | Opens Crawler Awards for these crawlers. |
+| `openAwards(actors)` | Opens one Crawler Awards window with these crawlers ticked. |
 | `openBuilder()` | Opens the character builder. |
 | `importFile(file)` | Imports a CrawlSpace export from a `File`, `Blob` or bytes. |
 | `importCharacter(json)` | Imports one CrawlSpace character from its parsed JSON. |
