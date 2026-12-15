@@ -219,8 +219,8 @@ A crawler's **Configure Ownership** window has two choices besides Foundry's own
 | Choice | What the player sees |
 | --- | --- |
 | None | Nothing. |
-| **Crawler Examine** | The crawler's name, portrait, race, class and level, its flavor text (the line shown when its token is Shift-hovered) and its kills. |
-| **Party Examine** | Everything in Crawler Examine, plus the crawler's card from the [party screen](Party-Screen): health and mana, Evade, DR and stats, conditions, AI Favor and popularity, immunities, vulnerabilities and resistances, skills and spells with their ranks, and the paper doll with the gear it wears. Hovering a piece of gear shows what it is and where it's worn, not what it does. |
+| **Crawler Examine** | The crawler's name and portrait, its crawler number above its level, race and class, and its kills. |
+| **Party Examine** | The crawler's card from the [party screen](Party-Screen), with its crawler number under its name and its kills above AI Favor and popularity: health and mana, Evade, DR and stats, conditions, AI Favor and popularity, immunities, vulnerabilities and resistances, skills and spells with their ranks, and the paper doll with the gear it wears. Hovering a piece of gear shows what it is and where it's worn, not what it does. |
 | Observer | The whole sheet, read only. |
 | Owner | The whole sheet. |
 
