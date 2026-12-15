@@ -337,6 +337,24 @@ A body killed by damage you applied by hand, with no attacker, is open to everyo
 
 Healing a body back above 0 health takes Dead away. If it dies again, the head start starts over.
 
+### Mob gold and junk
+
+A mob's sheet has a **Gold** field. Enter an amount and that is the Gold its body carries. Leave it blank and the Gold is rolled for the mob's **Floor** when it dies. Every mob also gets 1d6 **Misc. Junk** when it dies. Pets and minions roll nothing.
+
+| Floor | Gold | Floor | Gold |
+| --- | --- | --- | --- |
+| 1 | None | 10 | 4d10 |
+| 2 | 1d6 | 11 | 4d12 |
+| 3 | 2d4 | 12 | 5d10 |
+| 4 | 2d6 | 13 | 5d12 |
+| 5 | 2d8 | 14 | 6d10 |
+| 6 | 2d10 | 15 | 6d12 |
+| 7 | 2d12 | 16 | 7d12 |
+| 8 | 3d10 | 17 | 8d12 |
+| 9 | 3d12 | 18 and deeper | 9d12 |
+
+Each body rolls its own, and only once: healing it and killing it again rolls nothing more. Undo on the damage card that killed it takes the Gold and junk back. A mob you mark Dead by hand rolls too.
+
 ## Compendium Browser
 
 The **Compendium Browser** searches every compendium you can see. Open it with the button in the Compendium sidebar, with **Shift+Space** (change it under Configure Controls), or with any **Add from database** or search button on a sheet. It opens on the matching tab, already filtered. Drop zones that had no button, such as loot box contents, achievement rewards, recipe ingredients, Awards and the Shop, now have one.

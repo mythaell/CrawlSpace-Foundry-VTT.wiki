@@ -254,7 +254,7 @@ A **broken** item does nothing until it is repaired: no effects, no DR, and it c
 
 ## Looting the dead
 
-A dead mob, NPC or crawler can be looted. Double-click its token to open its loot window: everything it carried, equipped or not, and a crawler's Gold. Spells, skills and the like stay with the body.
+A dead mob, NPC or crawler can be looted. Double-click its token to open its loot window: everything it carried, equipped or not, and its Gold. A dead mob also carries some Misc. Junk, and Gold from Floor 2 down. Spells, skills and the like stay with the body.
 
 - **Take** moves one item to your crawler. For a stack, set how many first.
 - **Take all** moves everything.
