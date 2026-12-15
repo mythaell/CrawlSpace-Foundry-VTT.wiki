@@ -315,6 +315,22 @@ What uses the active system:
 
 Prepared boxes, and contents you choose yourself, are unchanged.
 
+## Looting the dead
+
+Players loot dead bodies by double-clicking their tokens (see [Player Guide](Player-Guide#looting-the-dead)). Any actor with the **Dead** status can be looted: a mob, an NPC or a crawler. The loot is its whole inventory, equipped or not, and a crawler's Gold.
+
+**Bodies ready to loot.** To place a body that is dead from the start, put the token on the scene and give it the **Dead** status from its token HUD. With no killing blow on it, anyone may loot it at once. Fill its inventory first by dropping items on its sheet.
+
+**Killer loots first.** With **Killer loots first** on (Configure Settings, under Loot), the crawler who dealt the killing blow, or whose pet or minion did, loots first:
+
+1. When the body dies, the killer's head start begins.
+2. If the killer opens the loot window, the body waits for them, however long they take. When they close it, anyone may loot. If they log off with it open, the same happens.
+3. If they don't open it within **Killer's head start** (60 seconds by default), anyone may loot.
+
+A body killed by damage you applied by hand, with no attacker, is open to everyone. Turn the setting off and anyone may loot any body at once. You can always change a body's inventory on its sheet.
+
+Healing a body back above 0 health takes Dead away. If it dies again, the head start starts over.
+
 ## Compendium Browser
 
 The **Compendium Browser** searches every compendium you can see. Open it with the button in the Compendium sidebar, with **Shift+Space** (change it under Configure Controls), or with any **Add from database** or search button on a sheet. It opens on the matching tab, already filtered. Drop zones that had no button, such as loot box contents, achievement rewards, recipe ingredients, Awards and the Shop, now have one.
@@ -577,6 +593,8 @@ The system settings are grouped into boxes:
 | Crafting | Crafting approval | World | The GM approves every craft |
 | Crafting | Auto-approved crafts | World | Nothing listed |
 | Crafting | Extra crafting categories | World | None |
+| Loot | Killer loots first | World | On |
+| Loot | Killer's head start (seconds) | World | 60 |
 | Homebrew | Homebrew compendiums | World | On |
 | Homebrew | Character builder homebrew | World | On |
 | Homebrew | House rule: Mana Recovery | World | Off |

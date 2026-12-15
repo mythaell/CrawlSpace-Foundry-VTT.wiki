@@ -24,6 +24,7 @@
   - [Grinding](GM-Guide#grinding)
   - [Crawler Awards](GM-Guide#crawler-awards)
   - [Loot boxes](GM-Guide#loot-boxes)
+  - [Looting the dead](GM-Guide#looting-the-dead)
   - [Compendium Browser](GM-Guide#compendium-browser)
   - [Mobs, bosses and NPCs](GM-Guide#mobs-bosses-and-npcs)
   - [Bestiary](GM-Guide#bestiary)

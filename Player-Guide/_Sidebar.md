@@ -19,6 +19,7 @@
   - [Personal Space](Player-Guide#personal-space)
   - [Making a skill](Player-Guide#making-a-skill)
   - [Equipment](Player-Guide#equipment)
+  - [Looting the dead](Player-Guide#looting-the-dead)
   - [Upkeep](Player-Guide#upkeep)
   - [Making a token](Player-Guide#making-a-token)
   - [Making a headshot](Player-Guide#making-a-headshot)

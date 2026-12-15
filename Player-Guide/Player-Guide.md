@@ -252,6 +252,25 @@ While the item is equipped, each ability is listed in your Actions tables as **A
 
 A **broken** item does nothing until it is repaired: no effects, no DR, and it can't be used. A successful Repair check posts a **Repair Item** button. Your shields also have their own repair button on the sheet.
 
+## Looting the dead
+
+A dead mob, NPC or crawler can be looted. Double-click its token to open its loot window: everything it carried, equipped or not, and a crawler's Gold. Spells, skills and the like stay with the body.
+
+- **Take** moves one item to your crawler. For a stack, set how many first.
+- **Take all** moves everything.
+- **Loot as** picks which of your crawlers gets it, if you have more than one.
+
+Taken gear comes unequipped, and stacks join the ones you already have. A chat card says who took what. The GM's client moves the items, so a GM must be connected.
+
+**The killer loots first.** The crawler who dealt the killing blow (or whose pet or minion did) gets first pick. Everyone else sees a countdown:
+
+- Once the killer opens the loot window, the body is theirs until they close it. Then anyone may loot.
+- If the killer doesn't open it within 60 seconds, anyone may loot.
+
+The GM can change the wait, or turn the rule off so anyone may loot at once (see [GM Guide](GM-Guide#looting-the-dead)). A body the GM marked dead, with no killing blow on it, is open to everyone at once.
+
+Your own dead pet or crawler opens its sheet as usual.
+
 ## Upkeep
 
 The **Upkeep** button on your sheet offers:
