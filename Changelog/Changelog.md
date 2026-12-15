@@ -1,5 +1,13 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.44 (2026-12-15)
+- **Looting the dead**: a player double-clicks a dead mob, NPC or crawler they don't own to open its loot window, with its whole inventory (equipped or not) and a crawler's Gold. With **Killer loots first** on (the default), the crawler who made the kill picks first: everyone else may loot once they close the window, or once the **Killer's head start** (60 seconds by default) runs out. A body the GM marks dead with no killing blow is open to everyone at once. See [Looting the dead](Player-Guide#looting-the-dead) and [for the GM](GM-Guide#looting-the-dead).
+- **Crawler Awards for several crawlers at once**: tick the crawlers to award, or drop one on the window. Each gets the same AI Favor and Popularity change and achievement, and either copies of one box or a different box each (rolled apart, or a prepared box per crawler). Each crawler gets their own award card and Undo. See [Crawler Awards](GM-Guide#crawler-awards).
+- **Boss kills offer Crawler Awards**: when a boss falls, you're asked whether to open Crawler Awards for the killer's party, and the boss's level card has a **Crawler Awards** button. A boss killed again still asks, without more stars or levels. Undoing the kill removes the card and closes the question.
+- **Crawler Examine and Party Examine**: two new choices in a crawler's ownership window let players look at a crawler that isn't theirs. Crawler Examine shows its name, crawler number, level, race, class and kills; Party Examine shows its party screen card with the gear it wears. Neither shows the biography, achievements, backstory or the rest of the inventory. See [Who sees a crawler's sheet](Character-Sheet#who-sees-a-crawlers-sheet).
+- **New achievement sound** and **New quest sound** settings, silent until you pick a file. They play only for the players of the crawlers who get the achievement or quest. See [Boss Battles](Boss-Battles).
+- Crawler Awards keeps its scroll position when you reroll loot or change a field, and its checkboxes sit beside their labels.
+
 ## 0.9.9.43 (2026-12-12)
 - **Party Upkeep** groups its buttons into labelled boxes: **Rest**, **Character Management** and **Loot Management**. See [Party Upkeep](GM-Guide#party-upkeep).
 - **Open Loot Boxes** replaces Enter Safe Room. It opens the checked crawlers' sealed loot boxes and nothing else. Safe-room advancement is still in **Time & Timers**.
