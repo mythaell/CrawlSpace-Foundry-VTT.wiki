@@ -329,7 +329,7 @@ Players loot dead bodies by double-clicking their tokens (see [Player Guide](Pla
 
 **Killer loots first.** With **Killer loots first** on (Configure Settings, under Loot), the crawler who dealt the killing blow, or whose pet or minion did, loots first:
 
-1. When the body dies, the killer's head start begins.
+1. When the body dies, the killer's head start begins. If it died in a combat that has started, the head start waits for the combat to end; until then only the killer may loot it.
 2. If the killer opens the loot window, the body waits for them, however long they take. When they close it, anyone may loot. If they log off with it open, the same happens.
 3. If they don't open it within **Killer's head start** (60 seconds by default), anyone may loot.
 

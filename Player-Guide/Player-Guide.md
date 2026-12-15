@@ -265,7 +265,7 @@ Taken gear comes unequipped, and stacks join the ones you already have. A chat c
 **The killer loots first.** The crawler who dealt the killing blow (or whose pet or minion did) gets first pick. Everyone else sees a countdown:
 
 - Once the killer opens the loot window, the body is theirs until they close it. Then anyone may loot.
-- If the killer doesn't open it within 60 seconds, anyone may loot.
+- If the killer doesn't open it within 60 seconds, anyone may loot. For a body that fell in combat, the 60 seconds start when the combat ends; until then it is the killer's alone.
 
 The GM can change the wait, or turn the rule off so anyone may loot at once (see [GM Guide](GM-Guide#looting-the-dead)). A body the GM marked dead, with no killing blow on it, is open to everyone at once.
 
