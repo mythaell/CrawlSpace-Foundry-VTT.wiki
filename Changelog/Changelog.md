@@ -1,5 +1,10 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.45 (2026-12-15)
+- **Mobs carry gold**: a mob's sheet has a **Gold** field just above its Items. Enter an amount and that's the Gold its body carries. Leave it blank and it's rolled for the mob's Floor when it dies: none on Floor 1, then more and bigger dice each floor, up to 9d12 from Floor 18. Every dead mob also carries 1d6 **Misc. Junk**. It rolls once per death, Undo on the killing damage card takes it back, and both are looted like the rest of the body. See [Mob gold and junk](GM-Guide#mob-gold-and-junk).
+- **Looting after combat**: a body that falls during a combat stays the killer's to loot until the combat ends. The **Killer's head start** starts then, not at the kill. See [Looting the dead](Player-Guide#looting-the-dead).
+- A killer who logs off with a body's loot window open now lets everyone else loot it, as it was meant to.
+
 ## 0.9.9.44 (2026-12-15)
 - **Looting the dead**: a player double-clicks a dead mob, NPC or crawler they don't own to open its loot window, with its whole inventory (equipped or not) and a crawler's Gold. With **Killer loots first** on (the default), the crawler who made the kill picks first: everyone else may loot once they close the window, or once the **Killer's head start** (60 seconds by default) runs out. A body the GM marks dead with no killing blow is open to everyone at once. See [Looting the dead](Player-Guide#looting-the-dead) and [for the GM](GM-Guide#looting-the-dead).
 - **Crawler Awards for several crawlers at once**: tick the crawlers to award, or drop one on the window. Each gets the same AI Favor and Popularity change and achievement, and either copies of one box or a different box each (rolled apart, or a prepared box per crawler). Each crawler gets their own award card and Undo. See [Crawler Awards](GM-Guide#crawler-awards).
