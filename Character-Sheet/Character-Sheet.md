@@ -212,6 +212,22 @@ This tab holds:
 
 Personal spaces are their own actors now (see [[Personal Spaces]]). Text from the old Personal Space fields was moved onto the crawler's space.
 
+## Who sees a crawler's sheet
+
+A crawler's **Configure Ownership** window has two choices besides Foundry's own:
+
+| Choice | What the player sees |
+| --- | --- |
+| None | Nothing. |
+| **Crawler Examine** | The crawler's name, portrait, race, class and level, its flavor text (the line shown when its token is Shift-hovered) and its kills. |
+| **Party Examine** | Everything in Crawler Examine, plus the crawler's card from the [party screen](Party-Screen): health and mana, Evade, DR and stats, conditions, AI Favor and popularity, immunities, vulnerabilities and resistances, skills and spells with their ranks, and the paper doll with the gear it wears. Hovering a piece of gear shows what it is and where it's worn, not what it does. |
+| Observer | The whole sheet, read only. |
+| Owner | The whole sheet. |
+
+Neither examine choice shows the biography, achievements, backstory or the rest of the inventory, and the crawler's items don't open for them. Set a choice for each player, or for **All Players**. Crawler Examine is Foundry's Limited level under another name, and Party Examine is Limited with a CrawlSpace flag, so other systems and modules see both as Limited.
+
+Foundry sends every actor's data to every player's computer. The examine views decide what the sheet draws, so a player with the browser console could still read the rest.
+
 ## Identifiers
 
 Item and effect sheets have an **Identifiers** section on their Effects tab. It shows:

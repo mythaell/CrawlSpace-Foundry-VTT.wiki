@@ -45,6 +45,8 @@ Click, or press Escape, to close it for yourself. When the GM closes it, it clos
 
 The splash plays the sound bite that comes with CrawlSpace. To use your own, pick an audio file in **Boss battle sound** (a world setting). Each user can turn sound bites off for their own computer with **Play sound bites**.
 
+The same box has **New achievement sound** and **New quest sound**. Both are blank (silent) until you pick a file. An achievement's sound plays only for the players who own the crawler that gets it; a quest's plays for the players with a crawler when you accept the quest. The GM doesn't hear either.
+
 ## Headshots
 
 The splash shows each actor's **headshot**: a square crop of its face, shown in a circle. Without a headshot it uses the portrait, then the token art.
@@ -88,9 +90,11 @@ Each user can turn the bar off with the **Boss health bar** setting.
 | Boss battle when a boss encounter starts | World | On |
 | Boss health bar | Each user | On |
 | Boss battle sound | World | The bundled sound |
+| New achievement sound | World | None (silent) |
+| New quest sound | World | None (silent) |
 | Play sound bites | Each user | On |
 
-These are in the **Boss Battles** box of the system settings.
+These are in the **Boss Battles & Sounds** box of the system settings.
 
 ## From a macro
 

@@ -53,7 +53,7 @@ Titles show on the party screen and in the crawler frames. The GM can always do 
 
 The GM writes the party's quests here. They are saved with the world, so everyone sees the same list.
 
-- **Players** see the quests the party has accepted, and the ones it completed, by name and reward. They can read each quest's summary.
+- **Players** see the quests the party has accepted, and the ones it completed, by name and reward. They can read each quest's summary. When the GM accepts a quest, players with a crawler hear the **New quest sound**, if the GM picked one in the system settings.
 - **The GM** sees every quest and every section, and edits them. Sections that list things (mobs, bosses, traps, items, achievements, rewards, NPCs) take documents dragged in from the sidebar or a compendium, or picked from an **Add** list of the world's and the compendiums' documents.
 
 ## Conjoined Space

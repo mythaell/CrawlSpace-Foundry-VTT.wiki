@@ -22,6 +22,8 @@ The party is also who **Party Upkeep**, **Auto-loot** and **Time & Timers** act 
 
 A **viewer**, such as a stream's audience, watches a party without a character in it. In the Parties window's **Viewers** section, pick the party each player watches. A viewer sees that party's crawler frames, its party chat and quest chats, and what its crawlers see on the canvas, including the party's explored fog. They get no rights to the crawlers' sheets. Give a viewer no character of their own.
 
+To let a player look at a crawler that isn't theirs, use **Crawler Examine** or **Party Examine** in the crawler's Configure Ownership window (see [Character Sheet](Character-Sheet#who-sees-a-crawlers-sheet)).
+
 **Viewers see private chats** (off by default) also lets viewers read the chats their party's crawlers have with each other and with NPCs, as the GM can.
 
 **Crawler mobs.** Tick **Crawler** on a mob's sheet for a GM-run crawler kept on the simpler mob sheet. It can join parties and stands with its party on the boss battle splash. It joins the players' party only when you add it.
@@ -78,7 +80,7 @@ Each kind of kill shows once, with **×N** for its count, most important first. 
 
 *Two Borough bosses, three Neighborhood bosses, a crawler and two hunters or tourists.*
 
-Kills count themselves. When damage from a crawler, or from its pet or minion, drops a hunter or tourist, or another crawler, to 0 health, that crawler gets the mark. When it drops a boss, every crawler in that crawler's party gets the star (a Solo crawler gets it alone), and the boss's level card lists that party. A crawler is counted when its health reaches 0, even though it dies later (Dying, then Clean Up). Each victim counts once, the damage card's **Undo** takes the count back, and damage applied with no attacker counts for nobody.
+Kills count themselves. When damage from a crawler, or from its pet or minion, drops a hunter or tourist, or another crawler, to 0 health, that crawler gets the mark. When it drops a boss, every crawler in that crawler's party gets the star (a Solo crawler gets it alone), and the boss's level card lists that party. The card also has a **Crawler Awards** button, and you are asked straight away whether to open Crawler Awards for that party (**Later** closes the question; the card's button still works). A crawler is counted when its health reaches 0, even though it dies later (Dying, then Clean Up). Each victim counts once, the damage card's **Undo** takes the count back (for a boss, it also deletes the level card and closes the Crawler Awards question), and damage applied with no attacker counts for nobody.
 
 Change the counts by hand with **Kills** in the crawler sheet's sidebar. It opens a window with − and + beside each kind.
 
@@ -213,7 +215,7 @@ Personal Space training rooms add their own hours to skills' grinding logs (see 
 
 ## Crawler Awards
 
-**Crawler Awards** opens from Party Upkeep. It does three things:
+**Crawler Awards** opens from Party Upkeep, or for the killer's party when a boss falls. It does three things:
 
 ![Crawler Awards](images/GM-Guide/crawler-awards.png)
 
@@ -235,6 +237,8 @@ Personal Space training rooms add their own hours to skills' grinding logs (see 
   You can link the achievement's reward to the box. On floors 2 to 18 the box can include Gold.
 
 The award card has **Undo award**. It works until the box is opened.
+
+A new achievement can play a sound for the crawler's own players: pick a file in **New achievement sound** (see [Settings](#settings)).
 
 ## Loot boxes
 
@@ -561,10 +565,12 @@ The system settings are grouped into boxes:
 | Combat | Hide Difficulties from players | World | On |
 | Combat | Step and Move ruler colours | Each user | On |
 | Combat | Warn when out of Actions | World | Off |
-| Boss Battles | Boss battle when a boss encounter starts | World | On |
-| Boss Battles | Boss health bar | Each user | On |
-| Boss Battles | Boss battle sound | World | The bundled sound |
-| Boss Battles | Play sound bites | Each user | On |
+| Boss Battles & Sounds | Boss battle when a boss encounter starts | World | On |
+| Boss Battles & Sounds | Boss health bar | Each user | On |
+| Boss Battles & Sounds | Boss battle sound | World | The bundled sound |
+| Boss Battles & Sounds | New achievement sound | World | None (silent) |
+| Boss Battles & Sounds | New quest sound | World | None (silent) |
+| Boss Battles & Sounds | Play sound bites | Each user | On |
 | Upkeep & Time | Automate upkeep | World | On |
 | Upkeep & Time | Allow player upkeep without time skips | World | Off |
 | Upkeep & Time | Day length | World | 30-hour dungeon day |
