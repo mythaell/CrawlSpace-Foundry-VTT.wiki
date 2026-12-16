@@ -63,6 +63,14 @@ The answers resolve like this:
 
 In Mob Actions Resolution, **Roll damage** on the declaration rolls damage for every target that was hit. Area attacks hit automatically.
 
+### One card per crawler
+
+Attacks declared against the same crawlers share one card, so each crawler's incoming attacks stay together:
+
+- A new attack aimed at exactly the same targets as a card this round joins that card, and the card moves to the bottom of the chat. Once every attack on a card is resolved (its damage rolled, or every target avoided it), the next attack starts a new card.
+- Each attack on the card keeps its own answers (Evade, Tank, Block, Blade Clap, Catch, Taunt, Intervene), notes and **Roll damage**. A tick marks the attacks already resolved.
+- **Roll all damage** at the bottom rolls damage for every attack on the card that still needs it.
+
 ### Mob Advantage and Disadvantage
 
 The GM doesn't roll a d20 for mobs, so Advantage and Disadvantage move the mob's numbers instead:
