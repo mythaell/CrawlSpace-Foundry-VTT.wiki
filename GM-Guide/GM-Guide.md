@@ -237,7 +237,7 @@ Personal Space training rooms add their own hours to skills' grinding logs (see 
   - give a box with prepared contents;
   - give a named box whose contents roll when it is opened.
 
-  You can link the achievement's reward to the box. On floors 2 to 18 the box can include Gold.
+  You can link the achievement's reward to the box. On floors 2 to 18 the box can include Gold. Tick **Roll Gold when opened** to leave a generated or prepared box's Gold to be rolled when the crawler opens it, instead of now.
 
   With two or more crawlers ticked, choose **Same box for everyone** (each gets a copy of one box) or **A different box for each**. A different box for each means:
   - **Generate** rolls a box per crawler, each previewed with its own **Reroll all**; **Blind generate** rolls them apart unseen.
@@ -261,10 +261,11 @@ A loot box item has a tier and a type. On its sheet:
 - **Sealed contents**, on the box's Details tab, is where the GM edits what is inside:
   - drop items from a compendium or the sidebar to add them: anything a crawler can carry (weapons, equipment, consumables, ammunition, tattoos, loot, crafting materials, crafting tables, even another loot box). Items dropped on **Crawler Awards** go in the same way;
   - change each item's **quantity**, or remove it;
-  - set the **Gold to award**;
+  - set the **Gold to award**, or tick **Roll Gold when opened** instead;
   - **Save box contents**.
 
   Items and Gold stay sealed until the box is opened. Removing every item and the Gold makes the box roll its contents when opened instead.
+- **Roll Gold when opened** keeps the items sealed but leaves the Gold to chance. Each box rolls its Gold as it is opened, as the active loot system gives Gold for the box's tier and type, on the floor of the crawler who opens it. On Floor 1 that's none; with Homebrew, only when the box's gold row comes up.
 - A blank scroll (such as "Spell Scroll (Standard)") dropped into a box asks which spell it holds, and at what Rank.
 - With nothing prepared, the contents roll for the box's tier and type when it is opened.
 - **Open box** opens it. Boxes usually open during Safe Room upkeep.

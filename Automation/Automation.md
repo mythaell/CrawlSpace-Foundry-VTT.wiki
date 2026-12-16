@@ -78,7 +78,7 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | What happens by itself | When | Turn off, or do by hand | More |
 | --- | --- | --- | --- |
 | Auto-loot rolls a chance per party crawler for a sealed box | Its timer, every so many minutes of play | Stop the timer | [GM Guide](GM-Guide#loot-boxes) |
-| Loot boxes roll their contents from the active loot system (Default, Homebrew or Custom) | Opening a box with nothing prepared, Auto-loot | Pick or edit the system in the **Loot Box Manager**; prepare contents by hand | [GM Guide](GM-Guide#loot-box-manager) |
+| Loot boxes roll their contents from the active loot system (Default, Homebrew or Custom) | Opening a box with nothing prepared (or only its Gold, with **Roll Gold when opened**), Auto-loot | Pick or edit the system in the **Loot Box Manager**; prepare contents by hand | [GM Guide](GM-Guide#loot-box-manager) |
 | With Item Economy, loot arrives priced | Opening a box | **House rule: Item Economy** | [House Rules](House-Rules#item-economy) |
 | Table upgrade items install on a crafting table | Using one, or dropping it on the crawler | — | [Crafting](Crafting#table-upgrades) |
 | Achievement rewards are given with the achievement, and taken back by Undo | Awarding it | Leave **Linked rewards** empty | [GM Guide](GM-Guide#crawler-awards) |
