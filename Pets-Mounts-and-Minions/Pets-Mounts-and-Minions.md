@@ -29,7 +29,7 @@ A new pet has STR 2, INT 1, CON 2, DEX 2 and CHA 1, Evade +1, Move 20 and a 10 f
 ### Levels and stat points
 
 - **Levels.** When its crawler levels up, a pet gains **two levels** each time until level 15, then one. Any level-up counts: Level Up in upkeep, a level from grinding or Personal Space training, or a level award. A crawler that gains two levels at once (a 1d2 from grinding, an award of 2) levels its pet twice. Grinding hours themselves are the crawler's alone; a pet never grinds.
-- **Stat points.** It gains **3 stat points per level**. The sheet shows **Assign N stat points** when some are waiting. Pets can't raise Intelligence.
+- **Stat points.** It gains **3 stat points per level**. The sheet shows **Assign N stat points** when some are waiting. Like a crawler's, they can be placed from **Floor 3**; before that they stay banked. Pets can't raise Intelligence.
 - **Health.** A pet's Health Bar slots are its size at level 1, plus one each level, up to **10**.
 
 ### Skills and spells
