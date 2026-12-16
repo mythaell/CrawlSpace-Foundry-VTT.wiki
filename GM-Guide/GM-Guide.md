@@ -269,12 +269,21 @@ A loot box item has a tier and a type. On its sheet:
 - With nothing prepared, the contents roll for the box's tier and type when it is opened.
 - **Open box** opens it. Boxes usually open during Safe Room upkeep.
 
+### Editing a box a crawler already holds
+
+A crawler's boxes aren't listed in the inventory, so the GM edits them from the **Loot boxes** count beside the Gold on the crawler's Inventory tab. For the GM it is a button: it lists every box the crawler holds with what is sealed in it.
+
+- **Edit** opens that box's sheet on its Details tab. Change its **Sealed contents** as on any box, up to the moment it is opened.
+- **New box** gives the crawler an empty box and opens it. Award an empty box during a session and fill it later, between sessions. A box still empty when it is opened rolls its contents.
+
+Players see the count only.
+
 ### Giving a box, step by step
 
 1. Make or pick the loot box item, and set its tier and type.
 2. Fill it: **Prepare contents**, drop items into **Sealed contents**, or leave it empty to roll when opened.
 3. Give it: in **Crawler Awards**, choose **Prepared box** and drop it in. Or link it to an achievement as a reward, and award the achievement.
-4. The crawler's **Loot boxes** count on the Inventory tab goes up. The box opens during Safe Room upkeep, or with **Open box**.
+4. The crawler's **Loot boxes** count on the Inventory tab goes up. Until the box is opened, the GM can still change what's in it from that count (see above). The box opens during Safe Room upkeep, or with **Open box**.
 
 **Auto-loot** rolls a chance per party crawler. A hit gives a sealed box of a weighted tier and a random allowed type. Box types can be allowed for everyone or per crawler. Its timer can roll automatically every so many minutes of play; play time counts while you and at least one player are online.
 
