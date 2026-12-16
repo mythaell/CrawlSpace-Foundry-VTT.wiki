@@ -36,6 +36,7 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | Cooldowns start, and shrink at Rank 5, 10 and 15 | Using the skill or spell | **Reset** on the Actions tab | [Effects and Rules](Effects-and-Rules#cooldowns) |
 | A successful use marks a skill or spell for advancement; any use of a Rank 0 skill does | Rolling | — | [Character Sheet](Character-Sheet#skills-and-spells) |
 | Rank 0 skills roll with Disadvantage | Rolling | — | [Character Sheet](Character-Sheet#skills-and-spells) |
+| Ranged attacks and ranged spells roll with Disadvantage when a hostile is within 5 ft (melee spells don't); a mob's ranged declaration gets the same | Rolling or declaring the attack | Change the roll mode in the dialog | [Combat](Combat#reach-and-cover) |
 | A damage effect skill ticks itself when its health condition is met | Opening the attack's roll dialog | Untick it | [Damage Formulas](Damage-Formulas#damage-effect-skills) |
 | Rank upgrades switch on effects with a Required Rank | Reaching the Rank | — | [Effects and Rules](Effects-and-Rules#where-effects-come-from) |
 | Scrolls cast their spell for no Mana and are used up; tomes teach their spell and are used up; ammunition and explosives are spent | Using them | — | [Player Guide](Player-Guide#hotlist-and-actions) |

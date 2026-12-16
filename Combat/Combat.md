@@ -89,6 +89,13 @@ Size classes change attacks. By default, the difference must be 4 classes, as in
 
 Size counts with the other Advantage and Disadvantage reasons, and shows in the roll dialog and on the attack, declaration and damage cards.
 
+### Reach and cover
+
+- A **ranged attack**, or a spell cast at range, with a hostile token within 5 ft of the attacker has Disadvantage. The roll dialog says who is in reach.
+- **Melee spells don't.** A spell whose Range is Melee, Touch, Self, 5 ft or blank counts as melee, and so does a magic weapon swung in melee.
+- A mob's ranged attack works the same way: with a crawler within 5 ft of the mob, its Difficulty drops by 5, the targets get the free Evade, and the declaration card says why. Picking the mode by hand in the declare dialog replaces it.
+- **Target in cover** is a toggle in the roll dialog of a ranged attack or ranged spell. It isn't offered when every target is within 5 ft, since cover doesn't count at melee range.
+
 ## Actions and movement
 
 The **action economy tracker** counts each combatant's Actions, Interrupts, Steps and Moves every round. It never blocks anything: it shows what has been used so the table can see it.
