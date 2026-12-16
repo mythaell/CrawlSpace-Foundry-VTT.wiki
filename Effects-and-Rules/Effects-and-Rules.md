@@ -24,6 +24,7 @@ This page covers the effect sheet, every rule element, triggers, durations, and 
 | Max stacks | The most stacks it can reach. Blank means no limit. A condition with Max stacks above 1 can be stacked. |
 | Duration | Duration text, typed or picked with the clock. See [Durations](#durations). |
 | Required Rank | On a skill or spell: the effect only works once that skill or spell reaches this Rank. |
+| Until Rank | On a skill or spell: the effect stops working once that skill or spell reaches this Rank. Use it for a cost that a higher Rank takes away. With both, the effect works from the Required Rank up to the Rank below the Until Rank. |
 | Cast at Rank | The Rank the spell was cast at. It is filled in when a spell is cast. |
 | Applies to the owner | Only on an item's effect. Off means the effect is for targets. See [Where effects come from](#where-effects-come-from). An effect with triggered rules, such as one that applies a condition when you hit, needs this on. |
 | Description | Free text. |
@@ -42,9 +43,10 @@ When an effect has shield slots left, the sheet shows how many remain.
 | Weapon, equipment, tattoo | Only while equipped. |
 | Any item marked **Broken** | Never, until it is repaired. |
 | Skill or spell with a **Required Rank** | Once the skill or spell reaches that Rank. |
+| Skill or spell with an **Until Rank** | Until the skill or spell reaches that Rank. |
 | Spell | Not all the time. When the spell is cast, a copy goes on the caster as a buff (or debuff, by its Kind). If the effect has no duration of its own, it uses the spell's Duration. Casting again replaces the copies from the last cast. The item's Effects tab labels these **On self when cast**. |
 
-An actor can switch one of its items' effects off for itself from its Effects tab. The item keeps its own setting. The Effects tab shows why an effect isn't applying: *Expired*, *Broken*, *Not equipped*, *Rank too low*, *Off*, or *When cast*.
+An actor can switch one of its items' effects off for itself from its Effects tab. The item keeps its own setting. The Effects tab shows why an effect isn't applying: *Expired*, *Broken*, *Not equipped*, *Rank too low*, *Rank too high* (past its Until Rank), *Off*, or *When cast*.
 
 **On an item, with "Applies to the owner" off.** The effect is a condition the item gives to targets. The tab labels it **On target**. Using the skill or spell posts a card that lists the conditions its current Rank gives. To apply one:
 
@@ -308,7 +310,7 @@ Base ranks count as the skill's own Rank, before enhanced bonuses. A race, class
 }
 ```
 
-Skill and spell rank bonuses also count toward **Required Rank**, unless the rank bonus is itself on a rank-gated effect.
+Skill and spell rank bonuses also count toward **Required Rank** and **Until Rank**, unless the rank bonus is itself on a rank-gated effect.
 
 **Granted skills.** When an active, positive Enhanced or Base Skill Rank bonus names a skill a crawler doesn't have, the skill is added to the crawler: copied from the compendiums when one matches by name, or made with just its name. The added skill has a learned Rank of 0, so its ranks come only from the bonus. An item that grants a skill this way, such as a weapon with a skill rank effect, gives the skill when it is equipped. The skill stays if the bonus goes away; delete it by hand if you don't want it.
 
@@ -890,6 +892,10 @@ When the trigger fires, the check is rolled for the owner and posted to chat. On
 #### Reward
 
 The same reward with no check: **Popularity**, **Gold**, **AI Favor** or **Heal Health Bar slots**, and an **Amount**. It always has a trigger, **You kill a foe** by default. Use a [limit](#limits-and-filters) to keep it to once per round, combat, day or floor.
+
+It can also be a cost: **Lose Health Bar slots** takes that many whole slots from the owner, past DR and shields. It posts the usual health card with an **Undo** button instead of a reward line. With the timing **After it resolves (damage applied)**, it happens when the hit's damage is applied, so the damage card's **Undo** gives the slots back too.
+
+**Example: Noggin Nocker.** A successful Noggin Nocker attack costs its user 1 Health Bar slot until the skill reaches Rank 5. The skill in the content compendium has an effect for this, *Noggin Nocker: Health Bar slot cost*. It has **Until Rank** 5 and a **Reward** rule: **Lose Health Bar slots**, Amount 1, trigger **Any success**, timing **After it resolves**. The rule is on the skill, so it only fires for Noggin Nocker attacks. Crawlers that already had the skill before this need it again from the compendium.
 
 #### Adopt a race or class
 
