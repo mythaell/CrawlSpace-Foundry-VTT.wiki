@@ -284,6 +284,8 @@ Player upkeep is off unless the GM turns on **Allow player upkeep without time s
 
 A rest posts one card for the whole party, showing what each crawler got back.
 
+The hourglass beside **Level** on your sheet shows your grinding hours toward the next level. Click it to see them, with today's hours and the hours banked on each skill and spell, and to correct any of them (see [Grinding](GM-Guide#grinding)).
+
 ## Making a token
 
 **Make token** turns a portrait into a round token, like the token maker in the CrawlSpace app. Open it from the menu (⋮) at the top of any actor sheet you own, or right-click the actor in the Actors sidebar.
