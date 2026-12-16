@@ -369,7 +369,7 @@ Each body rolls its own, and only once: healing it and killing it again rolls no
 
 ## Compendium Browser
 
-The **Compendium Browser** searches every compendium you can see. Open it with the button in the Compendium sidebar, with **Shift+Space** (change it under Configure Controls), or with any **Add from database** or search button on a sheet. It opens on the matching tab, already filtered. Drop zones that had no button, such as loot box contents, achievement rewards, recipe ingredients, Awards and the Shop, now have one.
+The **Compendium Browser** searches every compendium you can see, and the world's own documents too: the items, skills, spells, mobs and the rest in the sidebar, each on its own tab beside the compendiums' and marked **World**. Open it with the button in the Compendium sidebar, with **Shift+Space** (change it under Configure Controls), or with any **Add from database** or search button on a sheet. It opens on the matching tab, already filtered. Drop zones that had no button, such as loot box contents, achievement rewards, recipe ingredients, Awards and the Shop, now have one.
 
 - **Tabs**: Skills, Spells, Items, Loot Boxes, Abilities & Actions, Races & Classes, Achievements, Bestiary, Pets & Mounts, Traps, Effects and Conditions.
 - **Filters**:
@@ -378,7 +378,7 @@ The **Compendium Browser** searches every compendium you can see. Open it with t
   - tags (all or any);
   - checkbox groups such as stat, damage type, item type, slot, rarity and tier;
   - ranges such as price, level, floor, mana and DR;
-  - which compendiums to search.
+  - which sources to search: **World** and each compendium.
 
   Prices show only to users who can see item values.
 - Click a row to open its sheet, or drag it onto a sheet or the canvas. When the browser was opened from a window, each row has an **Add** button that adds it there.
