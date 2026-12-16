@@ -95,11 +95,12 @@ The **action economy tracker** counts each combatant's Actions, Interrupts, Step
 
 - **Where it shows:** pips and Step/Move left on each combat tracker row, on crawler frames, and under the Action HUD portrait. The GM and the token's owner can add or take away an Action, undo, or reset movement from the tracker.
 - **What counts:**
-  - action rows, the hotlist and attacks use an Action;
+  - action rows, the hotlist and attacks use an Action, and so does a skill, spell, potion or scroll used from the sheet, the Action HUD or a macro (a Passive skill posting its card doesn't);
+  - using the same attack or action again uses another Action;
   - Evade and Shield Block count once a round, and Blade Clap each time it is used;
   - the free Evade against a Disadvantaged attack costs nothing;
   - bosses, gods and Elites have one Action for each crawler in the encounter;
-  - mobs and minions get one free Step and Move a round.
+  - mobs and minions get one free Step and Move a round, in any phase. Moving past it spends one of their Actions not yet declared as a Move Action, with its own Step and Move. The mob then has one fewer attack to declare, and the declare dialog counts it.
 - **Step first, then Move.** Every Action carries a Step. Moving past the Step uses that Action as a Move.
   - In the Crawler Action Phase, each Action left gives a Step and then a Move.
   - With no Actions left, a crawler still has two Steps.
