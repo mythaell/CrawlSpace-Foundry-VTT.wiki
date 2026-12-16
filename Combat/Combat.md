@@ -63,6 +63,14 @@ The answers resolve like this:
 
 In Mob Actions Resolution, **Roll damage** on the declaration rolls damage for every target that was hit. Area attacks hit automatically.
 
+### Declare for all mobs
+
+**Declare for all mobs** in the combat tracker declares every mob's attacks in one go:
+
+- Each mob in the fight gets a row, with an attack picker for each Action it still has this round (bosses, gods and Elites get one for each crawler, less those already declared or spent moving). Each starts on the mob's first attack; pick **No attack** to skip one.
+- Every attack goes against the same targets, ticked at the bottom (the crawlers you have targeted start ticked), with one **Mob Advantage** choice for all of them.
+- The attacks go out on one card, with each attack's answers and **Roll damage**, and **Roll all damage** at the bottom.
+
 ### One card per crawler
 
 Attacks declared against the same crawlers share one card, so each crawler's incoming attacks stay together:

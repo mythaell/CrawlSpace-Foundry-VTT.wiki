@@ -20,6 +20,7 @@ Script macros can call the system through `game.crawlspace`:
 | `useAttack(actorUuid, rowId, {fast})` | Rolls an Attacks row. `fast: true` skips the dialog. Hotbar macros for attack rows call this. |
 | `useAction(actorUuid, rowId, {fast})` | Uses an Actions row. |
 | `declareAttack()` | Opens the mob attack declaration for the current combat. |
+| `declareAll()` | Opens Declare for all mobs for the current combat: an attack for each mob, against the same targets, on one card. |
 | `openUpkeep(actor?)` | Opens upkeep: Party Upkeep, or one crawler's upkeep. |
 | `performUpkeep(uuids, kind, hours = 1, skipTime = false)` | GM only. Runs an upkeep action for the crawlers with these UUIDs. `kind` is one of `short`, `long`, `full`, `hourly`, `safeRoom`, `session` or `floor`. Rests advance the clock unless `skipTime` is true. |
 | `rest(actor, kind, hours = 1, {advance})` | One crawler's rest recovery. |
