@@ -259,7 +259,7 @@ A loot box item has a tier and a type. On its sheet:
 
 - **Prepare contents** generates the contents (preview, reroll, edit), lets you drop items in yourself, or blind-generates them sealed and unseen. The quantities you choose are kept as they are.
 - **Sealed contents**, on the box's Details tab, is where the GM edits what is inside:
-  - drop items from a compendium or the sidebar to add them (weapons, equipment, consumables, tattoos, loot and materials);
+  - drop items from a compendium or the sidebar to add them: anything a crawler can carry (weapons, equipment, consumables, ammunition, tattoos, loot, crafting materials, crafting tables, even another loot box). Items dropped on **Crawler Awards** go in the same way;
   - change each item's **quantity**, or remove it;
   - set the **Gold to award**;
   - **Save box contents**.
