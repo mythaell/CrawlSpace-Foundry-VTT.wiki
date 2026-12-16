@@ -835,9 +835,9 @@ Rolled against the condition's owner at each round's Clean Up, times its stacks.
 | --- | --- |
 | Bright (ft) | Bright light radius. |
 | Dim (ft) | Dim light radius. It is never less than Bright. |
-| Range (ft) | How far the light orb can be moved from its caster (see [Character Sheet](Character-Sheet#spells-with-their-own-tools)). The light itself uses Bright and Dim. |
+| Range (ft) | Only for a light orb you can move, like Torch's: how far it can be moved from its caster (see [Character Sheet](Character-Sheet#spells-with-their-own-tools)). It doesn't change the light; Bright and Dim do. Leave it at 0 for anything else. |
 
-While the actor has this effect, its tokens glow with that light. The token's own light comes back when the effect ends. With several lights, the brightest one wins.
+While the actor has this effect, its tokens glow with that light. The token's own light comes back when the effect ends. With several lights, the brightest one wins. On gear, such as a lantern, the light is on while the item is equipped and goes off when it is unequipped, broken, removed, or switched off on the actor's Effects tab.
 
 ```json
 {
