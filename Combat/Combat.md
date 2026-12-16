@@ -197,7 +197,7 @@ Damage goes through these steps, in this order:
 - the combat tracker's defeated mark;
 - anything the action changed on the attacker, and on the caster who landed the killing blow, such as killing-blow counters and kills.
 
-Undo goes through the GM's client when a GM is connected, so a player can undo damage on a token they don't own.
+Undo goes through the GM's client when a GM is connected, so a player can undo damage on a token they don't own. Once undone, the card's damage or healing line is struck through and marked **Undone**, so it no longer reads as applied.
 
 Healing works the other way too: healing a creature above 0 removes **Dead** and **Dying**, and clears its defeated mark.
 
