@@ -206,6 +206,7 @@ Grinding covers:
 - **Map/guide aid.** Neighborhood adds 1 hour and Borough adds 2.
 - **Assigning hours.** Assign the productive hours to skills and spells, then resolve the daily advancement checks.
 - **Banked progress.** Hours bank toward levels, and the bank carries over from day to day.
+- **Pets level too.** A level from grinding levels the crawler's pets as any level-up does, and the grinding card lists them. Only crawlers grind; pets, mounts and minions never take grinding hours.
 - **Players choose.** When the GM starts grinding, each crawler's player gets the window on their own screen and assigns its hours; everyone chooses at once. The GM is told as each player confirms, then the GM's client rolls and posts the cards. Crawlers with no player online stay with the GM. A player who closes the window cancels grinding for everyone; one who leaves hands the choice back to the GM.
 - **Grinding days follow the game clock.** A new grinding day starts by itself at each new day of the game clock, so there is nothing to reset. A day's grinding is capped at the day length.
 
