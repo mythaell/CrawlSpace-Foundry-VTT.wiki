@@ -404,7 +404,8 @@ The Compendium sidebar's own search also matches parts of words, as the browser 
   - abilities, items and tags.
 
   Every stat starts at 1 for mobs, and at 5 for bosses and gods. Mobs get 3 stat points per level; bosses and gods get their tier's points. Changing the kind moves untouched stats to the new starting value.
-- **Actions a round.** Bosses, gods and Elites take as many actions a round as there are crawlers in the party (in combat, the crawlers in the encounter). Their sheet shows the count, and the mob declaration dialog shows how many they have declared this round.
+- **Actions a round.** Bosses, gods and Elites take as many actions a round as there are crawlers in the party (in combat, the crawlers in the encounter). Their sheet shows the count, and the **Declare selected mobs** window shows how many they have left this round.
+- **Declaring attacks.** Target a crawler, select the mob tokens that attack it, and click **Declare selected mobs** in the combat tracker (or run the **Declare Selected Mobs** macro from the **GM Macros** compendium). Pick their attacks and **Declare**; the window stays open for the next crawler. See [Combat](Combat#declare-selected-mobs).
 - **Elites** look like any other mob on the minimap until you reveal them: right-click the token and use **Reveal as Elite** on its HUD. A revealed Elite is a cross on the minimap. Each placed token is revealed on its own.
 - **NPC sheet:** job, notes and description. Drop a Mob actor on it to use that mob as its stat block. Tick **Important** to show the NPC as a star on the minimap.
 - **Tokens:** **Make token**, in every actor sheet's menu and the Actors sidebar's right-click menu, turns a portrait into a ringed token (see [Player Guide](Player-Guide#making-a-token)). **Make headshot**, next to it, crops a headshot for the boss battle splash (see [[Boss Battles]]).
@@ -620,6 +621,8 @@ The system settings are grouped into boxes:
 | Combat | Hide Difficulties from players | World | On |
 | Combat | Step and Move ruler colours | Each user | On |
 | Combat | Warn when out of Actions | World | Off |
+| Combat | Scroll chat to new cards | Each user | On |
+| Combat | Pop out attack cards | Each user | Attacks on crawlers I own (players) |
 | Boss Battles & Sounds | Boss battle when a boss encounter starts | World | On |
 | Boss Battles & Sounds | Boss health bar | Each user | On |
 | Boss Battles & Sounds | Boss battle sound | World | The bundled sound |

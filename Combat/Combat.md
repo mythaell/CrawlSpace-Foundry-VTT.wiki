@@ -43,14 +43,14 @@ When the crawlers catch the mobs unaware, the GM clicks **Surprise Round** in th
 
 ## Mob declarations
 
-In the Mob Action Declaration phase the GM clicks **Declare mob attack** in the combat tracker, or an attack's **Attack** button on a mob or boss sheet. With crawlers targeted, the sheet button declares the attack against them straight away; with none targeted, it opens the same dialog with that mob and attack already chosen. Outside combat, or for NPCs, pets, mounts and minions, the **Attack** button rolls the attack instead.
+In the Mob Action Declaration phase the GM clicks **Declare selected mobs** in the combat tracker (see below), or an attack's **Attack** button on a mob or boss sheet. With crawlers targeted, the sheet button declares the attack against them straight away; with none targeted, it opens a dialog with that mob and attack already chosen. Outside combat, or for NPCs, pets, mounts and minions, the **Attack** button rolls the attack instead.
 
 ![Declare, Evade, damage](images/Combat/declare-evade-damage.gif)
 
 *GM on the left, the player on the right. The GM declares an attack on Juno; the player Evades and fails, then ticks Done. The phase moves on by itself; the GM rolls damage and applies it. Juno loses 1 health slot; DR blocks 3.*
 
 
-1. Pick the mob, its attack and its targets. Bosses, gods and Elites take one action a round for each crawler in the encounter; the dialog shows how many of them each has declared this round (see [GM Guide](GM-Guide#mobs-bosses-and-npcs)).
+1. Pick the mobs, their attacks and their targets. Bosses, gods and Elites take one action a round for each crawler in the encounter; the window shows how many each has left this round (see [GM Guide](GM-Guide#mobs-bosses-and-npcs)).
 2. The declaration card shows each target's buttons: **Evade**, **Tank**, **Block** and **Blade Clap** (for crawlers who have it). The card fills in each target's answer as it arrives.
 
 The answers resolve like this:
@@ -63,13 +63,16 @@ The answers resolve like this:
 
 In Mob Actions Resolution, **Roll damage** on the declaration rolls damage for every target that was hit. Area attacks hit automatically.
 
-### Declare for all mobs
+### Declare selected mobs
 
-**Declare for all mobs** in the combat tracker declares every mob's attacks in one go:
+**Declare selected mobs** in the combat tracker opens a window that follows the canvas. It also comes as the **Declare Selected Mobs** macro in the **GM Macros** compendium, and as `game.crawlspace.declareSelected()`.
 
-- Each mob in the fight gets a row, with an attack picker for each Action it still has this round (bosses, gods and Elites get one for each crawler, less those already declared or spent moving). Each starts on the mob's first attack; pick **No attack** to skip one.
-- Every attack goes against the same targets, ticked at the bottom (the crawlers you have targeted start ticked), with one **Mob Advantage** choice for all of them.
-- The attacks go out on one card, with each attack's answers and **Roll damage**, and **Roll all damage** at the bottom.
+1. **Target** the crawler (or crawlers) being attacked. They show under **Targets**.
+2. **Select** the mob tokens that attack it. Each gets a row, with an attack picker for each Action it still has this round. Bosses, gods and Elites get one for each crawler, less those already declared or spent moving. Each picker starts on the mob's first attack; pick **No attack** to skip one. Selected tokens that aren't mobs with attacks in the fight are listed and left out.
+3. Pick the **Mob Advantage** for these attacks, and click **Declare**. Their attacks go out on one card against the targeted crawlers.
+4. The window stays open. Target the next crawler, select the mobs that attack it, and declare again.
+
+The window keeps your attack picks while you change the selection, and a mob that has used all its Actions this round says so.
 
 ### One card per crawler
 
@@ -78,6 +81,17 @@ Attacks declared against the same crawlers share one card, so each crawler's inc
 - A new attack aimed at exactly the same targets as a card this round joins that card, and the card moves to the bottom of the chat. Once every attack on a card is resolved (its damage rolled, or every target avoided it), the next attack starts a new card.
 - Each attack on the card keeps its own answers (Evade, Tank, Block, Blade Clap, Catch, Taunt, Intervene), notes and **Roll damage**. A tick marks the attacks already resolved.
 - **Roll all damage** at the bottom rolls damage for every attack on the card that still needs it.
+- **Answer all.** While two or more attacks on the card wait for a crawler's answer, a row at the top of the card offers **Evade all**, **Block all**, **Blade Clap all** and **Tank all** for that crawler. Each gives that answer to every attack it hasn't answered that allows it: Block all skips attacks a shield can't block, and Blade Clap all skips those Blade Clap can't stop.
+  - Each attack still gets its own roll. The roll dialog opens for the first roll only; the rest roll straight away.
+  - The free Evade still applies: against a Disadvantaged attack (a ranged mob with a crawler within 5 ft, say), Evade all's roll for it costs nothing, and the other Evades share the round's one Evade Action.
+  - **Catch** and **Taunt** stay on each attack.
+- **Damage on the card.** Once an attack's damage is rolled, the card shows the total under that attack, with the same apply buttons as the damage card: **½**, apply, **×2**, Shield Block and heal for each target, and a row for the selected tokens. A damage roll kept from the players (a GM-only roll) shows on the GM's card only. An attack every target avoided has no **Roll damage** button.
+- **Debuff buttons.** A target who failed to avoid an attack that carries a debuff gets a button for it, such as **Burning** for a Bad Llama's Lava Spit. It gives the debuff to that target (the selected tokens only if the target is gone). Other words for a standard debuff work (Burning gives Burned, Poison gives Poisoned), an entry naming several (Take Down and Terrified) gives each, and a mob's own condition the system has no rules for (Webbed) is added as a plain condition with that name.
+
+### Pop-outs and chat scrolling
+
+- **Pop out attack cards** (each user): when mobs declare attacks on a crawler, the card opens in its own window for the crawler's owners. It updates as attacks are answered and damage is rolled, and when more attacks join the card the window follows it. **Every attack card** pops them out for the GM too; **Never** turns it off.
+- **Scroll chat to new cards** (each user, on): turn it off to stop the chat log jumping to the bottom for every new card. Your own typed messages still scroll it. For the GM, a card more attacks join is then updated where it is, instead of moving to the bottom of the chat.
 
 ### Mob Advantage and Disadvantage
 
