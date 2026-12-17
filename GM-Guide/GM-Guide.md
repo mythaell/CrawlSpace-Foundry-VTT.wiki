@@ -261,7 +261,7 @@ A loot box item has a tier and a type. On its sheet:
 - **Prepare contents** generates the contents (preview, reroll, edit), lets you drop items in yourself, or blind-generates them sealed and unseen. The quantities you choose are kept as they are.
 - **Sealed contents**, on the box's Details tab, is where the GM edits what is inside:
   - drop items from a compendium or the sidebar to add them: anything a crawler can carry (weapons, equipment, consumables, ammunition, tattoos, loot, crafting materials, crafting tables, even another loot box). Items dropped on **Crawler Awards** go in the same way;
-  - change each item's **quantity**, or remove it. A quantity is a number or a roll formula such as `1d4`, `2d6+1` or `1d3*10`; a formula is checked as you type it and rolled when the box is opened (each box of a stack rolls its own), rounded down. An item that rolls 0 isn't given. The opening card shows each rolled count beside its formula. The item quantities in the **Crawler Awards** preview take formulas the same way;
+  - change each item's **quantity**, or remove it. A quantity is a number or a roll formula such as `1d4`, `2d6+1` or `1d3*10`; a formula is checked as you type it and rolled when the box is opened (each box of a stack rolls its own), rounded down. An item in a box always gives at least 1, however low its formula rolls (`1d4-5` gives 1). The opening card shows each rolled count beside its formula. The item quantities in the **Crawler Awards** preview take formulas the same way;
   - set the **Gold to award**, or tick **Roll Gold when opened** instead;
   - **Save box contents**.
 
