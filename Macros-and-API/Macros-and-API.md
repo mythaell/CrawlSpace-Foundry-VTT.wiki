@@ -50,6 +50,8 @@ Script macros can call the system through `game.crawlspace`:
 | `skillCreator.open({actor})` | Opens the Skill Creator. With an actor, the skill goes onto that crawler, and its owner may use it; without one, GM only. `skillCreator.randomHobby()` picks a hobby. |
 | `leaderboard.open()` | Opens Leaderboard & Population. |
 | `leaderboard.announcePopulation(floor)` | Posts the crawlers-remaining card for a floor. |
+| `stats.get(actor)` | The actor's gameplay stats (see [Stats](Character-Sheet#stats)): `encounters`, `kills.mobs`, `kills.blows`, `damage`, `healing`, `downed`, `deaths`, `potions`, `scrolls`, `lootBoxes`, `gold`, `deepestFloor`, `checks`/`attacks`/`defenses` by result, `answers`, and `uses` (name, type, count). Null for mobs and NPCs. |
+| `stats.reset(actor)` | GM. Starts an actor's stats over at 0. |
 | `minimapMarker.of(token)` | What a token shows as on the minimap: `{category, shape, color}`. |
 | `config` | The system's configuration: damage types, debuffs, phases and so on. |
 

@@ -18,7 +18,7 @@ The crawler sheet has a sidebar, which is always visible, and icon tabs. Hover a
 13. Spells tab
 14. Abilities tab
 15. Effects tab
-16. Biography tab
+16. Biography tab (the Stats tab is beside it)
 
 
 ## Sorting tables
@@ -219,6 +219,27 @@ This tab holds:
 - notes.
 
 Personal spaces are their own actors now (see [[Personal Spaces]]). Text from the old Personal Space fields was moved onto the crawler's space.
+
+## Stats
+
+The last tab (the bar chart icon) shows numbers the system keeps quietly as you play. Nothing is posted to chat and nothing here changes the game. Pets, mounts and minions keep the same numbers, shown under their **Notes** tab.
+
+| Count | What adds to it |
+| --- | --- |
+| Encounters | Each fight the crawler took part in, counted when the combat ends. |
+| Mobs killed | Every mob that died in a fight the crawler was in, whoever killed it. Four mobs die: everyone in the fight gets 4. |
+| Killing blows | One per kill where the crawler's damage (or their pet's or minion's) dealt the last blow. Undo on the damage card takes it back. |
+| Damage dealt and taken | Health slots lost through damage cards. |
+| Healing done and received | Health slots healed through healing cards. Healing yourself counts as both. |
+| Times Dying, Deaths | Dropping onto the last health slot; reaching 0 health. |
+| Potions drunk, Scrolls read, Loot boxes opened | Each one used or opened. A stack of three boxes counts as three. |
+| Gold gained | Every rise in gold. Spending doesn't take it back. |
+| Deepest floor | The deepest floor the crawler has reached. |
+| Rolls | Checks, attacks and defenses (Evade, Shield Block, Blade Clap) by result, from Critical Fail to Critical. An attack counts once: its natural 1 or 20, or its best result against its targets. A roll rerolled with AI Favor counts once, at its new result. |
+| Answers to attacks | Evade, Shield Block, Blade Clap, Tank, Catch, Taunt and Intervene. |
+| Skills and spells used | Each skill and spell, however it was used: sheet, Action HUD, hotlist, Attacks row or macro. A weapon attack counts its skill. Counts follow the item, so renaming it keeps them. |
+
+The GM's **Reset** button starts a crawler's stats over at 0. Macros can read the numbers too; see [Macros and API](Macros-and-API#gamecrawlspace).
 
 ## Who sees a crawler's sheet
 

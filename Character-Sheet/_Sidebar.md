@@ -16,6 +16,7 @@
   - [Effects](Character-Sheet#effects)
   - [Pets, Mounts & Minions](Character-Sheet#pets-mounts--minions)
   - [Biography](Character-Sheet#biography)
+  - [Stats](Character-Sheet#stats)
   - [Who sees a crawler's sheet](Character-Sheet#who-sees-a-crawlers-sheet)
   - [Identifiers](Character-Sheet#identifiers)
 - [Combat](Combat)
