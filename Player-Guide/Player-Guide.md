@@ -284,7 +284,7 @@ Player upkeep is off unless the GM turns on **Allow player upkeep without time s
 
 A rest posts one card for the whole party, showing what each crawler got back.
 
-The hourglass beside **Level** on your sheet shows your grinding hours toward the next level. Click it to see them, with today's hours and the hours banked on each skill and spell, and to correct any of them (see [Grinding](GM-Guide#grinding)).
+The hourglass beside **Level** on your sheet shows your grinding hours toward the next level. Click it to see them, with today's hours and the hours banked on each skill and spell, and to correct any of them (see [Grinding](GM-Guide#grinding)). If a correction gives you enough hours for a level or for a skill's next rank, it asks whether to level up or make the advancement check now.
 
 ## Making a token
 

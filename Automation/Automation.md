@@ -103,6 +103,7 @@ CrawlSpace automates most of the bookkeeping in the rules: phases, damage, condi
 | What happens by itself | When | Turn off, or do by hand | More |
 | --- | --- | --- | --- |
 | Token size follows the creature's size | New or imported actors, and size changes | Resize a token by hand: it keeps its size | [GM Guide](GM-Guide#mobs-bosses-and-npcs) |
+| Crawler tokens see 60 ft | New crawlers, and once for a world's crawlers with no sight range set | Change the prototype token's vision; a set range is kept | [GM Guide](GM-Guide#mobs-bosses-and-npcs) |
 | Effect badges round the token, with stack counts | Effects change | — | [Effects and Rules](Effects-and-Rules#conditions-and-stacks) |
 | Minimap markers follow what the actor is | Always | **Minimap** in the token controls hides it | [GM Guide](GM-Guide#the-minimap) |
 | Crawler frames show health, mana, effects and kills live | Always | Collapse them from their header | [GM Guide](GM-Guide#crawler-frames) |
