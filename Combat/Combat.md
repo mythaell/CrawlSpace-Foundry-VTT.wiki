@@ -81,16 +81,18 @@ Attacks declared against the same crawlers share one card, so each crawler's inc
 - A new attack aimed at exactly the same targets as a card this round joins that card, and the card moves to the bottom of the chat. Once every attack on a card is resolved (its damage rolled, or every target avoided it), the next attack starts a new card.
 - Each attack on the card keeps its own answers (Evade, Tank, Block, Blade Clap, Catch, Taunt, Intervene), notes and **Roll damage**. A tick marks the attacks already resolved.
 - **Roll all damage** at the bottom rolls damage for every attack on the card that still needs it.
-- **Answer all.** While two or more attacks on the card wait for a crawler's answer, a row at the top of the card offers **Evade all**, **Block all**, **Blade Clap all** and **Tank all** for that crawler. Each gives that answer to every attack it hasn't answered that allows it: Block all skips attacks a shield can't block, and Blade Clap all skips those Blade Clap can't stop.
+- **Answer all.** While two or more attacks on the card wait for a crawler's answer, a row at the top of the card offers **Evade all**, **Block all** and **Tank all** for that crawler. Each gives that answer to every attack it hasn't answered that allows it: Block all skips attacks a shield can't block.
   - Each attack still gets its own roll. The roll dialog opens for the first roll only; the rest roll straight away.
   - The free Evade still applies: against a Disadvantaged attack (a ranged mob with a crawler within 5 ft, say), Evade all's roll for it costs nothing, and the other Evades share the round's one Evade Action.
-  - **Catch** and **Taunt** stay on each attack.
+  - **Blade Clap**, **Catch** and **Taunt** stay on each attack. Blade Clap is used once per Action, so it never covers every attack.
+- **Catch and Taunt** take an attack meant for someone else, so a player doesn't see them on attacks against their own crawler. Teammates and the GM do.
 - **Damage on the card.** Once an attack's damage is rolled, the card shows the total under that attack, with the same apply buttons as the damage card: **½**, apply, **×2**, Shield Block and heal for each target, and a row for the selected tokens. A damage roll kept from the players (a GM-only roll) shows on the GM's card only. An attack every target avoided has no **Roll damage** button.
 - **Debuff buttons.** A target who failed to avoid an attack that carries a debuff gets a button for it, such as **Burning** for a Bad Llama's Lava Spit. It gives the debuff to that target (the selected tokens only if the target is gone). Other words for a standard debuff work (Burning gives Burned, Poison gives Poisoned), an entry naming several (Take Down and Terrified) gives each, and a mob's own condition the system has no rules for (Webbed) is added as a plain condition with that name.
 
 ### Pop-outs and chat scrolling
 
 - **Pop out attack cards** (each user): when mobs declare attacks on a crawler, the card opens in its own window for the crawler's owners. It updates as attacks are answered and damage is rolled, and when more attacks join the card the window follows it. **Every attack card** pops them out for the GM too; **Never** turns it off.
+- **Attack card rolls only on the card** (World, on): Evade, Shield Block and Blade Clap rolls, and damage rolls, made from an attack card show only on that card, not as their own chat messages. Dice So Nice still shows the dice. A defense roll kept off the chat this way gets a star button on the card to reroll it with AI Favor. Turn the setting off to post each roll as its own card again (the rolls already made then show too). Damage applied from the card still posts its health change card, with **Undo**.
 - **Scroll chat to new cards** (each user, on): turn it off to stop the chat log jumping to the bottom for every new card. Your own typed messages still scroll it. For the GM, a card more attacks join is then updated where it is, instead of moving to the bottom of the chat.
 
 ### Mob Advantage and Disadvantage
