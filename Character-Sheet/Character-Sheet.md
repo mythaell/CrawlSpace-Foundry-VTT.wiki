@@ -146,6 +146,14 @@ With **Determine Value** at rank 1 or more, a **By value** button sorts the inve
 
 Gear that belongs to a **gear set** says so on its sheet, with the set's bonuses and how many pieces you have on. See [[Gear Sets]].
 
+### Torches and lanterns
+
+Gear with a [Light](Effects-and-Rules#light) rule lights your tokens. A lantern (a light with no duration) shines while it is equipped. A torch (a light with a duration) starts unlit, and a whole stack of torches is one item: lighting it lights one torch.
+
+- **Token HUD:** right-click your token. A flame button heads the left column when you carry light gear. Click it to light a torch, or to put out the one that is lit; it is highlighted while a light is on, and its tooltip shows the time left. Lighting equips the item.
+- **Effects tab:** the switch on the light's effect does the same.
+- **Burning:** a lit torch counts down on the game clock (the GM advancing time, upkeep, rests, combat rounds), not in real time. Put out or unequipped, it keeps the time it has left. When it runs out, the light goes out, the stack loses one torch and a chat line says how many are left. The last one is removed.
+
 ### Skill and stat potions
 
 A crawler may drink two skill potions and two stat potions over the crawl. The Inventory tab counts each: it turns orange when full and red past the limit. Drinking a third of either kind asks the GM to **Allow** or **Refuse**; refused, or with no GM online, the potion isn't drunk. The **Potion limit** setting turns the counters and the question off.

@@ -839,6 +839,8 @@ Rolled against the condition's owner at each round's Clean Up, times its stacks.
 
 While the actor has this effect, its tokens glow with that light. The token's own light comes back when the effect ends. With several lights, the brightest one wins. On gear, such as a lantern, the light is on while the item is equipped and goes off when it is unequipped, broken, removed, or switched off on the actor's Effects tab.
 
+Give the gear's effect a **Duration** (such as "1 hour") to make it a **torch**: it starts unlit, even when equipped, and burns only while it is lit. Light it, or put it out, with the torch button on the token HUD or the switch on the actor's Effects tab. Its time counts down on the game clock, not in real time: the GM's **Time** controls, upkeep and rests, and combat rounds (10 seconds each) all move it on. A torch put out or unequipped keeps the time it has left. When the time runs out, the light goes out and one torch of the stack is used up (a stack of 5 drops to 4, unlit); the last one is removed. See [Character Sheet](Character-Sheet#torches-and-lanterns).
+
 ```json
 {
   "key": "lightOrb",
