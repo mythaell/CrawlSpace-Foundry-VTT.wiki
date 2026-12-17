@@ -44,7 +44,7 @@ When an effect has shield slots left, the sheet shows how many remain.
 | Any item marked **Broken** | Never, until it is repaired. |
 | Skill or spell with a **Required Rank** | Once the skill or spell reaches that Rank. |
 | Skill or spell with an **Until Rank** | Until the skill or spell reaches that Rank. |
-| Spell | Not all the time. When the spell is cast, a copy goes on the caster as a buff (or debuff, by its Kind). If the effect has no duration of its own, it uses the spell's Duration. Casting again replaces the copies from the last cast. The item's Effects tab labels these **On self when cast**. |
+| Spell | Not all the time. When the spell is cast, a copy goes on the caster as a buff (or debuff, by its Kind). If the effect has no duration of its own, it uses the spell's Duration. Casting again replaces the copies from the last cast. The item's Effects tab labels these **On self when cast**. An effect flagged **Always on** (`flags.crawlspace.alwaysOn`) is the exception: it applies while the spell is known, like a skill's, so a trigger on it can wait for a kill. |
 
 An actor can switch one of its items' effects off for itself from its Effects tab. The item keeps its own setting. The Effects tab shows why an effect isn't applying: *Expired*, *Broken*, *Not equipped*, *Rank too low*, *Rank too high* (past its Until Rank), *Off*, or *When cast*.
 
@@ -697,6 +697,7 @@ Mana Regeneration is under [Health Regeneration / Mana Regeneration](#health-reg
 | Condition | A standard debuff's name, or a condition dropped onto the field (stored by its UUID). |
 | Stacks | How many stacks to apply (at least 1). |
 | Applies to | **Yourself**, or **The other side** (your target, or the one attacking you). |
+| Stack up to | Blank: a new copy each time the trigger fires. A number, or `RANK` for the item's Rank: firing again adds a stack to the copy it gave before, up to that many, and restarts its duration. |
 
 Always triggered. It has no **Always** option, and a new one starts on **Amazing Success**. Immunities still apply.
 
@@ -991,8 +992,11 @@ A triggered rule has three more fields:
 | **Limit** | **No limit**, **Once per round**, **Once per combat**, **Once per day** or **Once per floor**. A day follows the game clock. |
 | **Uses per limit** | How many times it can fire within that limit (1 by default). |
 | **Only attacks with** | The rule fires only for attacks made with these names, separated by commas: an item, a skill or a spell by name, or `Weapon`, `Melee`, `Ranged` or `Unarmed`. For example, *after you kill an enemy with a melee weapon* is the **You kill a foe** trigger with `Melee`. |
+| **Only against** | **Anyone**, **A foe of at least half your level** (rounded down) or **A foe of at least your level**. |
 
-In the stored form these are `limit`, `uses` and `with`, beside `when` and `timing`.
+In the stored form these are `limit`, `uses`, `with` and `foe` (`halfLevel` or `level`), beside `when` and `timing`. Apply Condition's **Stack up to** is `upTo`.
+
+For example, the Game Content module's Soul Collector has an effect for each Rank tier: **You kill a foe**, only attacks with Soul Collector, only against a foe of at least half your level, applying the spell's own damage bonus condition stacked up to `RANK`. Each tier's condition has its own duration, and a higher tier takes over the stacks a lower one gave.
 
 ### What a trigger does
 

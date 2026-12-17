@@ -113,6 +113,7 @@ A **damage effect** skill changes attacks made with other skills. On those attac
 | **Attack roll** | Normal, Advantage or Disadvantage when it is ticked (Aiming: Disadvantage). |
 | **Damage** | Adds its damage, multiplies the base dice, or multiplies the total damage (see below). |
 | **Condition** | **None**: you tick it by hand. **Target's health at or below**: see [Conditions](#conditions). |
+| **Debuffs on a hit** | Debuffs it gives a target it hits, such as `Woozy` or `Woozy and The Taint`, with a box for each of Ranks 5, 10 and 15 (see [Debuffs on a hit](#debuffs-on-a-hit)). |
 
 The numbers go where an item's numbers always go: the **Damage** section for Rank 1, and the **Rank upgrades** rows for Rank 5, 10 and 15. A blank Rank upgrade box keeps the value from before.
 
@@ -137,11 +138,17 @@ With **Target's health at or below**, a **Health % trigger** box appears in the 
 
 Health is a crawler's health bar, or a mob's slots left out of its slots.
 
+#### Debuffs on a hit
+
+A damage effect can give debuffs to the targets it hits. Write them in **Debuffs on a hit**: one name, or several joined with commas or *and*. A Rank box replaces the list from that Rank on, so list every debuff the Rank gives. A blank Rank box keeps the list from before. The roll dialog shows them beside the option, for example *gives Stunned*.
+
+When you make the attack with the box ticked, the attack card shows a button for each target that was hit. Click it to give that target the debuffs. With no target, the button gives them to the selected tokens. The debuffs aren't given on their own, because some of them are a choice (Iron Punch's Stunned at Rank 10 replaces its damage).
+
 **Cooldowns.** A damage effect skill with a **Cooldown** starts it when the attack is made with the box ticked. While it runs, the box is greyed out with the time left. The Rank upgrade rows have a cooldown box too: see [Cooldowns that change with Rank](Effects-and-Rules#cooldowns-that-change-with-rank).
 
 **Advancement.** When a damage effect is ticked, only one of the skills used is marked for advancement. If more than one could be, you are asked which.
 
-The Game Content module comes with its damage effect skills set up, including the multiplying ones. A copy in your world that was made before its compendium entry had these settings (an old import, say) picks them up when the world loads. Copies you have set up yourself keep their own settings. The [Skill Creator](GM-Guide#skill-creator) can make homebrew damage effects.
+The Game Content module comes with its damage effect skills set up, including the multiplying ones. A copy in your world that was made before its compendium entry had these settings (an old import, say) picks them up when the world loads: the rules, damage and Rank upgrades' damage it left blank, and the debuffs it gives. Copies you have set up yourself keep their own settings. The [Skill Creator](GM-Guide#skill-creator) can make homebrew damage effects.
 
 ## Hit tiers
 
