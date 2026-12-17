@@ -450,7 +450,7 @@ A mob the books print twice is listed once, using the entry with art. A mob impo
 
 With the CrawlSpace Bestiary module active, the Game Content compendium's mobs take the bestiary's portraits, and a token made from each by the token maker: the creature without its background on a light grey ring, its head, hands and weapons popping out over the top, and arms hanging down beside the ring.
 
-- It runs on its own the first time the bestiary is active in a world, and again after the content module or the bestiary updates.
+- It runs on its own the first time the bestiary is active in a world, and again after the content module or the bestiary updates. An update replaces the compendium and loses its links to the pictures, so the window then says it's checking that the portrait and token links are still valid. Tokens already made are linked again without being redrawn, which takes seconds.
 - A small window shows its progress. **Pause** carries on the next time the world loads; **Skip** stops it.
 - Mobs with their own portrait or token keep them.
 - **Make portraits and tokens** in the CrawlSpace settings runs it again.
