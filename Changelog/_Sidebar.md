@@ -31,6 +31,7 @@
 - [Macros and API](Macros-and-API)
 - [Development](Development)
 - [**Changelog**](Changelog)
+  - [0.9.9.48 (2026-12-17)](Changelog#09948-2026-12-17)
   - [0.9.9.47 (2026-12-17)](Changelog#09947-2026-12-17)
   - [0.9.9.46 (2026-12-17)](Changelog#09946-2026-12-17)
   - [0.9.9.45 (2026-12-15)](Changelog#09945-2026-12-15)

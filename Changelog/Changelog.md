@@ -1,5 +1,9 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.48 (2026-12-17)
+- **Stats tab**: crawlers quietly keep count as they play: encounters, mobs killed and killing blows (Undo takes a killing blow back), damage dealt and taken, healing, times Dying and deaths, potions, scrolls, loot boxes, gold gained, the deepest floor, rolls by result, answers to attacks, and how often each skill and spell was used. Nothing goes to chat. Pets, mounts and minions keep the same numbers under their Notes tab. The GM can reset them, and macros can read them with `game.crawlspace.stats`. See [Stats](Character-Sheet#stats).
+- The crawler sheet's Floor and Level boxes keep their width again beside the Level up and grinding hours buttons; only the Name box shrinks.
+
 ## 0.9.9.47 (2026-12-17)
 - **Damage effects fixed**: Aiming adds its damage (1d4, one more 1d4 at Ranks 5, 10 and 15). Skullcracker, Iron Punch and Toss get their Rank upgrades' damage, and copies your crawlers already have pick it up when the GM loads the world. Update the CrawlSpace Content module as well.
 - **Debuffs on a hit**: a damage effect skill can give debuffs to the targets it hits, with a list for each Rank tier. The attack card shows a button on each target hit. Dirty Fighting gives Woozy, then The Taint, Blinded and Minor Injury as it ranks up; Skullcracker gives Stunned and Blood Trail, and Iron Punch Stunned. See [Debuffs on a hit](Damage-Formulas#debuffs-on-a-hit).
