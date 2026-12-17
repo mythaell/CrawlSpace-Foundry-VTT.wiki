@@ -24,6 +24,8 @@ The History travels with the item, so a former owner's uses stay on it. It keeps
 
 The GM sees an item's **History** tab at any time. Players see it at Determine Value rank 5.
 
+On a generated item, the GM also sees the loot generator's rolls at the bottom of the History tab. Players never see them.
+
 Items from before 0.9.8.40 start their History the next time they change hands.
 
 ## Determine Value

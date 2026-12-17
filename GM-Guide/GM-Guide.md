@@ -292,6 +292,13 @@ Players see the count only.
 
 The **Item Generator**, at the bottom of the Items sidebar and in Party Upkeep, rolls an item for a tier, floor and type. The item goes into the Items directory.
 
+**Generated item descriptions.** Every generated item, from any loot system, box, Auto-loot or the Item Generator, describes what it does in plain words: first its effects (for example *+1 Damage Resistance.*, *Resistant to Sonic damage.*, *+5% of your base STR. +3 Health in Health slot 10. Hide in Shadows +4 Rank while worn.*), then the text of any Skill or Spell it grants. The dice behind it are kept for the GM:
+
+- **GM notes**: anything the generator leaves for you to finish or track, such as a Unique power's mechanics (with its suggested strength), a once-per-Floor Buff of Recovery or Restore, or a skill potion's Ranks. They show in a box at the top of the item's Description tab, to the GM only.
+- **Loot generator rolls**: the full roll trace (box, category, each property roll) at the bottom of the item's **History** tab, to the GM only.
+
+Items generated before version 0.9.9.46 kept the rolls in their description. They are rewritten in the new form when the GM loads the world, and sealed boxes rewrite theirs when they are opened. A description you have restyled is left alone.
+
 ### Loot Box Manager
 
 The **Loot Box Manager** decides what every randomly filled loot box holds. Open it with **Loot Box Manager** under the Loot heading in Configure Settings, or with **Edit loot tables** in Crawler Awards.
