@@ -623,7 +623,8 @@ The system settings are grouped into boxes:
 | Combat | Warn when out of Actions | World | Off |
 | Combat | Scroll chat to new cards | Each user | On |
 | Combat | Attack card rolls only on the card | World | On |
-| Combat | Pop out attack cards | Each user | Attacks on crawlers I own (players) |
+| Combat | Pop out attacks on my crawlers | Each user | On |
+| Combat | GM: pop out every attack card | Each user | Off |
 | Boss Battles & Sounds | Boss battle when a boss encounter starts | World | On |
 | Boss Battles & Sounds | Boss health bar | Each user | On |
 | Boss Battles & Sounds | Boss battle sound | World | The bundled sound |
