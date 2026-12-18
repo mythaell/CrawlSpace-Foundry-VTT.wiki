@@ -48,6 +48,12 @@ The **Role & Abilities** section holds a pet's role, special abilities, level 15
 
 Changing or removing the role asks first, and takes away the abilities it gave. Cancelling a pick keeps the old role.
 
+Every pet, mount and minion also has **Evade** at the top of the list, an Interrupt Action that rolls its Evade (in or out of combat). It's in the Action HUD's Actions too. In combat it counts as the follower's Evade for the round.
+
+### Resting
+
+When a crawler rests, their pets, mounts and minions recover with them: the same health slots back (1 an hour, 5 on a Short Rest, all on a Long or Full Rest) and the same debuffs cleared. Each gets its own line on the rest card. A dead pet stays dead (see [Death and Regeneration](#death-and-regeneration)), and vehicles don't heal this way.
+
 ### Attitude and taming
 
 A pet's **Attitude** toward its crawler is **Hostile**, **Calm**, **Friendly** or **Bonded**.

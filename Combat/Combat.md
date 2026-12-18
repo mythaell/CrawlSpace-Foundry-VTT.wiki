@@ -45,7 +45,7 @@ When the crawlers catch the mobs unaware, the GM clicks **Surprise Round** in th
 
 ## Mob declarations
 
-In the Mob Action Declaration phase the GM clicks **Declare selected mobs** in the combat tracker (see below), or an attack's **Attack** button on a mob or boss sheet. With crawlers targeted, the sheet button declares the attack against them straight away; with none targeted, it opens a dialog with that mob and attack already chosen. Outside combat, or for NPCs, pets, mounts and minions, the **Attack** button rolls the attack instead.
+In the Mob Action Declaration phase the GM clicks **Declare selected mobs** in the combat tracker (see below), or an attack's **Attack** button on a mob or boss sheet, the hotbar or the Action HUD. With crawlers targeted, the button declares the attack against them straight away. With none targeted, or with other mobs selected too, it opens **Declare selected mobs** with that mob and attack already picked. Outside combat, or for NPCs, pets, mounts and minions, the **Attack** button rolls the attack instead.
 
 ![Declare, Evade, damage](images/Combat/declare-evade-damage.gif)
 
@@ -69,7 +69,7 @@ In Mob Actions Resolution, **Roll damage** at the bottom of the attack card roll
 
 **Declare selected mobs** in the combat tracker opens a window that follows the canvas. It also comes as the **Declare Selected Mobs** macro in the **GM Macros** compendium, and as `game.crawlspace.declareSelected()`.
 
-1. **Target** the crawler (or crawlers) being attacked. They show under **Targets**.
+1. **Target** the crawler (or crawlers) being attacked. They show under **Targets**. A targeted crawler, pet, mount or minion that isn't in the combat yet shows as *joins the fight*, and is added to it when you declare.
 2. **Select** the mob tokens that attack it. Each gets a row, with an attack picker for each Action it still has this round. Bosses, gods and Elites get one for each crawler, less those already declared or spent moving. Each picker starts on the mob's first attack; pick **No attack** to skip one. Selected tokens that aren't mobs with attacks in the fight are listed and left out.
 3. Pick the **Mob Advantage** for these attacks, and click **Declare**. Their attacks go out on one card against the targeted crawlers.
 4. The window stays open. Target the next crawler, select the mobs that attack it, and declare again.
@@ -83,21 +83,32 @@ Attacks declared against the same crawlers share one card, so each crawler's inc
 - A new attack aimed at exactly the same targets as a card this round joins that card, and the card moves to the bottom of the chat. Once every attack on a card is resolved (its damage rolled, or every target avoided it), the next attack starts a new card.
 - Each attack on the card keeps its own answers (Evade, Tank, Block, Blade Clap, Catch, Taunt, Intervene) and notes. A tick marks the attacks already resolved.
 - **Roll damage** shows at the bottom of the card once every attack on it has been answered (or resolved). It rolls damage for every attack on the card that hit someone. A single attack gets the same card.
-- **Answer all.** While two or more attacks on the card wait for a crawler's answer, a row at the top of the card offers **Evade all**, **Block all** and **Tank all** for that crawler. Each gives that answer to every attack it hasn't answered that allows it: Block all skips attacks a shield can't block.
+- **Answer all.** While a crawler has two or more attacks on the card and something left to answer, a row at the top of the card offers **Evade all**, **Block all** and **Tank all** for that crawler. Each gives that answer to every attack it hasn't answered that allows it: Block all skips attacks a shield can't block.
   - Each attack still gets its own roll. The roll dialog opens for the first roll only; the rest roll straight away.
-  - The free Evade still applies: against a Disadvantaged attack (a ranged mob with a crawler within 5 ft, say), Evade all's roll for it costs nothing, and the other Evades share the round's one Evade Action.
+  - **Free Evades first.** While any attack on the card gives the crawler a free Evade (a Disadvantaged attack, such as a ranged mob with a crawler within 5 ft, or one they Taunted at Taunt Rank 5), the button reads **Roll free Evades** and rolls only those. Afterwards it is **Evade all** again: every attack still unanswered, plus the free Evades that failed, rolled again with the round's one Evade Action.
   - **Blade Clap**, **Catch** and **Taunt** stay on each attack. Blade Clap is used once per Action, so it never covers every attack.
-- **Catch and Taunt** take an attack meant for someone else. A player sees them only while they own at least one crawler in the fight that the attack doesn't target, so a player whose only crawler is attacked doesn't see them, but one who also plays the crawler beside it does. The GM always does.
+- **Catch and Taunt** take an attack meant for someone else. A player sees them only while they own at least one crawler in the fight that the attack doesn't target, so a player whose only crawler is attacked doesn't see them, but one who also plays the crawler beside it does. The GM always does. See [Taunt and Catch](#taunt-and-catch).
 - **Damage on the card.** Once an attack's damage is rolled, its total shows on that attack's own title line. A damage roll kept from the players (a GM-only roll) shows on the GM's card only.
-- **Dice on hover.** Hover over a result (such as *Evade 12 · Near Miss*) or a damage total to see the dice rolled.
+- **Click for the dice.** Click a result (such as *Evade 12 · Near Miss*, or a Taunt's result) or a damage total to show that roll on the card, its dice open as in the chat log. Click it again to hide it.
 - **One apply row.** Below the attacks, the card's total damage and four buttons: **½**, apply, **×2** and heal. They act on the selected tokens. Each selected token takes the damage of every attack rolled against it (all of the card's damage, for a token none of them hit), each attack applied on its own with its damage types, so resistances, DR, a failed Evade's extra damage and a successful Shield Block still count per attack. Heal heals the same total.
 - **Debuff buttons.** A target who failed to avoid an attack that carries a debuff gets a button for it, such as **Burning** for a Bad Llama's Lava Spit. It gives the debuff to that target (the selected tokens only if the target is gone). Other words for a standard debuff work (Burning gives Burned, Poison gives Poisoned), an entry naming several (Take Down and Terrified) gives each, and a mob's own condition the system has no rules for (Webbed) is added as a plain condition with that name.
+
+### Taunt and Catch
+
+- **Taunt** (Select your own token first, then click **Taunt** on the attack): you roll the Taunt skill (CHA) against the mob's INT Difficulty. Without the skill you roll CHA at Disadvantage.
+  - **Reach:** Taunt reaches mobs within 30 ft, or 60 ft from Taunt Rank 10. A mob further away asks before you Taunt anyway.
+  - **Success:** the attack moves to your own attack card (your open card this round, or a new one), with your Taunt result on it. The card it came off keeps the attack's line, saying *Taunted onto Jesse's card.*
+  - **Amazing or Critical Success:** a window lists this round's other unanswered attacks from mobs within reach; pick one more (Amazing) or two more (Critical) to take as well.
+  - **Taunt Rank 5:** a free Evade against each attack you Taunted. If it fails, Evade again spends your Evade Action. From Rank 15 the free Evade has Advantage.
+  - **Fail:** the attack stays where it was, and its card says *Jesse attempted to taunt Gnawtria but it failed.* While a die could still make it a Success, an ally can **Intervene** on that line; if the Taunt then succeeds, the attack moves to the taunter's card.
+- **Catch:** you take the hit in the ally's place and Tank it, no roll. Your Catcher skill's Ranks add DR against the caught hit (+5 at Ranks 5, 10 and 15), and from Rank 15 the hit's debuffs don't land on you.
+- **Trying them untrained:** on the tutorial floors (1 to 3), a crawler who Taunts or Catches without the skill gets it on their sheet at Rank 0, marked, so it can be learned at upkeep like any untrained skill.
 
 ### Pop-outs and chat scrolling
 
 - **Pop out attacks on my crawlers** (each user, on): when mobs declare attacks on a crawler, the card opens in its own window for the crawler's owners. It updates as attacks are answered and damage is rolled, and when more attacks join the card the window follows it. Hits and misses keep their colours there.
 - **GM: pop out every attack card** (each user, off): the GM gets the same window for every attack card.
-- **Attack card rolls only on the card** (World, on): Evade, Shield Block and Blade Clap rolls, and damage rolls, made from an attack card show only on that card, not as their own chat messages. Dice So Nice still shows the dice. A defense roll kept off the chat this way gets a star button on the card to reroll it with AI Favor. Turn the setting off to post each roll as its own card again (the rolls already made then show too). Damage applied from the card still posts its health change card, with **Undo**.
+- **Attack card rolls only on the card** (World, on): Evade, Shield Block and Blade Clap rolls, Taunt checks, Intervene dice and damage rolls made from an attack card show only on that card, not as their own chat messages. Dice So Nice still shows the dice. A defense roll kept off the chat this way gets a star button on the card to reroll it with AI Favor. Turn the setting off to post each roll as its own card again (the rolls already made then show too). Damage applied from the card still posts its health change card, with **Undo**.
 - **Scroll chat to new cards** (each user, on): turn it off to stop the chat log jumping to the bottom for every new card. Your own typed messages still scroll it. For the GM, a card more attacks join is then updated where it is, instead of moving to the bottom of the chat.
 
 ### Mob Advantage and Disadvantage
@@ -166,6 +177,8 @@ How well an Evade goes changes more than hit or miss:
 - **Critical Fail:** the damage is doubled, and the crawler gets a **Major Injury** after combat.
 - **Amazing or Critical Success:** the crawler has Advantage on their next Attack against that mob.
 
+**Dodge** adds to Evade through its Ranks. Below Rank 5 every Evade marks it for advancement; from Rank 10 Evades against ranged attacks and spells have Advantage; at Rank 15 Evading uses no Action.
+
 When combat ends, a card lists the injuries from failed Evades, who gets first pick of each kill's loot, and the conditions that ended with the fight. A second Minor or Major Injury becomes a **Long-Term Injury**.
 
 Damage from debuffs (burning, poison and so on) ignores DR but still meets resistances and immunities. When a debuff's damage would drop a crawler to 0%, they get a **Con save** against 10 + Floor; on a success the debuff ends and the damage is avoided.
@@ -174,9 +187,9 @@ Damage from debuffs (burning, poison and so on) ignores DR but still meets resis
 
 | Help | When | How |
 | --- | --- | --- |
-| **Intervene** | Combat, after a failed roll | Spend an Interrupt to roll 1d6 and add it to an ally's d20 Check. The button shows on the card only when the die could still turn the Fail into a Success, never for a Stat Check or a Natural 1. It also works on a declaration's failed Evade. |
-| **Catch** | Combat, on a mob's declaration | Spend an Interrupt to take the hit in an ally's place. You Tank it. |
-| **Taunt** | Combat, on a mob's declaration | Spend an Interrupt and roll INT against the mob's INT Difficulty. On a success the attack turns on you, and you can still Evade. |
+| **Intervene** | Combat, after a failed roll | Spend an Interrupt to roll 1d6 and add it to an ally's d20 Check. The button shows on the card only when the die could still turn the Fail into a Success, never for a Stat Check or a Natural 1. It also works on a declaration's failed Evade, and on a failed Taunt. |
+| **Catch** | Combat, on a mob's declaration | Spend an Interrupt to take the hit in an ally's place. You Tank it; Catcher Ranks add DR. See [Taunt and Catch](#taunt-and-catch). |
+| **Taunt** | Combat, on a mob's declaration | Spend an Interrupt and roll Taunt (CHA) against the mob's INT Difficulty. On a success the attack moves to your card, and you can still Evade. See [Taunt and Catch](#taunt-and-catch). |
 | **Call a Play** | Combat, before the roll | An action from the Actions compendium: target one ally and roll 2d6 keep highest. It's added to their next Check, and if the Check succeeds without it, it goes to the damage instead. |
 | **Help** | Outside combat, before the roll | Target one ally and pick the skill. With Ranks in it you add 1d6, without 1d2. It's added to their next check with that skill. Party Checks don't take Help. |
 

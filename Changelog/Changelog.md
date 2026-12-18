@@ -1,5 +1,21 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.49 (2026-12-18)
+- **Taunt uses the Taunt skill**: a Taunt from an attack card or the Interrupt Actions rolls Taunt (CHA) against the mob's INT Difficulty, or CHA at Disadvantage without the skill. It reaches 30 ft, 60 ft from Rank 10, and asks before taunting a mob further away. An **Amazing** success takes one more of this round's attacks and a **Critical** two more, picked from a list. From **Rank 5** you get a free Evade against each attack you Taunted, with Advantage from Rank 15. See [Taunt and Catch](Combat#taunt-and-catch).
+- **Taunted attacks move to the taunter's card**, showing the Taunt's result. The card they came off says *Taunted onto Jesse's card.* A failed Taunt leaves the attack where it was with a line saying so, and an ally can **Intervene** on it while a die could still make it a success.
+- **Catcher** Ranks add +5 DR to a caught hit at Ranks 5, 10 and 15, and from Rank 15 its debuffs don't land on the catcher.
+- **Trying Taunt or Catcher untrained** on the tutorial floors (1 to 3) puts the skill on the sheet at Rank 0, marked, to learn at upkeep like any untrained skill.
+- **Dodge**: every Evade marks it until Rank 5, Evades against ranged attacks have Advantage from Rank 10, and from Rank 15 Evading uses no Action.
+- **Roll free Evades**: on an attack card, while a crawler has free Evades (Disadvantaged or Taunted attacks), the answer-all button rolls just those first. Then **Evade all** covers every other attack, plus failed free Evades rolled again.
+- **Click for the dice**: click a result or damage total on an attack card to show that roll on the card, and click again to hide it. Taunt checks and Intervene dice now stay on the card too, like Evades and damage.
+- **Pets, mounts and minions** have an **Evade** on their sheet and in the Action HUD, in or out of combat, and recover health and debuffs when their crawler rests. See [Resting](Pets-Mounts-and-Minions#resting).
+- **One declare window**: a mob's attack from its sheet, the hotbar or the Action HUD declares straight away on the targeted crawlers, or opens **Declare selected mobs** with that attack picked when nothing is targeted or other mobs are selected. The old single-mob dialog is gone. Targeted crawlers who aren't in the combat yet join it when attacked.
+- A failed Evade's extra damage (Major and Critical Fails) is applied from the attack card again.
+- **Loot boxes** set to **Roll Gold when opened** roll their tier's standard Gold and add it to the crawler. See [Loot boxes](GM-Guide#loot-boxes).
+- **Revive Selected Mobs**: a GM macro (in the GM Macros compendium, or `game.crawlspace.reviveSelected()`) brings the selected dead mobs back to 1 health slot.
+- Soul Collector's old killing-blow checkbox is gone from the item details; its Rank rules handle it.
+- Update the CrawlSpace Content module as well.
+
 ## 0.9.9.48 (2026-12-17)
 - **Stats tab**: crawlers quietly keep count as they play: encounters, mobs killed and killing blows (Undo takes a killing blow back), damage dealt and taken, healing, times Dying and deaths, potions, scrolls, loot boxes, gold gained, the deepest floor, rolls by result, answers to attacks, and how often each skill and spell was used. Nothing goes to chat. Pets, mounts and minions keep the same numbers under their Notes tab. The GM can reset them, and macros can read them with `game.crawlspace.stats`. See [Stats](Character-Sheet#stats).
 - The crawler sheet's Floor and Level boxes keep their width again beside the Level up and grinding hours buttons; only the Name box shrinks.

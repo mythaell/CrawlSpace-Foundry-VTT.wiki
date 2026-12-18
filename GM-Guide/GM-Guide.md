@@ -266,7 +266,7 @@ A loot box item has a tier and a type. On its sheet:
   - **Save box contents**.
 
   Items and Gold stay sealed until the box is opened. Removing every item and the Gold makes the box roll its contents when opened instead.
-- **Roll Gold when opened** keeps the items sealed but leaves the Gold to chance. Each box rolls its Gold as it is opened, as the active loot system gives Gold for the box's tier and type, on the floor of the crawler who opens it. On Floor 1 that's none; with Homebrew, only when the box's gold row comes up.
+- **Roll Gold when opened** keeps the items sealed but leaves the Gold to chance. Each box rolls its tier's standard Gold as it is opened (Bronze 1d10, Silver 1d10 × 100, Gold 1d6 × 1,000 and so on), whatever loot system the world uses, and adds it to the crawler who opens it. There's no Gold on Floor 1, in Earth boxes or in Celestial ones.
 - A blank scroll (such as "Spell Scroll (Standard)") dropped into a box asks which spell it holds, and at what Rank.
 - With nothing prepared, the contents roll for the box's tier and type when it is opened.
 - **Open box** opens it. Boxes usually open during Safe Room upkeep.
