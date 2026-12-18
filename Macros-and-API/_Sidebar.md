@@ -30,6 +30,7 @@
 **Advanced**
 - [**Macros and API**](Macros-and-API)
   - [Hotbar macros](Macros-and-API#hotbar-macros)
+  - [Edit JSON](Macros-and-API#edit-json)
   - [game.crawlspace](Macros-and-API#gamecrawlspace)
 - [Development](Development)
 - [Changelog](Changelog)

@@ -1,5 +1,8 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.51 (2026-12-18)
+- **Edit JSON** (advanced): the ⋮ menu of every actor and item sheet shows its data as JSON. Copy it, save it as a file, or paste or load another actor's or item's JSON and replace this one with it, keeping its id, folder and ownership. Works on items a crawler owns too. See [Edit JSON](Macros-and-API#edit-json).
+
 ## 0.9.9.50 (2026-12-18)
 - **Ranges grow with Rank**: each Rank 5, 10 and 15 upgrade row on a skill or spell has a **Range** box that replaces its range from that Rank, like the Cooldown box. Skills now have a Range field as spells do.
 - **Range rule**: a new rule adds feet to the range of the named skills or spells, or All, on top of their Rank's range. Touch, Self, Melee and other ranges without a distance stay as they are. See [Range](Effects-and-Rules#range).

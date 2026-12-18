@@ -11,6 +11,15 @@ Shift-click a macro to skip the roll dialog.
 
 Each user gets a macro of their own, so a player's hotbar never holds the GM's macro. They are script macros: a player whose role lacks Foundry's **Use Script Macros** permission gets a warning instead. The GM can allow it under **Configure Permissions**.
 
+## Edit JSON
+
+For advanced users: **Edit JSON** in the ⋮ menu of any actor or item sheet (skills, spells, gear, every kind) shows that document's data as JSON in a code editor. It's only in that menu, and only for the document's owners.
+
+- **Copy** puts the JSON on the clipboard; **Save as file** downloads it as a `.json` file.
+- Paste another actor's or item's JSON into the editor, or **Load file** to read one in, then **Replace** to turn this document into it: name, picture, type, data and effects, and for an actor its items. It keeps its own id, folder and ownership, so links to it still work. Older JSON is updated the way Foundry's own Import Data does it. This can't be undone.
+- **Undo changes** puts back the document's current JSON. Ctrl+F opens find and replace.
+- Someone who can see the document but not edit it can still copy and save its JSON.
+
 ## `game.crawlspace`
 
 Script macros can call the system through `game.crawlspace`:
