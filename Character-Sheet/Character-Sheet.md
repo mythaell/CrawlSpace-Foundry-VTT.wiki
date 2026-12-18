@@ -55,6 +55,7 @@ Click a column header on a sheet's tables (skills, spells, inventory, abilities 
 - **Rank cap.** Ranks stop at 15. A race or class exception lifts linked skills to 20 from Floor 7.
 - **Marked for advancement.** A successful use marks a skill or spell. Marked rows roll to advance during upkeep.
 - **Rank upgrades.** Rank 5, 10 and 15 upgrades are listed on the item, and written at the end of its description under a **Rank upgrades** heading. Roll cards leave that list out, and the sheet's rows don't repeat it. An effect with a rank requirement switches on when that rank is reached.
+- **Range.** Skills and spells have a Range. Each Rank upgrade row has a **Range** box that replaces it from that Rank ("90 ft" at Rank 10), and [Range rules](Effects-and-Rules#range) add feet on top. The spell table shows the range in use in bold teal; click into it to edit the range as written.
 - **Cooldowns.** These start only after the skill or spell is actually used, or, for a damage effect skill, when an attack is made with it ticked. A cooldown can get shorter at Rank 5, 10 and 15. A running cooldown shows a live countdown on its row on the Actions tab, with a reset button, and an hourglass over its hotlist button.
 - **Spells** cost mana:
   - Muted crawlers can't cast.
@@ -84,7 +85,7 @@ Formulas use Foundry dice notation plus a few CrawlSpace terms:
 2. Healing box: the formula heals instead
 3. Damage types
 4. Area box: shows the Area block
-5. Rank upgrades: damage, cooldown and text at Rank 5, 10 and 15
+5. Rank upgrades: damage, cooldown, range and text at Rank 5, 10 and 15
 6. Damage types that change at a Rank (here Fire and Force from Rank 10)
 7. The Area block, with its templates
 

@@ -1,5 +1,10 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.50 (2026-12-18)
+- **Ranges grow with Rank**: each Rank 5, 10 and 15 upgrade row on a skill or spell has a **Range** box that replaces its range from that Rank, like the Cooldown box. Skills now have a Range field as spells do.
+- **Range rule**: a new rule adds feet to the range of the named skills or spells, or All, on top of their Rank's range. Touch, Self, Melee and other ranges without a distance stay as they are. See [Range](Effects-and-Rules#range).
+- The spell table, item summary, expanded rows and Action HUD show the range in use. In the spell table a changed range shows in bold teal; click into it to edit the range as written.
+
 ## 0.9.9.49 (2026-12-18)
 - **Taunt uses the Taunt skill**: a Taunt from an attack card or the Interrupt Actions rolls Taunt (CHA) against the mob's INT Difficulty, or CHA at Disadvantage without the skill. It reaches 30 ft, 60 ft from Rank 10, and asks before taunting a mob further away. An **Amazing** success takes one more of this round's attacks and a **Critical** two more, picked from a list. From **Rank 5** you get a free Evade against each attack you Taunted, with Advantage from Rank 15. See [Taunt and Catch](Combat#taunt-and-catch).
 - **Taunted attacks move to the taunter's card**, showing the Taunt's result. The card they came off says *Taunted onto Jesse's card.* A failed Taunt leaves the attack where it was with a line saying so, and an ally can **Intervene** on it while a die could still make it a success.

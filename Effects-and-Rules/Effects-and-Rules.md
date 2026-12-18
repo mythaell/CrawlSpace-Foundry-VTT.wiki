@@ -89,7 +89,7 @@ Every rule also has a **When** field. It defaults to **Always (no trigger)**; se
 | Category | Rules |
 | --- | --- |
 | Stats | [Enhanced Stat Bonus](#enhanced-stat-bonus), [Base Stat Bonus](#base-stat-bonus), [Stat Modifier](#stat-modifier), [Stat Percent](#stat-percent), [Modifier Loss](#modifier-loss), [Evade](#evade), [Move](#move), [Step](#step) |
-| Skills & spells | [Enhanced Skill Rank](#enhanced-skill-rank--enhanced-spell-rank), [Enhanced Spell Rank](#enhanced-skill-rank--enhanced-spell-rank), [Base Skill Rank](#base-skill-rank--base-spell-rank), [Base Spell Rank](#base-skill-rank--base-spell-rank), [Rank Cap](#rank-cap), [Advantage / Disadvantage](#advantage--disadvantage), [Inherent Spell](#inherent-spell) |
+| Skills & spells | [Enhanced Skill Rank](#enhanced-skill-rank--enhanced-spell-rank), [Enhanced Spell Rank](#enhanced-skill-rank--enhanced-spell-rank), [Base Skill Rank](#base-skill-rank--base-spell-rank), [Base Spell Rank](#base-skill-rank--base-spell-rank), [Range](#range), [Rank Cap](#rank-cap), [Advantage / Disadvantage](#advantage--disadvantage), [Inherent Spell](#inherent-spell) |
 | Attacks | [Damage Bonus](#damage-bonus), [Armor Piercing](#armor-piercing) |
 | Damage response | [Damage Reduction](#damage-reduction), [Anti-Piercing](#anti-piercing) (not in the list; see its section), [Damage Type Resistance](#damage-type-resistance--vulnerability--immunity), [Damage Type Vulnerability](#damage-type-resistance--vulnerability--immunity), [Damage Type Immunity](#damage-type-resistance--vulnerability--immunity), [Condition Immunity](#condition-immunity), [Magic Damage Cap](#magic-damage-cap), [Half Area Damage](#half-area-damage) |
 | Health | [Health Bonus](#health-bonus), [Shield](#shield), [Health Regeneration](#health-regeneration--mana-regeneration) |
@@ -313,6 +313,25 @@ Base ranks count as the skill's own Rank, before enhanced bonuses. A race, class
 Skill and spell rank bonuses also count toward **Required Rank** and **Until Rank**, unless the rank bonus is itself on a rank-gated effect.
 
 **Granted skills.** When an active, positive Enhanced or Base Skill Rank bonus names a skill a crawler doesn't have, the skill is added to the crawler: copied from the compendiums when one matches by name, or made with just its name. The added skill has a learned Rank of 0, so its ranks come only from the bonus. An item that grants a skill this way, such as a weapon with a skill rank effect, gives the skill when it is equipped. The skill stays if the bonus goes away; delete it by hand if you don't want it.
+
+#### Range
+
+| Field | Meaning |
+| --- | --- |
+| Skill or spell | A name, several separated by commas, or **All** for every skill and spell. |
+| Range (ft) | Feet added to its range. A negative number shortens it, never below 0. |
+
+Lengthens the range of the named skills and spells while the effect is active, on top of their range at the current Rank (see [Rank upgrades](Character-Sheet#skills-and-spells)). Only a range that starts with a distance grows: "60 ft" with +30 becomes "90 ft", while Touch, Self, Melee, Sight and area text such as "Self (30-foot cone)" stay as they are. Several Range rules add up.
+
+The new range shows on the item, the crawler's spell table, the expanded rows and the Action HUD. A skill or spell that becomes ranged this way counts as ranged for [Reach and cover](Combat#reach-and-cover).
+
+```json
+{
+  "key": "Fireball, Magic Missile",
+  "type": "crawlspace.range",
+  "value": 30
+}
+```
 
 #### Rank Cap
 
