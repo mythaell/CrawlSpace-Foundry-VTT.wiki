@@ -31,6 +31,7 @@
 - [**Macros and API**](Macros-and-API)
   - [Hotbar macros](Macros-and-API#hotbar-macros)
   - [Edit JSON](Macros-and-API#edit-json)
+  - [Update copies](Macros-and-API#update-copies)
   - [game.crawlspace](Macros-and-API#gamecrawlspace)
 - [Development](Development)
 - [Changelog](Changelog)

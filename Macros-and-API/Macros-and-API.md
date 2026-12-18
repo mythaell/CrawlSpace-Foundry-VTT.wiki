@@ -20,6 +20,17 @@ For advanced users: **Edit JSON** in the ⋮ menu of any actor or item sheet (sk
 - **Undo changes** puts back the document's current JSON. Ctrl+F opens find and replace.
 - Someone who can see the document but not edit it can still copy and save its JSON.
 
+## Update copies
+
+For the GM: **Update copies** in the ⋮ menu of any item sheet (a sidebar item, a compendium item, or one an actor owns) pushes that item to every copy of it in actors' inventories. Use it after fixing an item, so crawlers and mobs who already have it get the fix.
+
+> **⚠️ Warning:** Update copies overwrites every copy with this item's data. Any change made to a copy on purpose is lost: a weapon renamed by its owner, a homebrew tweak to one crawler's spell, an item's own picture, extra damage, notes, effects or rules added to one copy. Check the list in the dialog first, and if a copy was changed intentionally, rename it or make the change again afterwards. It can't be undone.
+
+- **What counts as a copy:** an item of the same kind with the same name, ignoring capitals and spaces at the ends. It looks through every actor in the sidebar and every unlinked token on every scene. Actors in compendiums and other items in the sidebar's Items list are left alone.
+- **Confirm first:** a dialog lists how many copies there are and which actors have them. Nothing changes unless you click **Yes**.
+- **What each copy takes:** this item's name, picture, data and effects (its rules).
+- **What each copy keeps:** its quantity, equipped state and hand, broken state, loaded ammo, Rank and its overrides, advancement mark, cooldown, Soul Collector kill stacks, spell usage (Learned, Inherent and so on), and a loot box's sealed contents.
+
 ## `game.crawlspace`
 
 Script macros can call the system through `game.crawlspace`:
