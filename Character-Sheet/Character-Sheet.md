@@ -56,7 +56,7 @@ Click a column header on a sheet's tables (skills, spells, inventory, abilities 
 - **Marked for advancement.** A successful use marks a skill or spell. Marked rows roll to advance during upkeep.
 - **Rank upgrades.** Rank 5, 10 and 15 upgrades are listed on the item, and written at the end of its description under a **Rank upgrades** heading. Roll cards leave that list out, and the sheet's rows don't repeat it. An effect with a rank requirement switches on when that rank is reached.
 - **Range.** Skills and spells have a Range. Each Rank upgrade row has a **Range** box that replaces it from that Rank ("90 ft" at Rank 10), and [Range rules](Effects-and-Rules#range) add feet on top. The spell table shows the range in use in bold teal; click into it to edit the range as written.
-- **Cooldowns.** These start only after the skill or spell is actually used, or, for a damage effect skill, when an attack is made with it ticked. A cooldown can get shorter at Rank 5, 10 and 15. A running cooldown shows a live countdown on its row on the Actions tab, with a reset button, and an hourglass over its hotlist button.
+- **Cooldowns.** These start only after the skill or spell is actually used, or, for a damage effect skill, when an attack is made with it ticked. A cooldown can get shorter at Rank 5, 10 and 15. A running cooldown darkens the item's icon with a clockwise sweep, on its hotlist button and its row, and an hourglass by its name shows the time left on hover, with a reset button. See [Seeing a cooldown](Effects-and-Rules#seeing-a-cooldown).
 - **Spells** cost mana:
   - Muted crawlers can't cast.
   - A spell you can't afford warns instead of casting.
@@ -121,9 +121,9 @@ Rows are built for you from your gear, skills and spells, and they have no edit 
 
 ### Bombs and explosives
 
-Explosives (consumables of the Explosives kind) need no skill to own or use. Their attack is thrown: it uses your **Throwing** skill, or DEX if you don't have it, never the skill named in their details. They do their own damage, and spend one unit once the check is accepted.
+Explosives (consumables whose **Type** mentions explosives, a bomb or a grenade) need no skill to own or use. Their attack is thrown: it uses your **Throwing** skill, or DEX if you don't have it, never the skill named in their details. They do their own damage, and spend one unit once the check is accepted.
 
-- **Area.** Tick the **Area** box in the bomb's Damage block to give it an area (a 10 ft circle until you change it in its Area editor). Place it from the attack card, as for special ammunition. The card keeps the area, so it still places after your last bomb is gone.
+- **Area.** Tick the **Area** box in the bomb's Damage block to give it an area (a 10 ft circle until you change it in its Area editor). Place it from the attack card, as for special ammunition. The card keeps the area, so it still places after your last bomb is gone. A Splash area does half damage; see [Areas and auras](Combat#areas-and-auras).
 - **Handling.** Before each throw you're asked whether to roll a handling check first: **Yes** rolls it and then throws, **No** just throws, and closing the prompt throws nothing.
 - **Handle** on the attack row rolls the same check on its own: an unopposed INT check with Explosives Handling (or the handling skill the bomb names) against the floor's Difficulty. On a failure the GM is shown your skill's description and decides what happens.
 

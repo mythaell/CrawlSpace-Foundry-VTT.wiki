@@ -7,7 +7,7 @@ This page covers the effect sheet, every rule element, triggers, durations, and 
 ![An effect sheet with an Apply Condition rule](images/Effects-and-Rules/effect-sheet.png)
 
 1. Kind
-2. Applies to the owner
+2. Applies
 3. The rule's type
 4. Condition
 5. Applies to
@@ -26,7 +26,8 @@ This page covers the effect sheet, every rule element, triggers, durations, and 
 | Required Rank | On a skill or spell: the effect only works once that skill or spell reaches this Rank. |
 | Until Rank | On a skill or spell: the effect stops working once that skill or spell reaches this Rank. Use it for a cost that a higher Rank takes away. With both, the effect works from the Required Rank up to the Rank below the Until Rank. |
 | Cast at Rank | The Rank the spell was cast at. It is filled in when a spell is cast. |
-| Applies to the owner | Only on an item's effect. Off means the effect is for targets. See [Where effects come from](#where-effects-come-from). An effect with triggered rules, such as one that applies a condition when you hit, needs this on. |
+| Applies | Only on an item's effect: **On self** (on the item's owner; **On self when cast** for a spell), **On target**, or **In area**. See [Where effects come from](#where-effects-come-from). An effect with triggered rules, such as one that applies a condition when you hit, needs **On self**. |
+| Affects | Only for **In area**: who carries the effect while inside the placed area: **Friendly**, **Hostile (mobs)**, **Neutral** or **Everyone**. |
 | Description | Free text. |
 | Rules | The effect's rule elements. |
 
@@ -36,7 +37,7 @@ When an effect has shield slots left, the sheet shows how many remain.
 
 **On an actor.** The effect applies while it is on and not expired.
 
-**On an item, with "Applies to the owner" on.** The effect applies to the item's owner, with some exceptions:
+**On an item, applying On self.** The effect applies to the item's owner, with some exceptions:
 
 | Item | When the effect applies |
 | --- | --- |
@@ -48,12 +49,14 @@ When an effect has shield slots left, the sheet shows how many remain.
 
 An actor can switch one of its items' effects off for itself from its Effects tab. The item keeps its own setting. The Effects tab shows why an effect isn't applying: *Expired*, *Broken*, *Not equipped*, *Rank too low*, *Rank too high* (past its Until Rank), *Off*, or *When cast*.
 
-**On an item, with "Applies to the owner" off.** The effect is a condition the item gives to targets. The tab labels it **On target**. Using the skill or spell posts a card that lists the conditions its current Rank gives. To apply one:
+**On an item, applying On target.** The effect is a condition the item gives to targets. The tab labels it **On target**. Using the skill or spell posts a card that lists the conditions its current Rank gives. To apply one:
 
 - click the crosshair on the card to apply it to your targeted tokens; or
 - drag it from the card or the item sheet onto a token, or onto a sheet.
 
 A player can apply it to a token they don't own: the active GM applies it for them. The condition's origin is the item, so effects that need to know the caster can find them.
+
+**On an item, applying In area.** The effect goes on the item's placed area instead of on anyone. Pick in **Affects** who it works on, by each token's own disposition: **Friendly**, **Hostile (mobs)**, **Neutral** or **Everyone**. Tokens of that kind get it when they enter the area and lose it when they leave; ones already inside when it is placed get it straight away. It doesn't go on the item's card for targets. The area keeps a copy of the effect, so a used-up smoke bomb's cloud keeps working. Click the tag on the item's Effects tab to go round **On self → On target → In area**, or set **Applies** on the effect sheet. See [Areas and auras](Combat#areas-and-auras).
 
 ## How rules are stored
 
@@ -94,7 +97,7 @@ Every rule also has a **When** field. It defaults to **Always (no trigger)**; se
 | Damage response | [Damage Reduction](#damage-reduction), [Anti-Piercing](#anti-piercing) (not in the list; see its section), [Damage Type Resistance](#damage-type-resistance--vulnerability--immunity), [Damage Type Vulnerability](#damage-type-resistance--vulnerability--immunity), [Damage Type Immunity](#damage-type-resistance--vulnerability--immunity), [Condition Immunity](#condition-immunity), [Magic Damage Cap](#magic-damage-cap), [Half Area Damage](#half-area-damage) |
 | Health | [Health Bonus](#health-bonus), [Shield](#shield), [Health Regeneration](#health-regeneration--mana-regeneration) |
 | Mana | [Mana](#mana), [Mana Regeneration](#health-regeneration--mana-regeneration) |
-| Special | [Apply Condition](#apply-condition), [Reduce Condition](#reduce-condition), [Note](#note), [Hotlist Slots](#hotlist-slots), [Extra Actions](#extra-actions), [Clean Up Damage](#clean-up-damage), [Light](#light), [Raise as Minion](#raise-as-minion), [Custom](#custom) |
+| Special | [Apply Condition](#apply-condition), [Reduce Condition](#reduce-condition), [Note](#note), [Hotlist Slots](#hotlist-slots), [Extra Actions](#extra-actions), [Clean Up Damage](#clean-up-damage), [Light](#light), [Dark](#dark), [Raise as Minion](#raise-as-minion), [Custom](#custom) |
 
 All results round down.
 
@@ -453,14 +456,14 @@ No fields. Attacks made with the item this effect is on ignore DR. Put it on the
 >
 > The effect holding it must still be active on the owner:
 >
-> - **Applies to the owner** is **on** (the item's Effects tab says **On self**);
+> - **Applies** is **On self** (the item's Effects tab says **On self**);
 > - a weapon must be **equipped**, and not broken;
 > - on a skill or spell, a **Required Rank** makes it a Rank upgrade.
 
 **Example: a piercing spear.**
 
 1. Open the spear's sheet and go to its **Effects** tab. Create an effect, such as *Piercing Tip*.
-2. Leave **Applies to the owner** on.
+2. Leave **Applies** on **On self**.
 3. On the effect's **Rules**, add **Armor Piercing**. It has no fields.
 4. Equip the spear. Its attacks on the Attacks table now ignore DR.
 
@@ -526,7 +529,7 @@ Either way it shows on the Rules list as **Special (other)**.
 **Example: anti-piercing plate.**
 
 1. Open the armor's sheet and go to its **Effects** tab.
-2. Create an effect named *Anti-Piercing*, and leave **Applies to the owner** on.
+2. Create an effect named *Anti-Piercing*, and leave **Applies** on **On self**.
 3. Equip the armor. Its DR now counts against Armor Piercing attacks. Other armor the wearer has doesn't.
 
 ```json
@@ -726,11 +729,11 @@ Always triggered. It has no **Always** option, and a new one starts on **Amazing
 >
 > So for "when I hit something, it becomes Burned":
 >
-> 1. On the item, the effect's **Applies to the owner** is **on**. The item's Effects tab labels it **On self**.
+> 1. On the item, the effect's **Applies** is **On self**, as the item's Effects tab labels it.
 > 2. The rule's **When** is the hit you want, such as **Any success** or **Critical Success**.
 > 3. The rule's **Applies to** is **The other side**.
 >
-> On a weapon, the effect must also be equipped to work. If **Applies to the owner** is off, the effect is a condition for targets: it never sits on the attacker, so its trigger never fires.
+> On a weapon, the effect must also be equipped to work. If **Applies** is **On target**, the effect is a condition for targets: it never sits on the attacker, so its trigger never fires.
 >
 > On a spell, the item's Effects tab labels it **On self when cast**: casting the spell puts the effect on the caster. That copy belongs to the caster, not the spell, so its trigger fires for any of the caster's rolls while it lasts.
 
@@ -873,9 +876,19 @@ Give the gear's effect a **Duration** (such as "1 hour") to make it a **torch**:
 }
 ```
 
+#### Dark
+
+| Field | Meaning |
+| --- | --- |
+| Dark (ft) | Darkness radius. |
+| Dim (ft) | Dim radius. It is never less than Dark. |
+| Range (ft) | As for [Light](#light): only for an orb you can move. |
+
+The same as [Light](#light), but the token gives off darkness (Foundry's negative light) instead, which dims or blacks out the light around it. If an actor has both a Light and a Dark rule, the Dark one wins. It ends the same ways a light does, and the token's own light comes back.
+
 #### Raise as Minion
 
-No fields. Put it on a condition with **Applies to the owner** off, and apply that condition to a mob, usually a dead one. The mob:
+No fields. Put it on a condition with **Applies** set to **On target**, and apply that condition to a mob, usually a dead one. The mob:
 
 - rises at half its health slots;
 - becomes its caster's minion and fights on the crawlers' side;
@@ -1154,6 +1167,10 @@ A [damage effect skill](Damage-Formulas#damage-effect-skills)'s cooldown starts 
 Each **Rank upgrades** row (Rank 5, 10, 15) on a skill or spell has a **Cooldown** box. Filled in, it replaces the cooldown from that Rank on; blank keeps the one before. For example, **Cooldown** `24 hours` with `12 hours` at Rank 5 and `3 hours` at Rank 15 gives 24 hours at Ranks 1-4, 12 hours at Ranks 5-14 and 3 hours from Rank 15.
 
 The sheet's summary, the item's row and the cooldown that starts all use the cooldown at the current Rank.
+
+### Seeing a cooldown
+
+While a cooldown runs, the item's icon on the hotbar and in the sheet's Skills, Spells and inventory tables is darkened, with a lit wedge sweeping clockwise from the top as the time runs out. A cooldown that waits on an event, such as a long rest, stays fully dark. Hover the icon, or the hourglass beside the item's name, for the time left, such as *1m 30s* or *2h 5m*: units that are zero are left out. Owners can reset a cooldown with the arrow beside the hourglass.
 
 ## Race, class and background builds
 

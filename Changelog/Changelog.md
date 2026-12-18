@@ -1,5 +1,16 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.53 (2026-12-18)
+- **Effects in an area**: an item's effect can apply **In area**, alongside On self and On target. It goes on the placed area, which stays put, and the tokens inside that it affects (**Friendly**, **Hostile (mobs)**, **Neutral** or **Everyone**) carry it until they leave. Set it by clicking the effect's tag on the item's Effects tab, or with the new **Applies** and **Affects** choices on the effect sheet. Make a smoke bomb with it: see [Areas and auras](Combat#areas-and-auras).
+- **Confusing Fog** is now placed where you want it instead of riding on the caster, with no marker on the caster. It covers friendly tokens inside it and goes away when its effect's duration ends (2 rounds at Rank 1). Any placed area without a Duration of its own now lasts as long as its in-area effects.
+- **Splash damage**: an area labeled Splash does half damage to tokens it reaches that the main area doesn't. Placing an item's area places its Splash on the same spot in one go.
+- **Areas hit whole squares**: a token is in an area if the area covers any part of a square it stands in, not just its center. A token outside the area takes no area damage from it, and you're told so.
+- **Area for weapons and consumables**: tick **Area** in the Damage block and an Area block (one area, no Rank tiers) appears, placed from the attack card. Any consumable whose **Type** mentions explosives, a bomb or a grenade now counts as an explosive, so it's thrown with a handling check.
+- **Dark rule**: like the Light rule, but the token gives off darkness. See [Dark](Effects-and-Rules#dark).
+- **Item details**: the Skill and Spell boxes have a search button beside their label, and their suggestion lists (and the Type list) now scroll. Drag a skill onto the Skill box to fill it in.
+- **Cooldowns look like ability icons**: a running cooldown darkens the item's icon on the hotbar and in the sheet tables, with a clockwise sweep as it runs out. Hover it for the time left, shown without zero units (*1m 30s*). See [Seeing a cooldown](Effects-and-Rules#seeing-a-cooldown).
+- Update the CrawlSpace Content module as well.
+
 ## 0.9.9.52 (2026-12-18)
 - **Update copies** (GM): the ⋮ menu of every item sheet pushes that item to every item with the same name and kind on actors and unlinked tokens, after a confirm that lists them. Each copy keeps its own quantity, Rank, mark, equipped state, cooldown and other per-copy state. **It overwrites changes made to a copy on purpose.** See [Update copies](Macros-and-API#update-copies).
 

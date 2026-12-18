@@ -273,7 +273,7 @@ When Clean Up starts, the system:
 
 ## Areas and auras
 
-Spells and skills with an **Area** place Foundry Regions from their chat card:
+Spells, skills, bombs, and weapons and consumables with an **Area** place Foundry Regions from their chat card:
 
 - Click to place the area.
 - The mouse wheel turns it; right-click skips it.
@@ -291,13 +291,21 @@ An area can grow with rank: add areas under the Rank 5, 10 or 15 tiers, and the 
 
 Targets with a Half Area Damage effect take half from area attacks.
 
+**Who an area hits.** A token is in an area if the area covers any part of any square it stands in, however little: an area reaching a quarter of a square takes in that square and everything in it. A sliver under half a percent of the square, such as an area just touching its edge, doesn't count. On a gridless scene the token's own footprint is used. Applying area damage goes by the item's latest placed area: a token outside all of it takes no damage, and you're told so.
+
+**Splash.** An area whose label includes *Splash* follows the splash rules: a token reached only by the Splash takes half damage (rounded down), while one also reached by the main area takes full damage. Half Area Damage halves it again. Only the main area is placed by hand; each Splash then lands on the same spot, facing the same way, so a 10 ft Blast and a 15 ft Splash place as one ring.
+
+**Weapons and consumables.** Tick **Area** in their Damage block to give them an area. Their Area block has one area and no Rank tiers, starting as a 10 ft circle.
+
 **Special ammunition** can have an area too. It is placed from the attack card when an attack spends that ammunition.
 
 A circle with an **aura** or **dread** rides on the caster's token. It gives its conditions to the tokens inside, and takes them away as they leave. You choose whether it works on allies, enemies or everyone, and whether it includes the caster. The caster carries a marker condition for the aura, timed by the spell's duration; removing either removes both.
 
-Some placed areas work as auras too. Confusing Fog gives each ally inside it, the caster included, the spell's condition while they stay in the fog, so mobs attack them with Disadvantage.
+**Effects in an area.** An item's effect set to apply **In area** goes on the placed area, which stays where it was put. Tokens of the kind it affects (Friendly, Hostile, Neutral or Everyone) carry it while they're inside and lose it when they leave; the caster gets no marker. Confusing Fog works this way for friendly tokens, so mobs attack anyone of the party inside it with Disadvantage. See [Where effects come from](Effects-and-Rules#where-effects-come-from).
 
-A placed area goes when its spell's duration runs out, or with the combat for "end of combat" durations.
+For example, a **smoke bomb**: a consumable with **Area** ticked and no damage formula, whose effect has the rule [Advantage / Disadvantage](Effects-and-Rules#advantage--disadvantage) with **Attacks against you** and **Disadvantage**, applying **In area** to **Everyone**. Anyone in the smoke is attacked with Disadvantage.
+
+A placed area goes when its item's Duration runs out. With no Duration, it lasts as long as the longest of its in-area effects at the item's Rank (Confusing Fog's 2 rounds at Rank 1). It goes with the combat for "end of combat" durations. Deleting it takes its effects off everyone inside.
 
 ## Time in combat
 
