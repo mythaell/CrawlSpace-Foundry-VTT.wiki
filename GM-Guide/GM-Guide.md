@@ -376,6 +376,28 @@ A mob's sheet has a **Gold** field. Enter an amount and that is the Gold its bod
 
 Each body rolls its own, and only once: healing it and killing it again rolls nothing more. Undo on the damage card that killed it takes the Gold and junk back. A mob you mark Dead by hand rolls too.
 
+**Reward multiplier.** Beside the Gold field, **Reward ×** multiplies what the mob rolls when it dies, and **Applies to** picks **Gold**, **Junk** or **Gold and junk**. It starts at 1, the rolls as they are; set 10 for a very rich mob. Results round down. Gold you entered by hand isn't multiplied.
+
+### The loot bag
+
+A small gold bag at the bottom of a dead body's token tells a player their crawler may loot it now. Only those players see it: while the killer has first pick, only the killer's player; once that's over, everyone with a crawler. A body with nothing left shows none. You don't see it as GM.
+
+## Loot chests
+
+A **Loot Chest** is an actor that is only an inventory and some Gold, for chests, caches and stashes on a map. Create one in the Actors sidebar (type Loot Chest) and drag it onto the scene. Each copy you place has its own contents.
+
+- **Fill it** by dropping items anywhere on its sheet or on its token: from the Items sidebar, a compendium, a journal link or another inventory. Set its Gold on the sheet.
+- **Lock or unlock it** with the lock button on its token HUD (right-click the token) or on its sheet. While unlocked, players double-click it and loot it like a body. While locked, their loot window says so and nothing can be taken.
+- **Give loot out yourself** with an item's hand button (pick the crawler and how many), or drag the item onto a crawler's token or sheet.
+
+Each item in the chest has three switches on its row:
+
+- **∞ Persistent**: taking it gives a copy and it stays, for something everyone may take, like a neighborhood map.
+- **Lock**: crawlers see it but can't take it until you unlock it.
+- **Eye**: pick which crawlers may see it. Everyone else doesn't know it's there. Pick none and everyone can.
+
+The switches come off the copy a crawler takes.
+
 ## Compendium Browser
 
 The **Compendium Browser** searches every compendium you can see, and the world's own documents too: the items, skills, spells, mobs and the rest in the sidebar, each on its own tab beside the compendiums' and marked **World**. Open it with the button in the Compendium sidebar, with **Shift+Space** (change it under Configure Controls), or with any **Add from database** or search button on a sheet. It opens on the matching tab, already filtered. Drop zones that had no button, such as loot box contents, achievement rewards, recipe ingredients, Awards and the Shop, now have one.

@@ -1,5 +1,15 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.54 (2026-12-19)
+- **Loot chests**: a new actor type that is only an inventory and Gold, placed on a map. Lock and unlock it from its token HUD. While unlocked, players loot it like a body. Each item can be **persistent** (taking it gives a copy), **locked**, or seen only by chosen crawlers, and the GM can hand items out from it. See [Loot chests](GM-Guide#loot-chests).
+- **Drop items on tokens and sheets**: drop an item from the Items sidebar, a compendium, a journal or another inventory onto a token or anywhere on an actor's sheet to put it in that inventory. From another actor it moves; hold Ctrl to copy. Players can hand their own items to other crawlers this way.
+- **Loot bag**: a small bag at the bottom of a dead body's token shows a player their crawler may loot it now. Only the killer's player sees it during first pick, and it's gone once the body is empty.
+- **Reward multiplier**: a mob's inventory has **Reward ×** and **Applies to** (Gold, Junk or both) to multiply what it rolls when it dies. See [Mob gold and junk](GM-Guide#mob-gold-and-junk).
+- **Mob attacks get rule bonuses**: Damage Bonus rules now add to mob attacks, and the new **Attack Bonus** rule raises to-hit for crawlers and mobs alike. Damage Bonus gains **All attacks** and **Only when** (below full health, or at half health or less). See [Attack Bonus](Effects-and-Rules#attack-bonus).
+- **Health Slot Cap** rule: a single hit takes no more than a set number of health slots, for melee, ranged or all hits, unless it's an Amazing or Critical success. See [Health Slot Cap](Effects-and-Rules#health-slot-cap).
+- **Goblins' Spunk works**: mob abilities the system knows now apply by themselves, starting with Spunk. See [Mob abilities that work by themselves](Effects-and-Rules#mob-abilities-that-work-by-themselves).
+- Update the CrawlSpace Content module as well.
+
 ## 0.9.9.53 (2026-12-18)
 - **Effects in an area**: an item's effect can apply **In area**, alongside On self and On target. It goes on the placed area, which stays put, and the tokens inside that it affects (**Friendly**, **Hostile (mobs)**, **Neutral** or **Everyone**) carry it until they leave. Set it by clicking the effect's tag on the item's Effects tab, or with the new **Applies** and **Affects** choices on the effect sheet. Make a smoke bomb with it: see [Areas and auras](Combat#areas-and-auras).
 - **Confusing Fog** is now placed where you want it instead of riding on the caster, with no marker on the caster. It covers friendly tokens inside it and goes away when its effect's duration ends (2 rounds at Rank 1). Any placed area without a Duration of its own now lasts as long as its in-area effects.

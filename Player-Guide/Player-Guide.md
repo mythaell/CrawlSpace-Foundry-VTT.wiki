@@ -271,6 +271,12 @@ The GM can change the wait, or turn the rule off so anyone may loot at once (see
 
 Your own dead pet or crawler opens its sheet as usual.
 
+**The loot bag.** A small gold bag at the bottom of a dead body's token means one of your crawlers may loot it now. While the killer has first pick, only the killer's player sees it. A body with nothing left has none.
+
+**Loot chests** open the same way when the GM has unlocked them. Some items may be locked (shown with a lock instead of Take), and some may be there for certain crawlers only. An item marked ∞ stays in the chest when you take it, so everyone can have one.
+
+**Handing items over.** Drag an item from your inventory onto another crawler's token or sheet to give it to them. On your own actors you can also drop items from the Items sidebar, compendiums or journals; hold Ctrl to copy instead of move.
+
 ## Upkeep
 
 The **Upkeep** button on your sheet offers:

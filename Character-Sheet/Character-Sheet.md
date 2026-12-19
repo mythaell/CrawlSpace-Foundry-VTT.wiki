@@ -141,6 +141,8 @@ Explosives (consumables whose **Type** mentions explosives, a bomb or a grenade)
 
 Items are grouped and filterable (weapons, equipment, consumables, tattoos and patches, and so on). The **Loot boxes** count shows sealed boxes waiting to be opened. For the GM it is a button that lists the boxes, to edit what's sealed in one before it is opened, to remove one, or to give an empty one (see [GM Guide](GM-Guide#editing-a-box-a-crawler-already-holds)).
 
+Drop an item anywhere on the sheet, or on the crawler's token, to add it: from the Items sidebar, a compendium, a journal link or another inventory. One dragged from another actor moves; hold Ctrl to copy it instead. A player can drop on someone else's crawler only an item of their own.
+
 Items added from the Compendium Browser or dropped on the sheet join a matching stack instead of becoming a new item: consumables, ammunition, loot, materials and empty loot boxes of the same tier stack when the name (and compendium source) match. Weapons, armor, tattoos and equipped stacks stay separate.
 
 With **Determine Value** at rank 1 or more, a **By value** button sorts the inventory by gold value, most valuable first, without showing the values. Higher ranks show an item's History, the loot box it came from, and new items' values. See [[Item Value]].

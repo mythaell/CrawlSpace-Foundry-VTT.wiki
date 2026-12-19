@@ -25,6 +25,7 @@
   - [Crawler Awards](GM-Guide#crawler-awards)
   - [Loot boxes](GM-Guide#loot-boxes)
   - [Looting the dead](GM-Guide#looting-the-dead)
+  - [Loot chests](GM-Guide#loot-chests)
   - [Compendium Browser](GM-Guide#compendium-browser)
   - [Mobs, bosses and NPCs](GM-Guide#mobs-bosses-and-npcs)
   - [Bestiary](GM-Guide#bestiary)

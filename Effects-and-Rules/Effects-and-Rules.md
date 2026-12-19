@@ -420,7 +420,8 @@ Grants a spell the owner can cast without knowing it. It appears with the owner'
 | Applies to | Names of skills, spells or weapons, separated by commas. `Weapon` matches every weapon attack. |
 | Formula | A damage formula. `RANK` and `RANK_DIE` use the Rank of the skill or spell the effect is on. On a cast buff, they use the Rank it was cast at. Otherwise they use the Rank of the attack. See [Damage Formulas](Damage-Formulas). |
 | Damage types | The bonus damage's types. |
-| Covers | **Named attacks only** (the names in Applies to), **Weapon attacks**, **Skill attacks**, **Spell attacks**, **Melee attacks** or **Ranged attacks**. With Skill or Spell attacks and names in Applies to, only those names count. |
+| Covers | **Named attacks only** (the names in Applies to), **Weapon attacks**, **Skill attacks**, **Spell attacks**, **Melee attacks**, **Ranged attacks** or **All attacks**. With Skill or Spell attacks and names in Applies to, only those names count. |
+| Only when | **Always**, **Below full health** or **At half health or less**: the bonus counts only while the attacker's health is there. |
 | Armor piercing | **Yes** makes covered attacks ignore DR. |
 
 The formula is added to every attack it covers. Stacks multiply it: 3 stacks of `1d4` add `3*(1d4)`.
@@ -442,6 +443,35 @@ The formula is added to every attack it covers. Stacks multiply it: 3 stacks of 
 ```
 
 *A flaming oil: weapon attacks deal an extra 1d6 Fire damage.*
+
+Damage Bonuses work on mobs as they do on crawlers: a mob's attacks are Weapon attacks (Melee or Ranged) unless they're magic, which count as Spell attacks, and each also goes by its own name.
+
+#### Attack Bonus
+
+Adds to the to-hit of the attacks it covers.
+
+| Field | Meaning |
+| --- | --- |
+| Applies to | Names of skills, spells, weapons or mob attacks, separated by commas, or `All`. |
+| Bonus | A number or formula, such as `2` or `RANK`. Stacks multiply it. |
+| Covers | As for Damage Bonus. |
+| Only when | As for Damage Bonus. |
+
+On a crawler it shows as a modifier on the attack roll. On a mob it raises the attack's to-hit, the number crawlers Evade against (shown on the sheet's Attack button).
+
+```json
+{
+  "key": "attackBonus",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "All",
+    "value": "2",
+    "damageScope": "all"
+  }
+}
+```
+
+*A war cry: every attack gets +2 to hit.*
 
 #### Armor Piercing
 
@@ -609,6 +639,35 @@ No fields. Damage from area attacks is halved before anything else applies.
   }
 }
 ```
+
+#### Health Slot Cap
+
+A single hit takes no more than this many health slots, whatever its damage.
+
+| Field | Meaning |
+| --- | --- |
+| Max slots | The most slots one hit can take. |
+| Hits from | **Melee attacks**, **Ranged attacks** or **All attacks**. |
+| Unless | **Amazing Success or better**, **Critical Success** or **Never**: hits at that result get through the cap. |
+
+The damage card says when the cap held: *at most 1 slot from this hit*.
+
+```json
+{
+  "key": "slotCap",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "",
+    "value": "1",
+    "scope": "melee",
+    "unless": "amazing"
+  }
+}
+```
+
+#### Mob abilities that work by themselves
+
+Some mob abilities need no effect: a mob whose stat block lists the ability by name gets its rules automatically. The Goblin's **Spunk** is one: a Health Slot Cap of 1 against melee hits (unless Amazing or better) and a +1 Damage Bonus to all its attacks while below full health. Give any other creature the same behavior with an effect holding those rules.
 
 ### Health
 
