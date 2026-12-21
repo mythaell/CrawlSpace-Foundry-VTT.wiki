@@ -978,14 +978,14 @@ A check that pays out when it goes well, such as a race that rolls Performance a
 | --- | --- |
 | Skill | The skill or stat to roll. |
 | On this result or better | **Success**, **Amazing Success** (the default) or **Critical Success**. |
-| Reward | **Popularity**, **Gold**, **AI Favor**, or **Heal Health Bar slots**. |
+| Reward | **Popularity**, **Gold**, **AI Favor**, **Mana**, or **Heal Health Bar slots**. |
 | Amount | How much. It can be a formula. |
 
 When the trigger fires, the check is rolled for the owner and posted to chat. On the result or better, the reward is given, with a line in chat ("+1 Popularity").
 
 #### Reward
 
-The same reward with no check: **Popularity**, **Gold**, **AI Favor** or **Heal Health Bar slots**, and an **Amount**. It always has a trigger, **You kill a foe** by default. Use a [limit](#limits-and-filters) to keep it to once per round, combat, day or floor.
+The same reward with no check: **Popularity**, **Gold**, **AI Favor**, **Mana** or **Heal Health Bar slots**, and an **Amount**. Mana goes up to max mana only, and mana already above max (a temporary boost) is left as it is. It always has a trigger, **You kill a foe** by default. Use a [limit](#limits-and-filters) to keep it to once per round, combat, day or floor.
 
 It can also be a cost: **Lose Health Bar slots** takes that many whole slots from the owner, past DR and shields. It posts the usual health card with an **Undo** button instead of a reward line. With the timing **After it resolves (damage applied)**, it happens when the hit's damage is applied, so the damage card's **Undo** gives the slots back too.
 
@@ -1058,6 +1058,8 @@ A rule's **When** field makes it wait for an event instead of always applying.
 | | Each Clean Up | `cleanUp` | Each round's Clean Up, while you are in the combat. |
 | | On use | `onUse` | You use the item the rule is on: its Use button, a consumable, or one of its on-use abilities. A rule on the actor fires for any item used. |
 | | You kill a foe | `kill` | One of your attacks or spells drops a creature to 0. |
+| | A foe you marked dies | `markedDies` | A creature carrying a condition from the item this rule is on (a spell's mark) drops to 0, whoever dealt the damage. Only that item's rules fire. |
+| | A foe you marked survives | `markedSurvives` | That condition ends on schedule (its duration, such as *Until the start of your next Crawler Action Phase*) with the creature still above 0. |
 
 An attack fires the triggers once per target: the attacker's roll triggers and each target's defense triggers.
 
@@ -1146,6 +1148,7 @@ Type a duration, or pick one with the clock. Foundry tracks it on the game clock
 | Until you finish a full day of rest | A full rest ends. |
 | Until you enter a saferoom | You enter a safe room. |
 | Until you leave this floor | You leave the floor. |
+| Until the start of your next Crawler Action Phase | The combat moves on into the next Crawler Action Phase. |
 | Until cured with a bandage | Not on its own: an item or effect that reduces the condition (a bandage) removes it, or remove it by hand. |
 | While the source is active | Never on its own: remove it by hand. |
 

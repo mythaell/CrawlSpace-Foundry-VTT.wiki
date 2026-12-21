@@ -8,7 +8,7 @@ House rules are optional rules from the community. Each is off until the GM turn
 | --- | --- |
 | Calm Hours | Each hour of **Hourly Recovery** gives 20% of max mana (at least 5) instead of 5. Health recovery is unchanged. |
 | Combat Recovery | At **Clean Up**, a crawler who cast no spell that round and isn't Dying gets back half the floor number in mana, rounded up. Attack spells cast from the Attacks table, the hotlist or the Action HUD count as casting. |
-| Meditation | A **Meditate** action in Party Upkeep: an INT check against 10 + Floor, once an hour, not in combat. A Critical gives 20% of max mana, a Success or Amazing Success 10%, a Fail or Major Fail 5%, a Critical Fail nothing. |
+| Meditation | A **Meditate** action in Party Upkeep: an INT check against 10 + Floor, once an hour, not in combat. A Critical gives 20% of max mana, a Success or Amazing Success 10%, a Fail or Major Fail 5%, a Critical Fail nothing, rounded up. Mana already above max (a temporary boost) is never lowered. |
 | Rests | Short, Long and Full Rests already work this way, so they are unchanged. |
 
 Meditating doesn't move the clock. Afterwards the GM is asked whether to skip 10 minutes for it; the Meditation counts either way. It takes that hour's mana: the Hourly Recovery for the hour it falls in (or one starting less than an hour after it) gives health but no mana for that hour.

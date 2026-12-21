@@ -1,5 +1,14 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.55 (2026-12-21)
+- **Loot box cards are private**: opening loot boxes now whispers the GM one card listing everything opened, with a link to each item, and whispers each crawler's players their own crawler's loot. Each item has a line of its own, the same item from one box is one line (*Healing Potion ×5*), and no box opens empty.
+- **Loot box animations** (optional module): with the new CrawlSpace Loot Boxes module, boxes open on screen one at a time, with the items popping out and flying to the crawler's token. Players' cards wait until their boxes finish. See [Loot box animations](GM-Guide#loot-box-animations).
+- **Mana reward**: the Reward and Roll Check for a Reward rules can give **Mana**, up to max mana. Mana already above max (a temporary boost) is never lowered. By Rob (rtwarren).
+- **Marked foe triggers**: **A foe you marked dies** and **A foe you marked survives** fire for the item whose condition is on the foe, whoever dealt the killing blow. See [Triggers](Effects-and-Rules#triggers). By Rob (rtwarren).
+- **New duration**: *Until the start of your next Crawler Action Phase*. By Rob (rtwarren).
+- **Mana Recovery house rule**: Meditation now rounds its mana up and never lowers mana above max. By Rob (rtwarren).
+- Update the CrawlSpace Content module as well.
+
 ## 0.9.9.54 (2026-12-19)
 - **Loot chests**: a new actor type that is only an inventory and Gold, placed on a map. Lock and unlock it from its token HUD. While unlocked, players loot it like a body. Each item can be **persistent** (taking it gives a copy), **locked**, or seen only by chosen crawlers, and the GM can hand items out from it. See [Loot chests](GM-Guide#loot-chests).
 - **Drop items on tokens and sheets**: drop an item from the Items sidebar, a compendium, a journal or another inventory onto a token or anywhere on an actor's sheet to put it in that inventory. From another actor it moves; hold Ctrl to copy. Players can hand their own items to other crawlers this way.

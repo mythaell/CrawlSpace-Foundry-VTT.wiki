@@ -271,6 +271,22 @@ A loot box item has a tier and a type. On its sheet:
 - With nothing prepared, the contents roll for the box's tier and type when it is opened.
 - **Open box** opens it. Boxes usually open during Safe Room upkeep.
 
+### Loot box cards
+
+Opening boxes whispers the GM one card listing everything that was opened, with a link to each item, and whispers each crawler's players their own crawler's loot. Each item has a line of its own, and the same item from two rolls of one box is one line. No box opens empty: contents that come to nothing roll again.
+
+### Loot box animations
+
+The optional **CrawlSpace Loot Boxes** module plays an opening animation for every box, for each tier and type (Custom boxes use the Adventurer box). The box opens, its items and Gold pop out, stay for a few seconds, then fly to the crawler's token, and the next box opens. Its module settings choose who sees what:
+
+| Mode | What happens |
+| --- | --- |
+| Own boxes | Each player sees only their own crawler's boxes. All crawlers open at once, one box at a time each. The GM sees a progress bar, or (a sub-setting) everyone's boxes in split screen. |
+| One crawler at a time | Everyone sees every box: all of one crawler's boxes, then the next crawler's. |
+| Split screen | The screen is split into a part per crawler, and everyone watches all of them open at once. |
+
+A box a player opens from their own sheet plays only for them. Each player's loot card waits until their boxes have finished opening.
+
 ### Editing a box a crawler already holds
 
 A crawler's boxes aren't listed in the inventory, so the GM edits them from the **Loot boxes** count beside the Gold on the crawler's Inventory tab. For the GM it is a button: it lists every box the crawler holds with what is sealed in it.
