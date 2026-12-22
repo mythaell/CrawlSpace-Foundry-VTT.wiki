@@ -27,7 +27,7 @@ Click a column header on a sheet's tables (skills, spells, inventory, abilities 
 
 ## Sidebar
 
-- **Stats:** each stat shows its unenhanced score, its enhanced score after effects, and its modifier. Click one to roll a check. Overrides live under **Calculations and overrides**.
+- **Stats:** each stat shows its unenhanced score, its enhanced score after effects, and its modifier. Click one to roll a check. Overrides live under **Calculations and overrides**. A number typed there replaces the calculated total, so bonuses from items and effects to max mana, DR, Move or Step don't show until you clear it.
 - **Health bar:**
   - Crawlers have 10 health slots.
   - The number on a slot is the damage it takes to lose that slot: the CON modifier plus bonuses.

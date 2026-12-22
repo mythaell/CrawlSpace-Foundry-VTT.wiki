@@ -1,5 +1,17 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.56 (2026-12-21)
+- **New NPCs start neutral**: an NPC you make by hand has a neutral token, so it shows white on the minimap. Mobs still start hostile (red). NPCs already in your world keep their setting.
+- **Book filter** in the [Compendium Browser](GM-Guide#compendium-browser): narrow a tab to the book its entries come from.
+- **Debuffs by how bad the fail is**: a mob attack's debuff on a failed Evade can name the fail it needs, such as *Paralyzed (Major Fail)*. See [Evade results](Combat#evade-results).
+- **No Extra Damage on Failed Evades**: a new rule that spares its owner the added damage of a Major or Critical Fail. See [the rule](Effects-and-Rules#no-extra-damage-on-failed-evades).
+- **Health Bonus** can add the floor: use `F` in its value. See [Health Bonus](Effects-and-Rules#health-bonus).
+- **Rank and Range rules** that list several skills or spells now work with names that have a comma in them.
+- **Quests** imported with several scenes show each one under its own heading.
+- **Marked foes**: a mark lasting *Until the start of your next Crawler Action Phase* now ends with the combat instead of carrying into the next one. By Rob (rtwarren).
+- **CrawlSpace Atlas 0.4.24**: changing a scene's sight limit reaches players right away, and raising the Player view limit gives players back the zoom they had.
+- Update the CrawlSpace Content module as well.
+
 ## 0.9.9.55 (2026-12-21)
 - **Loot box cards are private**: opening loot boxes now whispers the GM one card listing everything opened, with a link to each item, and whispers each crawler's players their own crawler's loot. Each item has a line of its own, the same item from one box is one line (*Healing Potion ×5*), and no box opens empty.
 - **Loot box animations** (optional module): with the new CrawlSpace Loot Boxes module, boxes open on screen one at a time, with the items popping out and flying to the crawler's token. Players' cards wait until their boxes finish. See [Loot box animations](GM-Guide#loot-box-animations).
@@ -373,6 +385,10 @@ First release:
 - Importing CrawlSpace account exports and party backups.
 
 ## CrawlSpace Atlas
+
+### 0.4.24 (2026-12-21)
+- Changing a scene's **sight limit** reaches players right away. Before, a player kept the old limit until their vision refreshed.
+- Raising the **Player view limit** gives players back the zoom they had before it was lowered, unless they've zoomed since.
 
 ### 0.4.22 (2026-12-09)
 - Under the **CrawlSpace Community License**, like the system. See [License](Home#license).

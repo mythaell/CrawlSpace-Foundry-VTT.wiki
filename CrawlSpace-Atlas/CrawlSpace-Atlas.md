@@ -297,7 +297,7 @@ The GM sees everything.
 
 **Fog edges** are smooth: explored fog on atlas scenes is kept at 8,192 px across where the graphics card allows, and the minimap softens its fog edge. Walls hug the drawn wall line, so sight never slips onto the hatching. Older maps get the tighter walls when you rebuild their walls (**Atlas Settings → Rebuild walls**) or regenerate them.
 
-**Players' zoom** is limited on atlas scenes, by the **Player view limit (ft)** setting (500 ft across by default; 0 turns it off). The minimap is how they see farther. The GM isn't limited, and battlemaps aren't either.
+**Players' zoom** is limited on atlas scenes, by the **Player view limit (ft)** setting (500 ft across by default; 0 turns it off). The minimap is how they see farther. The GM isn't limited, and battlemaps aren't either. Raising the limit again gives players back the zoom they had, unless they've zoomed since.
 
 ## Borough, City, Province, Country and Floor Maps
 

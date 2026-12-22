@@ -179,6 +179,8 @@ How well an Evade goes changes more than hit or miss:
 
 **Dodge** adds to Evade through its Ranks. Below Rank 5 every Evade marks it for advancement; from Rank 10 Evades against ranged attacks and spells have Advantage; at Rank 15 Evading uses no Action.
 
+A mob attack's **debuff on a failed Evade** can depend on how bad the fail is: *Stunned, or Paralyzed (Major Fail)* adds Paralyzed only on a Major Fail or worse, and *(Critical Fail)* only on a Critical Fail.
+
 When combat ends, a card lists the injuries from failed Evades, who gets first pick of each kill's loot, and the conditions that ended with the fight. A second Minor or Major Injury becomes a **Long-Term Injury**.
 
 Damage from debuffs (burning, poison and so on) ignores DR but still meets resistances and immunities. When a debuff's damage would drop a crawler to 0%, they get a **Con save** against 10 + Floor; on a success the debuff ends and the damage is avoided.

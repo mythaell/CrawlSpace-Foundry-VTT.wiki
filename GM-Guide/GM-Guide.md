@@ -424,6 +424,7 @@ The **Compendium Browser** searches every compendium you can see, and the world'
   - sort by any column;
   - tags (all or any);
   - checkbox groups such as stat, damage type, item type, slot, rarity and tier;
+  - **Book**, when a tab's entries come from more than one book;
   - ranges such as price, level, floor, mana and DR;
   - which sources to search: **World** and each compendium.
 
@@ -452,7 +453,7 @@ The Compendium sidebar's own search also matches parts of words, as the browser 
 - **Actions a round.** Bosses, gods and Elites take as many actions a round as there are crawlers in the party (in combat, the crawlers in the encounter). Their sheet shows the count, and the **Declare selected mobs** window shows how many they have left this round.
 - **Declaring attacks.** Target a crawler, select the mob tokens that attack it, and click **Declare selected mobs** in the combat tracker (or run the **Declare Selected Mobs** macro from the **GM Macros** compendium). Pick their attacks and **Declare**; the window stays open for the next crawler. See [Combat](Combat#declare-selected-mobs).
 - **Elites** look like any other mob on the minimap until you reveal them: right-click the token and use **Reveal as Elite** on its HUD. A revealed Elite is a cross on the minimap. Each placed token is revealed on its own.
-- **NPC sheet:** job, notes and description. Drop a Mob actor on it to use that mob as its stat block. Tick **Important** to show the NPC as a star on the minimap.
+- **NPC sheet:** job, notes and description. A new NPC's token is neutral and a new mob's is hostile; change it under the prototype token. Drop a Mob actor on it to use that mob as its stat block. Tick **Important** to show the NPC as a star on the minimap.
 - **Tokens:** **Make token**, in every actor sheet's menu and the Actors sidebar's right-click menu, turns a portrait into a ringed token (see [Player Guide](Player-Guide#making-a-token)). **Make headshot**, next to it, crops a headshot for the boss battle splash (see [[Boss Battles]]).
 - **Token size** follows the creature's size, as a number from 1 to 8 or its name (tiny to gargantuan): sizes 1 to 3 are smaller than a square, size 4 takes one square, and sizes 5, 6, 7 and 8 or more take 2×2, 3×3, 4×4 and 5×5. This applies to new and imported actors and when the size changes. A token you resized by hand keeps its size.
 - **Crawler vision.** A new crawler's prototype token has vision on with a **60 ft** sight range, unless an import or copy already gave it a sight range or turned vision on. When a world first loads this version, crawlers with vision off and no sight range get the same; any other setting stays, and tokens already placed keep theirs. Foundry's own **Prototype Token Overrides** setting still wins.

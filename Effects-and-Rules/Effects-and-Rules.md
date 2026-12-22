@@ -640,6 +640,21 @@ No fields. Damage from area attacks is halved before anything else applies.
 }
 ```
 
+#### No Extra Damage on Failed Evades
+
+No fields. A Major or Critical Fail on an Evade costs the owner no extra damage. The injury after combat still applies. See [Evade results](Combat#evade-results).
+
+```json
+{
+  "key": "evadeFailGuard",
+  "type": "crawlspace.special",
+  "value": {
+    "target": "",
+    "value": ""
+  }
+}
+```
+
 #### Health Slot Cap
 
 A single hit takes no more than this many health slots, whatever its damage.
@@ -676,7 +691,7 @@ Some mob abilities need no effect: a mob whose stat block lists the ability by n
 | Field | Meaning |
 | --- | --- |
 | Slots | The health slots it adds to, separated by commas, from `1` to `10`. |
-| Value | Added to each named slot's health. |
+| Value | Added to each named slot's health: a number, or a formula with `F` for the floor, such as `F` or `F+1`. |
 
 Each health slot's health is the CON modifier plus its bonuses.
 
@@ -1148,7 +1163,7 @@ Type a duration, or pick one with the clock. Foundry tracks it on the game clock
 | Until you finish a full day of rest | A full rest ends. |
 | Until you enter a saferoom | You enter a safe room. |
 | Until you leave this floor | You leave the floor. |
-| Until the start of your next Crawler Action Phase | The combat moves on into the next Crawler Action Phase. |
+| Until the start of your next Crawler Action Phase | The combat moves on into the next Crawler Action Phase, or combat ends. |
 | Until cured with a bandage | Not on its own: an item or effect that reduces the condition (a bandage) removes it, or remove it by hand. |
 | While the source is active | Never on its own: remove it by hand. |
 
