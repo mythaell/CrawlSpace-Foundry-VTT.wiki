@@ -1,5 +1,13 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.57 (2026-12-23)
+- **Mana potions work for crawlers from the character builder**: a spellcaster's starting mana potions were plain Loot items, so using one didn't use it up or restore mana. New crawlers get real ones, and an existing crawler's turn into them the first time one is used. Any other Loot item with the same name as a consumable does the same. See [Mana potions](Character-Sheet#mana-potions).
+- **Mana restored** on a consumable also takes **Full** and dice such as `1d4`, and tells you when it can't read what's typed.
+- **Two more starting spells** in the character builder: Vine Porn and Mind Tickle (with the CrawlSpace Content module).
+- **Manual sorting works in the Actors sidebar**, and in folders set to it. The list used to go back to name order.
+- **Sort by level**: the GM's sort button in the Actors sidebar also sorts by level, lowest first. See [Sorting and folders](GM-Guide#sorting-and-folders).
+- **Move to folder**: a GM button at the bottom of the Actors and Items sidebars moves many entries that aren't in a folder into one at once.
+
 ## 0.9.9.56 (2026-12-21)
 - **New NPCs start neutral**: an NPC you make by hand has a neutral token, so it shows white on the minimap. Mobs still start hostile (red). NPCs already in your world keep their setting.
 - **Book filter** in the [Compendium Browser](GM-Guide#compendium-browser): narrow a tab to the book its entries come from.

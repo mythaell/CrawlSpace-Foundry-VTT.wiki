@@ -460,6 +460,16 @@ The Compendium sidebar's own search also matches parts of words, as the browser 
 - **Flavor text** shows on Shift-hover. Mobs and NPCs without flavor text show their description instead. A mob's or boss's card shows its **level** under its name. A crawler's Shift-hover shows its crawler number, name, level, race and class.
 - **Races for mobs.** Mob and boss sheets have a **Race** box. A shapeshifter who touches the mob learns the race written there, and free text finds the closest race ("Blue-Skinned City Elf" finds Elf (City)). NPCs' races count too. When a crawler learns from a mob or boss that has no race (a shapeshifter touching it, say), you are asked, even when a player did it: use a compatible race (the likeliest by name is picked), create a new race now, or **later**, which adds an entry to your [To Do list](#to-do-list). The answer is remembered on the mob.
 
+## Sorting and folders
+
+The sort button beside the Actors sidebar's search goes round three orders. Players have the first two.
+
+- **By name:** crawlers first, each followed by its pets, mounts and minions, then everyone else.
+- **Manually:** the order you drag them into. A folder set to manual sorting keeps its own order too.
+- **By level** (GM): crawlers first, then everyone else from the lowest level to the highest, inside folders as well. Each actor's level shows beside its name, and those without one, such as NPCs, come last.
+
+**Move to folder**, at the bottom of the Actors and Items sidebars (GM), lists everything there that isn't in a folder. Search by name or filter by type, tick what to move (Shift+click ticks a range, **Select all shown** ticks everything listed), pick a folder or name a new one, and click **Move**.
+
 ## Bestiary
 
 The **Bestiary** button at the top of the Actors sidebar (GM only), or **Bestiary** in an actor sheet's menu, opens every mob, boss and NPC as a portrait card:

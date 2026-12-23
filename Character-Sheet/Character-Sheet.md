@@ -149,6 +149,12 @@ With **Determine Value** at rank 1 or more, a **By value** button sorts the inve
 
 Gear that belongs to a **gear set** says so on its sheet, with the set's bonuses and how many pieces you have on. See [[Gear Sets]].
 
+### Mana potions
+
+A consumable's **Mana restored** field takes a number (`10`), a percentage of max mana (`50%`), **Full**, or dice (`1d4`). A Mana Potion with the field left blank fills mana. Mana already above max isn't lowered.
+
+A potion that was added as a **Loot** item becomes the consumable of the same name the first time it's used.
+
 ### Torches and lanterns
 
 Gear with a [Light](Effects-and-Rules#light) rule lights your tokens. A lantern (a light with no duration) shines while it is equipped. A torch (a light with a duration) starts unlit, and a whole stack of torches is one item: lighting it lights one torch.

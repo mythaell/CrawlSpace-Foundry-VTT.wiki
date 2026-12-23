@@ -28,6 +28,7 @@
   - [Loot chests](GM-Guide#loot-chests)
   - [Compendium Browser](GM-Guide#compendium-browser)
   - [Mobs, bosses and NPCs](GM-Guide#mobs-bosses-and-npcs)
+  - [Sorting and folders](GM-Guide#sorting-and-folders)
   - [Bestiary](GM-Guide#bestiary)
   - [Encounter Tuner](GM-Guide#encounter-tuner)
   - [Leaderboard and population](GM-Guide#leaderboard-and-population)
