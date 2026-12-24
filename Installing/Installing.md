@@ -38,7 +38,7 @@ The system installs these compendiums:
 
 To leave the six homebrew compendiums out of a world, turn off **Homebrew compendiums** in the system settings. The world reloads. Each homebrew feature also has its own switch (see [GM Guide](GM-Guide#settings)).
 
-The published game content (book skills, spells, items, races, classes and so on) is **not** included. It belongs to the books' publisher. Bring in your own content, or import it from the CrawlSpace app (see [[Importing from CrawlSpace]]).
+The published game content (book skills, spells, items, races, classes and so on) is **not** included. It belongs to the books' publisher. Bring in your own content, import it from the CrawlSpace app (see [[Importing from CrawlSpace]]), or bring over an official module you own with [[CrawlSpace Bridge]].
 
 ## Optional modules
 
@@ -47,6 +47,8 @@ These modules aren't on Foundry's package list. Install each one with **Install 
 | Module | Adds |
 | --- | --- |
 | **CrawlSpace Atlas** | Generated neighborhood maps, the Atlas editor, zones and traps, a minimap for players, and borough-to-floor maps. See [[CrawlSpace Atlas]]. |
+| **CrawlSpace Bridge** | Turns an official Dungeon Crawler Carl module you own into CrawlSpace entries in your world. See [[CrawlSpace Bridge]]. |
+| **CrawlSpace: Point Mongo Homebrew** | Over 1,800 pieces of community homebrew that keep themselves up to date. Free. See [[Point Mongo Homebrew]]. |
 | **CrawlSpace: Game Content** | Compendiums of the game's content: skills, spells, items, mobs, NPCs and lore. It holds the books' text, so it is private. |
 | **CrawlSpace: Bestiary** | The game's creature portraits and stat blocks, as a source in the system's [bestiary](GM-Guide#bestiary). |
 
@@ -56,6 +58,22 @@ Paste this into **Manifest URL**:
 
 ```
 https://pub-917b59a4948e4ebf95e2153a634df574.r2.dev/tXRcwJaQ4mgwCG_dSpZ010wdS8-vRpPM/crawlspace-atlas/module.json
+```
+
+### CrawlSpace Bridge
+
+You need your own copy of an official Dungeon Crawler Carl module. Paste this into **Manifest URL**:
+
+```
+https://github.com/mythaell/CrawlSpace-Content-Bridge/releases/latest/download/module.json
+```
+
+### Point Mongo Homebrew
+
+Paste this into **Manifest URL**:
+
+```
+https://mythaell.github.io/CrawlSpace-Point-Mongo/module.json
 ```
 
 ### Game Content and Bestiary

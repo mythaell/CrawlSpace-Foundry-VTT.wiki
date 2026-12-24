@@ -39,6 +39,8 @@
   - [Rail line maps](CrawlSpace-Atlas#rail-line-maps)
   - [Settings](CrawlSpace-Atlas#settings)
   - [From a macro](CrawlSpace-Atlas#from-a-macro)
+- [CrawlSpace Bridge](CrawlSpace-Bridge)
+- [Point Mongo Homebrew](Point-Mongo-Homebrew)
 
 **Advanced**
 - [Macros and API](Macros-and-API)

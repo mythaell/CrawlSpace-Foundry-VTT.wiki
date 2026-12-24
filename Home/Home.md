@@ -29,7 +29,7 @@ Homebrew extras, each with its own switch in the **Homebrew** settings window: P
 
 In Foundry, the **Settings** sidebar tab has a **CrawlSpace** section under Help and Documentation, with buttons that open this wiki, the CrawlSpace Discord and the Patreon.
 
-The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps and adds a minimap for players.
+The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps and adds a minimap for players. [[CrawlSpace Bridge]] turns an official Dungeon Crawler Carl module you own into CrawlSpace entries, and [[Point Mongo Homebrew]] adds over 1,800 pieces of free community homebrew.
 
 ## Start here
 
@@ -50,6 +50,8 @@ The optional [[CrawlSpace Atlas]] module generates mile-wide neighborhood maps a
 | Making gear sets with set bonuses | [[Gear Sets]] |
 | Writing up neighborhoods and boroughs | [[Atlas Journals]] |
 | Generating maps | [[CrawlSpace Atlas]] |
+| Using an official module you own | [[CrawlSpace Bridge]] |
+| Looking for community homebrew | [[Point Mongo Homebrew]] |
 | Writing buffs, debuffs or item effects | [[Effects and Rules]] |
 | Writing damage or healing formulas | [[Damage Formulas]] |
 | Bringing characters or parties over from the app | [[Importing from CrawlSpace]] |
@@ -93,4 +95,5 @@ Homebrew content in the system comes from the community. Thank you to:
 - **flamepulse** (Discord: flamepulse): the Item Economy house rule, from the fan supplement *Dungeon Crawler Carl RPG: Item Economy*. See [House Rules](House-Rules#item-economy).
 - **diffendice & Dungeon Anarchists**: the Homebrew Skill Flow Chart the Skill Creator follows.
 - **Chorus of Sanctuary**: the 1000 Hobbies roll tables ([pointmongo.com](https://pointmongo.com)) in the Hobby Tables compendium.
+- **[Point Mongo](https://pointmongo.com)** and its contributors: the community homebrew in the [[Point Mongo Homebrew]] module.
 - The community **"Earth Hobbies"** sheet: the Earth Hobbies (80) table.

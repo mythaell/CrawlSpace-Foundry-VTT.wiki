@@ -55,6 +55,8 @@
 
 **Modules**
 - [CrawlSpace Atlas](CrawlSpace-Atlas)
+- [CrawlSpace Bridge](CrawlSpace-Bridge)
+- [Point Mongo Homebrew](Point-Mongo-Homebrew)
 
 **Advanced**
 - [Macros and API](Macros-and-API)
