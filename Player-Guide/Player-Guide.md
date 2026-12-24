@@ -86,7 +86,7 @@ Attack, check and damage cards have buttons:
 
 ![Attacking, applying damage and undoing it](images/Player-Guide/attack-damage-undo.gif)
 
-*Attack with two mobs targeted: a Hit result per target, then Damage, then apply it. The mob drops and is marked dead; Undo puts it back.*
+*Attack with two mobs targeted: a Hit result per target, then Damage, then the GM applies it to the selected mob. The mob drops and is marked dead; Undo puts it back.*
 
 ![Casting with cast options, then a scroll](images/Player-Guide/cast-options-and-scroll.gif)
 
@@ -96,11 +96,11 @@ Attack, check and damage cards have buttons:
 | Button | Does |
 | --- | --- |
 | **Roll damage** | Rolls damage for the hit. Amazing hits add floor damage; critical hits double the dice. |
-| **Apply ×½ / ×1 / ×2** | Applies the damage to the targeted or selected tokens, after DR, resistances and shields. |
-| **Heal** | Heals the tokens by that many slots. |
+| **Apply ×½ / ×1 / ×2** | Applies the damage to the selected tokens, after DR, resistances and shields. |
+| **Heal** | Heals the selected tokens by that many slots. The Heal spell always heals its caster. |
 | **Undo** | Reverses the whole action: health, conditions, dying and dead, kills and the tracker's defeated mark (see [Combat](Combat#what-happens-when-damage-is-applied)). |
 
-You can apply damage to tokens you don't own. The request goes through the GM's client, so a GM must be connected.
+You can only select tokens you own, so the GM applies your damage to mobs. When someone heals you, select your token and click **Heal** on their card. See [Applying damage and healing](Combat#applying-damage-and-healing).
 
 Using an item says so on its chat card: "Kim used Rope." A consumable adds "Healing Potion consumed." Using the last one removes it from the sheet. Posting an item with the chat button doesn't add this.
 

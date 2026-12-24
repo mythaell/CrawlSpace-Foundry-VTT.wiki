@@ -123,7 +123,7 @@ A button whose feature is turned off in the settings is left out.
 - **Call for a check:** pick a skill or stat, a Difficulty and who rolls. Each player gets a card to roll from.
   - **Party Check:** the party succeeds if half or more succeed. Each Amazing Success turns a failure into a success, and each Major Fail turns a success into a failure. No Help.
   - **Escalating Check:** give several Difficulties (12, 17, 22). Each roll earns every step it meets.
-- **Falling:** select or target the tokens that fall and enter the feet fallen: 1d6 Bludgeoning per 10 ft, at most 20d6, and they land prone. Safe Fall prevents it.
+- **Falling:** select the tokens that fall and enter the feet fallen: 1d6 Bludgeoning per 10 ft, at most 20d6, and they land prone. Safe Fall prevents it.
 - **Travel:** set the travel pace (Fast gives Disadvantage on Perception and Survival and no hiding; Slow gives Advantage) and add the hours travelled, which moves the clock. Past 10 hours in a day, travellers make Endurance checks.
 - **Level awards:** when a Boss or a crawler is killed or a quest is completed, the GM gets a card offering the levels the book gives (for a crawler kill, 1d6 adjusted by the level gap, from 1 to 15).
 

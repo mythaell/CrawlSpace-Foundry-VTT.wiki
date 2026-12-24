@@ -234,6 +234,16 @@ In the Crawler Action Phase crawlers attack from their sheet:
 3. Roll damage from the card.
 4. Apply it with **Apply ×½ / ×1 / ×2**.
 
+### Applying damage and healing
+
+A damage or healing card has one row of buttons: **½**, apply, **×2** and heal, or just **Heal**. Select the tokens, then click. Targets decide who an attack rolls against, not who takes the damage.
+
+- **Players** can only select tokens they own, so the GM applies damage to mobs. To heal an ally, the ally's player (or the GM) selects the ally's token and clicks **Heal** on the card.
+- **Notes above the buttons** list what a target's defense changes, such as a failed Evade's extra damage or a successful Shield Block. They count when that token is selected.
+- **The shield button** adds a Shield Block for selected tokens that can block the damage.
+- **Heals with a range of Self** (Heal, Heal Self) only heal the caster, whatever is selected. So does the healing from an attack such as Drain Life.
+- **Cards about one character** (a potion, Clean Up damage, a fall, a vehicle's explosion) say *Selected, or Jesse*: with nothing selected, they apply to that character.
+
 ### What happens when damage is applied
 
 Damage goes through these steps, in this order:

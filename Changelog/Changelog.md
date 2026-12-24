@@ -1,5 +1,16 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.58 (2026-12-23)
+- **One set of apply buttons**: damage and healing cards now have one row of buttons that acts on the **selected tokens**, like mob attack cards. Targets still decide who an attack rolls against. Failed-Evade extras and Shield Blocks still count for the right token. See [Applying damage and healing](Combat#applying-damage-and-healing).
+- **Players:** you can only select tokens you own, so the GM applies your damage to mobs. For Heal Others, the ally's player selects their own token and clicks **Heal** on your card.
+- **Heal only heals its caster**, whatever is selected or targeted. So does any healing spell or skill with a range of Self.
+- **Potions, Clean Up damage, falling and vehicle explosions** also use the selected tokens. With none selected, they apply to the character the card is about.
+- **The Falling tool** drops the selected tokens only.
+- **Race and class benefits with a choice** fill your pick into all of their rules.
+- **New module, CrawlSpace Bridge**: turns an official Dungeon Crawler Carl module you own into CrawlSpace entries in your world. See [CrawlSpace Bridge](CrawlSpace-Bridge).
+- **New module, Point Mongo Homebrew**: over 1,800 pieces of free community homebrew that keep themselves up to date. See [Point Mongo Homebrew](Point-Mongo-Homebrew).
+- **CrawlSpace Content**: 69 corrections to its entries. Update that module as well.
+
 ## 0.9.9.57 (2026-12-23)
 - **Mana potions work for crawlers from the character builder**: a spellcaster's starting mana potions were plain Loot items, so using one didn't use it up or restore mana. New crawlers get real ones, and an existing crawler's turn into them the first time one is used. Any other Loot item with the same name as a consumable does the same. See [Mana potions](Character-Sheet#mana-potions).
 - **Mana restored** on a consumable also takes **Full** and dice such as `1d4`, and tells you when it can't read what's typed.
