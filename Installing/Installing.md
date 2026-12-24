@@ -38,7 +38,7 @@ The system installs these compendiums:
 
 To leave the six homebrew compendiums out of a world, turn off **Homebrew compendiums** in the system settings. The world reloads. Each homebrew feature also has its own switch (see [GM Guide](GM-Guide#settings)).
 
-The published game content (book skills, spells, items, races, classes and so on) is **not** included. It belongs to the books' publisher. Bring in your own content, import it from the CrawlSpace app (see [[Importing from CrawlSpace]]), or bring over an official module you own with [[CrawlSpace Bridge]].
+The books' own skills, spells, items, races, classes and so on are **not** included. They belong to the books' publisher. If you own an official Dungeon Crawler Carl module, [[CrawlSpace Bridge]] brings its entries into your world. You can also make your own, import them from the CrawlSpace app (see [[Importing from CrawlSpace]]), or add community homebrew with [[Point Mongo Homebrew]].
 
 ## Optional modules
 
@@ -49,7 +49,6 @@ These modules aren't on Foundry's package list. Install each one with **Install 
 | **CrawlSpace Atlas** | Generated neighborhood maps, the Atlas editor, zones and traps, a minimap for players, and borough-to-floor maps. See [[CrawlSpace Atlas]]. |
 | **CrawlSpace Bridge** | Turns an official Dungeon Crawler Carl module you own into CrawlSpace entries in your world. See [[CrawlSpace Bridge]]. |
 | **CrawlSpace: Point Mongo Homebrew** | Over 1,800 pieces of community homebrew that keep themselves up to date. Free. See [[Point Mongo Homebrew]]. |
-| **CrawlSpace: Game Content** | Compendiums of the game's content: skills, spells, items, mobs, NPCs and lore. It holds the books' text, so it is private. |
 | **CrawlSpace: Bestiary** | The game's creature portraits and stat blocks, as a source in the system's [bestiary](GM-Guide#bestiary). |
 
 ### CrawlSpace Atlas
@@ -76,11 +75,11 @@ Paste this into **Manifest URL**:
 https://mythaell.github.io/CrawlSpace-Point-Mongo/module.json
 ```
 
-### Game Content and Bestiary
+### Bestiary
 
-These two hold material from the books, so their manifest URLs are only given to people who own the books. To get them, send a Discord DM to the system's author, **.mythael**, with proof that you bought the source material: a receipt or the purchase's confirmation email. Leave your username showing if you can, and black out all other personal information.
+The Bestiary holds material from the books, so its manifest URL is only given to people who own them. To get it, send a Discord DM to the system's author, **.mythael**, with proof that you bought the source material: a receipt or the purchase's confirmation email. Leave your username showing if you can, and black out all other personal information.
 
-> **Note:** the Bestiary module's creature art is AI-generated.
+> **Note:** the module's creature art is AI-generated.
 
 ### Third-party modules that work with CrawlSpace
 

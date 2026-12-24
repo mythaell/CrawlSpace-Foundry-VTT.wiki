@@ -7,7 +7,7 @@ A crawler's **followers** are its pets, mounts, minions and vehicles. They are a
 
 Linked followers appear under their crawler in the combat tracker and on its crawler frame. The link stays when the follower's sheet is edited.
 
-The Game Content module has a **Pets, Mounts & Minions** compendium: roles, special abilities, level 15 benefits, pet gear and mount upgrades, in folders. The follower sheet's buttons open it.
+Roles, special abilities, level 15 benefits and mount upgrades are items you drop on a follower's sheet. [[CrawlSpace Bridge]] imports them from an official module you own.
 
 ## Pets
 

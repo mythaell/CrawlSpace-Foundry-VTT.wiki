@@ -54,8 +54,6 @@ Prices are in gold for one unit, and round down.
 
 **Not for sale:** Celestial and Unique items, loot boxes, and items tagged **cursed**, **bound** or **nfs**. Merchants won't buy them, and they price at 0.
 
-The Game Content module comes with prices for the book's items.
-
 ### Merchants
 
 Any NPC can be a merchant: the GM ticks **Merchant** in the NPC sheet's header. From then on it opens on the **Merchant sheet**, with its **Shop** tab first, then its Stat Block, Effects and Notes.

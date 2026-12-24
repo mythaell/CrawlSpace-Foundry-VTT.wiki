@@ -25,7 +25,7 @@ Imported party crawlers are added to the party (see [GM Guide](GM-Guide#parties)
 
 ## How entries are matched
 
-A character's skills, spells, items, abilities, achievements, loot boxes, background, race and class are looked up in the compendiums first. The importer checks game content, then homebrew, then the system's packs, then the world. The crawler's own values from the file go on top, including:
+A character's skills, spells, items, abilities, achievements, loot boxes, background, race and class are looked up in the compendiums first. The importer checks homebrew, then the system's packs, then other compendiums, then the world. The crawler's own values from the file go on top, including:
 
 - Rank;
 - quantity;

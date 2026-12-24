@@ -487,22 +487,13 @@ Each card shows its stat block on demand. From a card you can:
 - open the token maker;
 - drag it onto the scene to place a token.
 
-A module's creature becomes a world actor, linked to its entry, the first time you edit it. A mob from a game compendium shows once while it is unchanged. Once you change it, your copy is listed as homebrew beside the original.
+A module's creature becomes a world actor, linked to its entry, the first time you edit it. A mob from a compendium shows once while it is unchanged. Once you change it, your copy is listed as homebrew beside the original.
 
 Opened from an actor's sheet, the bestiary can set that actor's portrait or token picture from a card.
 
 A mob the books print twice is listed once, using the entry with art. A mob imported from a compendium that only has a placeholder portrait shows the entry's art.
 
 **Import** on a card adds the creature to the Actors directory, in a Bestiary folder, linked to its entry. You can also drag its picture onto the scene.
-
-### Bestiary portraits and tokens
-
-With the CrawlSpace Bestiary module active, the Game Content compendium's mobs take the bestiary's portraits, and a token made from each by the token maker: the creature without its background on a light grey ring, its head, hands and weapons popping out over the top, and arms hanging down beside the ring.
-
-- It runs on its own the first time the bestiary is active in a world, and again after the content module or the bestiary updates. An update replaces the compendium and loses its links to the pictures, so the window then says it's checking that the portrait and token links are still valid. Tokens already made are linked again without being redrawn, which takes seconds.
-- A small window shows its progress. **Pause** carries on the next time the world loads; **Skip** stops it.
-- Mobs with their own portrait or token keep them.
-- **Make portraits and tokens** in the CrawlSpace settings runs it again.
 
 ## Encounter Tuner
 

@@ -1004,7 +1004,7 @@ The same reward with no check: **Popularity**, **Gold**, **AI Favor**, **Mana** 
 
 It can also be a cost: **Lose Health Bar slots** takes that many whole slots from the owner, past DR and shields. It posts the usual health card with an **Undo** button instead of a reward line. With the timing **After it resolves (damage applied)**, it happens when the hit's damage is applied, so the damage card's **Undo** gives the slots back too.
 
-**Example: Noggin Nocker.** A successful Noggin Nocker attack costs its user 1 Health Bar slot until the skill reaches Rank 5. The skill in the content compendium has an effect for this, *Noggin Nocker: Health Bar slot cost*. It has **Until Rank** 5 and a **Reward** rule: **Lose Health Bar slots**, Amount 1, trigger **Any success**, timing **After it resolves**. The rule is on the skill, so it only fires for Noggin Nocker attacks. Crawlers that already had the skill before this need it again from the compendium.
+**Example: Noggin Nocker.** A successful Noggin Nocker attack costs its user 1 Health Bar slot until the skill reaches Rank 5. To set this up, give the skill an effect with **Until Rank** 5 and a **Reward** rule: **Lose Health Bar slots**, Amount 1, trigger **Any success**, timing **After it resolves**. The rule is on the skill, so it only fires for Noggin Nocker attacks.
 
 #### Adopt a race or class
 
@@ -1104,7 +1104,7 @@ A triggered rule has three more fields:
 
 In the stored form these are `limit`, `uses`, `with` and `foe` (`halfLevel` or `level`), beside `when` and `timing`. Apply Condition's **Stack up to** is `upTo`.
 
-For example, the Game Content module's Soul Collector has an effect for each Rank tier: **You kill a foe**, only attacks with Soul Collector, only against a foe of at least half your level, applying the spell's own damage bonus condition stacked up to `RANK`. Each tier's condition has its own duration, and a higher tier takes over the stacks a lower one gave.
+For example, Soul Collector can have an effect for each Rank tier: **You kill a foe**, only attacks with Soul Collector, only against a foe of at least half your level, applying the spell's own damage bonus condition stacked up to `RANK`. Each tier's condition has its own duration, and a higher tier takes over the stacks a lower one gave.
 
 ### What a trigger does
 
@@ -1201,7 +1201,7 @@ Mobs don't roll, so a mob's conditions that end on its next check or next action
 
 ### Standard buffs
 
-The standard buffs sit beside the debuffs on the token HUD's status list and in the Game Content **Buffs & Conditions** compendium. Each is **Internal** (always working) or **External** (it fires when something triggers it, and the player chooses whether to use it). More than three External Buffs at once breaks the **Rule of Three**, and the system warns.
+The standard buffs sit beside the debuffs on the token HUD's status list. Each is **Internal** (always working) or **External** (it fires when something triggers it, and the player chooses whether to use it). More than three External Buffs at once breaks the **Rule of Three**, and the system warns.
 
 - **Damage Reflection** asks on a card, after the crawler loses slots to an attacker, whether to make the attacker lose 1 slot. It needs as many slots as it has stacks.
 - **Resistances & Immunities** asks for the damage types it covers and renames itself to match, such as *Resistance (Fire)*.

@@ -148,7 +148,7 @@ When you make the attack with the box ticked, the attack card shows a button for
 
 **Advancement.** When a damage effect is ticked, only one of the skills used is marked for advancement. If more than one could be, you are asked which.
 
-The Game Content module comes with its damage effect skills set up, including the multiplying ones. A copy in your world that was made before its compendium entry had these settings (an old import, say) picks them up when the world loads: the rules, damage and Rank upgrades' damage it left blank, and the debuffs it gives. Copies you have set up yourself keep their own settings. The [Skill Creator](GM-Guide#skill-creator) can make homebrew damage effects.
+A skill in a compendium can come with its damage effect already set up. A copy in your world that was made before its compendium entry had these settings (an old import, say) picks them up when the world loads: the rules, damage and Rank upgrades' damage it left blank, and the debuffs it gives. Copies you have set up yourself keep their own settings. The [Skill Creator](GM-Guide#skill-creator) can make homebrew damage effects.
 
 ## Hit tiers
 

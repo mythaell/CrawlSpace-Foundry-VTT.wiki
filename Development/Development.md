@@ -6,14 +6,13 @@
 | System code (TypeScript, bundled to `dist/crawlspace.mjs`) | `src/` | Source only. `dist/` is built. |
 | Sheets, chat cards and dialogs | `templates/`, `styles/`, `lang/` | Yes |
 | Homebrew and rules compendiums | `packs-src/`, compiled to `packs/` | JSON source only. The LevelDB packs are built. |
-| Game-database content module (`crawlspace-content`) | Built by `npm run packs:content` | **No.** It holds book text. It is built and published from a separate private repository, never with the system. |
 
 ## Setup
 
 ```bash
 npm install
 npm run build         # dist/crawlspace.mjs
-npm run packs         # homebrew + action packs, and the content module (reads CrawlSpace's Postgres)
+npm run packs         # homebrew, action and table packs (reads CrawlSpace's Postgres)
 npm run link          # junction into %LOCALAPPDATA%/FoundryVTT/Data
 ```
 
@@ -61,7 +60,7 @@ The **Release** workflow (`.github/workflows/release.yml`) then:
 3. runs `npm run release -- <tag>`, which writes `release/system.json` and `release/system.zip`;
 4. publishes them as a GitHub Release.
 
-The tag must match `system.json`'s version or packaging stops. The content module is never part of a release.
+The tag must match `system.json`'s version or packaging stops.
 
 Foundry reads the manifest from `releases/latest/download/system.json`, so installed worlds see the new version as soon as the release is published.
 
