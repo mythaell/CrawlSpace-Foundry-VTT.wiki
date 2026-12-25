@@ -15,6 +15,7 @@
   - [Abilities](Character-Sheet#abilities)
   - [Effects](Character-Sheet#effects)
   - [Pets, Mounts & Minions](Character-Sheet#pets-mounts--minions)
+  - [Lajabless day and night](Character-Sheet#lajabless-day-and-night)
   - [Biography](Character-Sheet#biography)
   - [Stats](Character-Sheet#stats)
   - [Who sees a crawler's sheet](Character-Sheet#who-sees-a-crawlers-sheet)

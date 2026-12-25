@@ -1,5 +1,12 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.59 (2026-12-24)
+- **Base Stat Bonus rules** from a race, class or item now show in the **Unenhanced** score, not only the Enhanced one. Hover over the score to see how much comes from rules. See [the sidebar](Character-Sheet#sidebar).
+- **Level-ups and stat potions no longer save that bonus for good.** Assigning stat points or drinking a stat potion used to add it to the crawler's own score each time. If a crawler or pet with a Base Stat Bonus did either, check its stats and type in the right score.
+- **Lajabless day and night**: a button beside the race field swaps between the two forms, with their stat and Mana cost changes. Drag it to Foundry's hotbar to swap from there. See [Lajabless day and night](Character-Sheet#lajabless-day-and-night).
+- **Hide the minimap** on a scene, for everyone: a new checkbox in the scene's configuration. See [The minimap](GM-Guide#the-minimap).
+- **CrawlSpace Atlas 0.4.25**: when **Place mobs** or **Place traps** can't place anything, the message says what is missing and where to add it. Its minimap follows the new scene setting, so update it as well.
+
 ## 0.9.9.58 (2026-12-23)
 - **One set of apply buttons**: damage and healing cards now have one row of buttons that acts on the **selected tokens**, like mob attack cards. Targets still decide who an attack rolls against. Failed-Evade extras and Shield Blocks still count for the right token. See [Applying damage and healing](Combat#applying-damage-and-healing).
 - **Players:** you can only select tokens you own, so the GM applies your damage to mobs. For Heal Others, the ally's player selects their own token and clicks **Heal** on your card.

@@ -230,6 +230,8 @@ Linking opens **Quarter zones**: for each quarter, choose its zone from a list, 
 
 **Place mobs** (the skull button in the editor, or in Quarter zones) fills rooms in each quarter's zone with mobs from that quarter's mob list, picked by weight:
 
+If it can't place any, a message says what is missing (quarters, zones or mobs), for which quarters, and where to add it.
+
 - with rooms configured (see [Configure Rooms](#configure-rooms)), only mob encounter rooms are filled;
 - each room gets one kind of mob, or, with **Mix different mobs in each room** ticked, each mob is picked by weight on its own, so brutes, hooligans and shamans can share a room. **Mobs per room** is either random (two to five), or a threat from the system's [Encounter Tuner](GM-Guide#encounter-tuner): as many as a fight of that threat needs for the party's size (fewer if the room is too small);
 - choose the quarters and the share of rooms to fill;
@@ -248,7 +250,7 @@ A player whose actor carries it sees the whole neighborhood on the minimap, and 
 
 ## The minimap
 
-The minimap is a round blue radar, centered on your token.
+The minimap is a round blue radar, centered on your token. The GM can turn it off for everyone on a scene: tick **Hide the minimap** on the **Basics** tab of the scene's configuration.
 
 ![The enlarged minimap](images/CrawlSpace-Atlas/minimap-large.png)
 

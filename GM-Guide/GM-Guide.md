@@ -584,6 +584,8 @@ Markers follow what the actor is:
 | Spinning, pulsing star | A feral god or god |
 | Black X | The dead |
 
+To have no minimap on a scene for anyone, the GM included, open the scene's configuration and tick **Hide the minimap** on the **Basics** tab. It works for Atlas's minimap too (Atlas 0.4.25 or newer).
+
 The [[CrawlSpace Atlas]] module replaces it with its own minimap when it is active.
 
 ## Chat Log

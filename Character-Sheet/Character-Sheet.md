@@ -27,7 +27,7 @@ Click a column header on a sheet's tables (skills, spells, inventory, abilities 
 
 ## Sidebar
 
-- **Stats:** each stat shows its unenhanced score, its enhanced score after effects, and its modifier. Click one to roll a check. Overrides live under **Calculations and overrides**. A number typed there replaces the calculated total, so bonuses from items and effects to max mana, DR, Move or Step don't show until you clear it.
+- **Stats:** each stat shows its unenhanced score, its enhanced score after effects, and its modifier. Click one to roll a check. The unenhanced score includes [Base Stat Bonus](Effects-and-Rules#base-stat-bonus) rules from a race, class or item; hover over it to see how much. Type the full score you want, and only the crawler's own part is saved. Overrides live under **Calculations and overrides**. A number typed there replaces the calculated total, so bonuses from items and effects to max mana, DR, Move or Step don't show until you clear it.
 - **Health bar:**
   - Crawlers have 10 health slots.
   - The number on a slot is the damage it takes to lose that slot: the CON modifier plus bonuses.
@@ -217,6 +217,20 @@ See [[Effects and Rules]].
 Drop a pet, mount or minion actor on the sheet, or make a new one. Followers appear under their crawler in the combat tracker and on its crawler frame. A vehicle is linked the same way; see [GM Guide](GM-Guide#vehicles).
 
 How pets level, fight and are tamed, how mounts are ridden, and how minions take commands are on [Pets, Mounts and Minions](Pets-Mounts-and-Minions).
+
+## Lajabless day and night
+
+A crawler whose race is Lajabless has a sun or moon button beside the race field. Click it to swap between two conditions:
+
+| Condition | Stats | Spells |
+| --- | --- | --- |
+| **Lajabless: Day** | +5 INT, half Strength | Cost half Mana |
+| **Lajabless: Night** | +5 STR, double Strength | Cost double Mana |
+
+- Only one is on at a time. Turning one on from the status list removes the other.
+- Strength is halved or doubled after its bonuses are added. Halves round down.
+- The spell table shows what each spell costs now. Click a cost to edit the one written on the spell.
+- Drag the button to Foundry's hotbar to swap from there. Swapping isn't an action, so it doesn't go on the hotlist.
 
 ## Biography
 

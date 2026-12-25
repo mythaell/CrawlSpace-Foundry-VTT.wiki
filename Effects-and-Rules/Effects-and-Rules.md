@@ -129,7 +129,7 @@ Adds to the stat's enhanced bonus, on top of its base value.
 | Stat | STR, INT, CON, DEX or CHA. |
 | Value | Added to the stat's base value. |
 
-Raises the base value itself. A Stat Percent rule works from the base value, so it counts this bonus.
+Raises the base value itself, so it shows in the sheet's **Unenhanced** score. A Stat Percent rule works from the base value, so it counts this bonus.
 
 ```json
 {
@@ -1207,6 +1207,7 @@ The standard buffs sit beside the debuffs on the token HUD's status list. Each i
 - **Resistances & Immunities** asks for the damage types it covers and renames itself to match, such as *Resistance (Fire)*.
 - **Sticky Feet** lasts DEX minutes.
 - **Safe Fall** prevents falling damage.
+- **Lajabless: Day** and **Lajabless: Night** are the two forms of the Lajabless race. See [Lajabless day and night](Character-Sheet#lajabless-day-and-night).
 
 ### Rules built into compendium buffs
 
