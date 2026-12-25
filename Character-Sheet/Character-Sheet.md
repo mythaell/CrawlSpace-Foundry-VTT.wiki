@@ -228,7 +228,10 @@ A crawler whose race is Lajabless has a sun or moon button beside the race field
 | **Lajabless: Night** | +5 STR, double Strength | Cost double Mana |
 
 - Only one is on at a time. Turning one on from the status list removes the other.
-- Strength is halved or doubled after its bonuses are added. Halves round down.
+- The +5 is a racial bonus, so it shows in the **Unenhanced** score.
+- Strength is halved or doubled after its bonuses are added, in both the Unenhanced and Enhanced scores. Halves round down.
+- For example, with 10 STR of your own and a +2 STR belt, Strength is 5 unenhanced and 6 enhanced by day, and 30 and 34 by night.
+- Type the full score you want, as with any stat. The crawler's own part is worked out and saved.
 - The spell table shows what each spell costs now. Click a cost to edit the one written on the spell.
 - Drag the button to Foundry's hotbar to swap from there. Swapping isn't an action, so it doesn't go on the hotlist.
 

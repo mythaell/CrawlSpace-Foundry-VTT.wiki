@@ -14,6 +14,7 @@
   - [Actions and movement](Combat#actions-and-movement)
   - [Evade results](Combat#evade-results)
   - [Helping each other](Combat#helping-each-other)
+  - [Tactics](Combat#tactics)
   - [PvP mode](Combat#pvp-mode)
   - [AI Favor](Combat#ai-favor)
   - [Pets, mounts and minions in combat](Combat#pets-mounts-and-minions-in-combat)

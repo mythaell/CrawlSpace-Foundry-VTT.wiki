@@ -1,5 +1,9 @@
 What changed in each release of the CrawlSpace system, newest first. Each entry covers the main additions and changes, not every fix.
 
+## 0.9.9.60 (2026-12-25)
+- **Tactics works by itself**: rolling the Tactics skill asks for Attack, Damage or Evade, and a success gives the whole party +1 to it until the combat ends (+2 on an Amazing Success, +3 on a Critical). Its Rank 5, 10 and 15 upgrades work too. See [Tactics](Combat#tactics).
+- **Lajabless stats**: the +5 from each form now shows in the **Unenhanced** score, and Strength is halved or doubled in both the Unenhanced and Enhanced scores. Enhanced totals stay the same, and crawlers already in a form are updated when the GM loads the world. See [Lajabless day and night](Character-Sheet#lajabless-day-and-night).
+
 ## 0.9.9.59 (2026-12-24)
 - **Base Stat Bonus rules** from a race, class or item now show in the **Unenhanced** score, not only the Enhanced one. Hover over the score to see how much comes from rules. See [the sidebar](Character-Sheet#sidebar).
 - **Level-ups and stat potions no longer save that bonus for good.** Assigning stat points or drinking a stat potion used to add it to the crawler's own score each time. If a crawler or pet with a Base Stat Bonus did either, check its stats and type in the right score.

@@ -197,6 +197,28 @@ Damage from debuffs (burning, poison and so on) ignores DR but still meets resis
 
 Select your own token before you click, so the system knows who is helping. A fail by 1 or 2 shows as a **Near Miss**.
 
+## Tactics
+
+Rolling the **Tactics** skill asks which discipline to help: **Attack**, **Damage** or **Evade**. On a success, everyone in the roller's party gets the bonus as an effect.
+
+| Result | Bonus |
+| --- | --- |
+| Success | +1 |
+| Amazing Success | +2 |
+| Critical Success | +3 |
+
+- Roll it against a Difficulty. Without one there is no result, so no bonus is given.
+- The card names who got the bonus. If the result changes later, from an AI Favor reroll or an Intervene, the bonus changes with it.
+- The bonus ends when the combat is deleted from the tracker.
+- Using it a second time in the same combat shows a warning but still rolls.
+- A GM must be logged in, because the GM's Foundry puts the effect on the party.
+
+Its Rank upgrades:
+
+- **Rank 5:** tick **Observed for 5 minutes** in the roll dialog for Advantage.
+- **Rank 10:** once you've used Tactics in a combat, your Call a Play rolls d10s instead of d6s.
+- **Rank 15:** the bonus goes to all three disciplines, so it doesn't ask.
+
 ## PvP mode
 
 For fights between crawlers, the GM turns on **PvP mode** from the CarlRPG controls. While it's on:
